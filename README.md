@@ -1,8 +1,8 @@
 <h1 align="center">Fly Parcels to Remove Truck Stops</h1>
 
-<h2 align="center">
-  <b>Designing Urban Drone Delivery</b>
-</h2>
+<p align="center" style="font-size: 28px; font-weight: bold;">
+  Designing Urban Drone Delivery
+</p>
 
 
 [Read the paper](https://arxiv.org/abs/0000.00000) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
