@@ -1,7 +1,7 @@
 <h1 align="center">Fly Parcels to Remove Truck Stops</h1>
 
-<p align="center" style="font-size: 28px; font-weight: bold;">
-  Designing Urban Drone Delivery
+<p align="center">
+  $\Large{\textbf{Designing Urban Drone Delivery}}$
 </p>
 
 
