@@ -5,12 +5,13 @@
 </p>
 
 
+[Read the paper](https://arxiv.org/abs/0000.00000) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
+
+
 ![intro](assets/city_rule_hubs_gallery.png)
 Commercial drone delivery is expanding across urban markets, with Amazon Prime Air serving 10 U.S. metropolitan areas in 2026 and Meituan having launched 70 delivery routes in cities including Shenzhen, Shanghai, and Dubai.
 
 This study develops a continuous-approximation model that uses this difference to decide whether to introduce drones, how many fixed hubs to operate, and how far drones should serve each kind of address. Trucks make multi-stop tours and ground vehicles replenish the hubs. Each drone carries one parcel per round trip. The model compares the total cost of serving the same demand with trucks alone and with a combined truck–drone service.
-
-[Read the paper](https://arxiv.org/abs/0000.00000) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
 
 
 ## Findings
