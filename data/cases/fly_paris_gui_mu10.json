@@ -1,0 +1,50 @@
+[
+  {
+    "city": "paris",
+    "name": "Paris (11e/12e)",
+    "backend": "gui",
+    "mu": 10.0,
+    "n_parcels": 829,
+    "n_air": 665,
+    "n_ground": 164,
+    "n_hubs": 8,
+    "rho_rule": 0.6674090089501941,
+    "mean_leg_km": 0.5919803214548839,
+    "delivered": 88,
+    "completed": false,
+    "drones_used": 11,
+    "staff": 1.1,
+    "drone_km": 118.0935802793039,
+    "drone_kwh": 7.07083634172521,
+    "drone_busy_h": 8.573888888888888,
+    "mean_sortie_s": 351.4878048780488,
+    "sim_cost_breakdown": {
+      "drone_time": 0.8596813725490197,
+      "drone_energy": 0.02008760324353753,
+      "hub": 0.8181818181818182,
+      "truck_time": 0.41979166666666673,
+      "truck_energy": 0.0,
+      "total_per_parcel": 2.117742460641042,
+      "utilisation": 0.0764161220043573,
+      "window_h": 10.2,
+      "within_operating_window": true,
+      "fleet_shortfall": 0.0
+    },
+    "sim_drone_cost_per_parcel": 1.6979507939743754,
+    "ca_drone_cost_per_parcel": 1.01747463799269,
+    "error_pct": 66.87893049837123,
+    "truck": {
+      "trucks": 2,
+      "truck_km": 15.87625364011972,
+      "truck_active_h": 1.1194444444444445,
+      "stops_served": 13,
+      "stops_skipped_unreachable": 0,
+      "parcels_served": 45.5,
+      "mean_speed_kmh": 14.182261316235977,
+      "moving_share": 0.5168734491315137,
+      "completed": false
+    },
+    "ca_truck_cost_per_parcel": 0.5171236428040594,
+    "wall_clock_s": 68.15002703666687
+  }
+]

@@ -1,0 +1,501 @@
+{
+ "wages": [
+  25,
+  30,
+  35,
+  40,
+  45,
+  50,
+  55,
+  60,
+  65,
+  70,
+  75,
+  80,
+  85,
+  90,
+  95
+ ],
+ "rows": [
+  {
+   "timing": "calibrated",
+   "wage": 25,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -42.398185734589006,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 30,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -29.455803345560714,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 35,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -19.631730433932532,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 40,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -11.920157693643002,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 45,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0,
+   "two_radii": 0.3352931922691821,
+   "inverse_rule": 0.8702681096780153,
+   "all_eligible": -5.705847372787035,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 50,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 0.0168116192455326,
+   "two_radii": 4.204260330286549,
+   "inverse_rule": 4.420232584036269,
+   "all_eligible": -0.5913277143191292,
+   "hub_density": {
+    "common_radius": 0.07133816591876654,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 55,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 3.732947224595322,
+   "two_radii": 7.465147002761018,
+   "inverse_rule": 7.535137774623701,
+   "all_eligible": 3.6916233531970133,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 60,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 7.370260381783473,
+   "two_radii": 10.271628436664392,
+   "inverse_rule": 10.291721197179536,
+   "all_eligible": 7.330565047269944,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 65,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 10.498890308905429,
+   "two_radii": 12.734396476752497,
+   "inverse_rule": 12.739246445263701,
+   "all_eligible": 10.460595758161409,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 70,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 13.218572970619855,
+   "two_radii": 14.93520561931226,
+   "inverse_rule": 14.936143847256794,
+   "all_eligible": 13.181496105386586,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 75,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 15.604570594554474,
+   "two_radii": 16.935749011145784,
+   "inverse_rule": 16.935868798668444,
+   "all_eligible": 15.568562013785506,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 80,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 17.714744639109004,
+   "two_radii": 18.751020279421823,
+   "inverse_rule": 18.75106880031106,
+   "all_eligible": 17.679680848111044,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 85,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 19.594309869043588,
+   "two_radii": 20.36844716441689,
+   "inverse_rule": 20.368467210093716,
+   "all_eligible": 19.56008761716313,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 90,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 21.279110548769708,
+   "two_radii": 21.818272832527292,
+   "inverse_rule": 21.818277274170416,
+   "all_eligible": 21.245642633931954,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "calibrated",
+   "wage": 95,
+   "s_T": 44.012425377671256,
+   "s_p": 42.15989145158105,
+   "common_radius": 22.797928345419038,
+   "two_radii": 23.125284485796012,
+   "inverse_rule": 23.125284485796012,
+   "all_eligible": 22.765140451986166,
+   "hub_density": {
+    "common_radius": 0.10522379473018065,
+    "two_radii": 0.10522379473018065,
+    "inverse_rule": 0.10522379473018065,
+    "all_eligible": 0.10729490277298355
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 25,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -41.49877422508739,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 30,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 0.0,
+   "all_eligible": -27.975505858754314,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 35,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 0.0,
+   "two_radii": 0.0,
+   "inverse_rule": 2.214655944104886,
+   "all_eligible": -17.723465774614954,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.12,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 40,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 0.0,
+   "two_radii": 2.2909308624937026,
+   "inverse_rule": 6.08187461053946,
+   "all_eligible": -9.68377633419765,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.16,
+    "inverse_rule": 0.12,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 45,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 0.0,
+   "two_radii": 7.087330485301606,
+   "inverse_rule": 9.37362576701462,
+   "all_eligible": -3.2100557958524427,
+   "hub_density": {
+    "common_radius": 0.0,
+    "two_radii": 0.16,
+    "inverse_rule": 0.12,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 50,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 2.114620227362892,
+   "two_radii": 11.032399463495787,
+   "inverse_rule": 12.314089722426905,
+   "all_eligible": 2.114620227362892,
+   "hub_density": {
+    "common_radius": 0.2,
+    "two_radii": 0.16,
+    "inverse_rule": 0.12,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 55,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 6.571237366047551,
+   "two_radii": 14.334320922164503,
+   "inverse_rule": 15.111155522188692,
+   "all_eligible": 6.571237366047551,
+   "hub_density": {
+    "common_radius": 0.2,
+    "two_radii": 0.16,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 60,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 10.35607052040163,
+   "two_radii": 17.13851554354294,
+   "inverse_rule": 17.61462211605615,
+   "all_eligible": 10.35607052040163,
+   "hub_density": {
+    "common_radius": 0.2,
+    "two_radii": 0.16,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 65,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 13.610369412422957,
+   "two_radii": 19.549635684695215,
+   "inverse_rule": 19.82373577807625,
+   "all_eligible": 13.610369412422957,
+   "hub_density": {
+    "common_radius": 0.2,
+    "two_radii": 0.16,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.2
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 70,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 16.438745016721708,
+   "two_radii": 21.648094438376148,
+   "inverse_rule": 21.8084547998207,
+   "all_eligible": 16.438745016721708,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 75,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 18.92492545100912,
+   "two_radii": 23.491933998370857,
+   "inverse_rule": 23.586008512292434,
+   "all_eligible": 18.92492545100912,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 80,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 21.123153661876074,
+   "two_radii": 25.122217979852937,
+   "inverse_rule": 25.173896548999462,
+   "all_eligible": 21.123153661876074,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 85,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 23.080717604348873,
+   "two_radii": 26.57401680690995,
+   "inverse_rule": 26.60358951909538,
+   "all_eligible": 23.080717604348873,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 90,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 24.835088347622445,
+   "two_radii": 27.875120353029804,
+   "inverse_rule": 27.891264698094798,
+   "all_eligible": 24.835088347622445,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  },
+  {
+   "timing": "synthetic",
+   "wage": 95,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "common_radius": 26.41634184402582,
+   "two_radii": 29.04783407729021,
+   "inverse_rule": 29.056825588809616,
+   "all_eligible": 26.41634184402582,
+   "hub_density": {
+    "common_radius": 0.18,
+    "two_radii": 0.14,
+    "inverse_rule": 0.14,
+    "all_eligible": 0.18
+   }
+  }
+ ]
+}

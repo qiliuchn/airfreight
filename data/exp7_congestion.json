@@ -1,0 +1,287 @@
+{
+  "sumo": {
+    "phoenix": [
+      {
+        "period_s": 6.0,
+        "insertions_per_s": 0.16666666666666666,
+        "mean_speed_kmh": 39.76983395303835,
+        "moving_share": 0.760048631322993,
+        "vehicle_hours": 15.079444444444444
+      },
+      {
+        "period_s": 3.0,
+        "insertions_per_s": 0.3333333333333333,
+        "mean_speed_kmh": 38.41294623035107,
+        "moving_share": 0.7531435830403005,
+        "vehicle_hours": 30.176111111111112
+      },
+      {
+        "period_s": 1.5,
+        "insertions_per_s": 0.6666666666666666,
+        "mean_speed_kmh": 35.38453828643023,
+        "moving_share": 0.7101640102667669,
+        "vehicle_hours": 62.445277777777775
+      },
+      {
+        "period_s": 0.8,
+        "insertions_per_s": 1.25,
+        "mean_speed_kmh": 31.4515492954553,
+        "moving_share": 0.6481084414249705,
+        "vehicle_hours": 128.38472222222222
+      },
+      {
+        "period_s": 0.4,
+        "insertions_per_s": 2.5,
+        "mean_speed_kmh": 22.762381199412502,
+        "moving_share": 0.5124531725591196,
+        "vehicle_hours": 303.71555555555557
+      },
+      {
+        "period_s": 0.25,
+        "insertions_per_s": 4.0,
+        "mean_speed_kmh": 17.52909479031755,
+        "moving_share": 0.42773044024757456,
+        "vehicle_hours": 541.8794444444444
+      }
+    ],
+    "sanfrancisco": [
+      {
+        "period_s": 6.0,
+        "insertions_per_s": 0.16666666666666666,
+        "mean_speed_kmh": 31.383403849623132,
+        "moving_share": 0.676398777510287,
+        "vehicle_hours": 16.269166666666667
+      },
+      {
+        "period_s": 3.0,
+        "insertions_per_s": 0.3333333333333333,
+        "mean_speed_kmh": 30.373721550347657,
+        "moving_share": 0.6670610323808545,
+        "vehicle_hours": 32.40083333333333
+      },
+      {
+        "period_s": 1.5,
+        "insertions_per_s": 0.6666666666666666,
+        "mean_speed_kmh": 29.24969474296902,
+        "moving_share": 0.6558309074170834,
+        "vehicle_hours": 66.985
+      },
+      {
+        "period_s": 0.8,
+        "insertions_per_s": 1.25,
+        "mean_speed_kmh": 25.47978263144075,
+        "moving_share": 0.6006740899479853,
+        "vehicle_hours": 136.23305555555555
+      },
+      {
+        "period_s": 0.4,
+        "insertions_per_s": 2.5,
+        "mean_speed_kmh": 17.59996579486158,
+        "moving_share": 0.47482582157781844,
+        "vehicle_hours": 325.5761111111111
+      },
+      {
+        "period_s": 0.25,
+        "insertions_per_s": 4.0,
+        "mean_speed_kmh": 12.064871094982465,
+        "moving_share": 0.35878182900248007,
+        "vehicle_hours": 591.8344444444444
+      }
+    ],
+    "paris": [
+      {
+        "period_s": 6.0,
+        "insertions_per_s": 0.16666666666666666,
+        "mean_speed_kmh": 18.178562335944026,
+        "moving_share": 0.701321941926918,
+        "vehicle_hours": 24.059722222222224
+      },
+      {
+        "period_s": 3.0,
+        "insertions_per_s": 0.3333333333333333,
+        "mean_speed_kmh": 18.4137775419189,
+        "moving_share": 0.7092605156037992,
+        "vehicle_hours": 49.13333333333333
+      },
+      {
+        "period_s": 1.5,
+        "insertions_per_s": 0.6666666666666666,
+        "mean_speed_kmh": 18.01676109633689,
+        "moving_share": 0.7003904784403095,
+        "vehicle_hours": 99.9486111111111
+      },
+      {
+        "period_s": 0.8,
+        "insertions_per_s": 1.25,
+        "mean_speed_kmh": 16.734686400940838,
+        "moving_share": 0.6681929506974763,
+        "vehicle_hours": 193.03722222222223
+      },
+      {
+        "period_s": 0.4,
+        "insertions_per_s": 2.5,
+        "mean_speed_kmh": 13.639161851404014,
+        "moving_share": 0.5703690592207838,
+        "vehicle_hours": 409.5925
+      },
+      {
+        "period_s": 0.25,
+        "insertions_per_s": 4.0,
+        "mean_speed_kmh": 10.888643013461522,
+        "moving_share": 0.47918843665015937,
+        "vehicle_hours": 684.7688888888889
+      }
+    ]
+  },
+  "feedback": {
+    "phoenix": [
+      {
+        "v_T": 39.76983395303835,
+        "insertions_per_s": 0.16666666666666666,
+        "C_T": 0.9910030568322427,
+        "mu_star": null,
+        "margin_mu10": -3.9308169224804264
+      },
+      {
+        "v_T": 38.41294623035107,
+        "insertions_per_s": 0.3333333333333333,
+        "C_T": 0.9986044131609693,
+        "mu_star": null,
+        "margin_mu10": -3.765334144273915
+      },
+      {
+        "v_T": 35.38453828643023,
+        "insertions_per_s": 0.6666666666666666,
+        "C_T": 1.0176722663669382,
+        "mu_star": null,
+        "margin_mu10": -3.393497693850157
+      },
+      {
+        "v_T": 31.4515492954553,
+        "insertions_per_s": 1.25,
+        "C_T": 1.0479167189768246,
+        "mu_star": null,
+        "margin_mu10": -2.9053702348597565
+      },
+      {
+        "v_T": 22.762381199412502,
+        "insertions_per_s": 2.5,
+        "C_T": 1.151788370739742,
+        "mu_star": 69.72718315849545,
+        "margin_mu10": -1.805433006195944
+      },
+      {
+        "v_T": 17.52909479031755,
+        "insertions_per_s": 4.0,
+        "C_T": 1.2640356689907017,
+        "mu_star": 32.62033675640998,
+        "margin_mu10": -1.1281423934387493
+      }
+    ],
+    "sanfrancisco": [
+      {
+        "v_T": 31.383403849623132,
+        "insertions_per_s": 0.16666666666666666,
+        "C_T": 0.7187124592315757,
+        "mu_star": null,
+        "margin_mu10": -12.631632889836807
+      },
+      {
+        "v_T": 30.373721550347657,
+        "insertions_per_s": 0.3333333333333333,
+        "C_T": 0.7260779506794911,
+        "mu_star": null,
+        "margin_mu10": -12.157623583812272
+      },
+      {
+        "v_T": 29.24969474296902,
+        "insertions_per_s": 0.6666666666666666,
+        "C_T": 0.734875715803275,
+        "mu_star": null,
+        "margin_mu10": -11.626964815093485
+      },
+      {
+        "v_T": 25.47978263144075,
+        "insertions_per_s": 1.25,
+        "C_T": 0.7700503191240022,
+        "mu_star": null,
+        "margin_mu10": -9.823972608707114
+      },
+      {
+        "v_T": 17.59996579486158,
+        "insertions_per_s": 2.5,
+        "C_T": 0.8922369302476121,
+        "mu_star": null,
+        "margin_mu10": -5.935952306112257
+      },
+      {
+        "v_T": 12.064871094982465,
+        "insertions_per_s": 4.0,
+        "C_T": 1.0734984368022535,
+        "mu_star": 55.33458307463559,
+        "margin_mu10": -3.1036629196372187
+      }
+    ],
+    "paris": [
+      {
+        "v_T": 18.178562335944026,
+        "insertions_per_s": 0.16666666666666666,
+        "C_T": 0.5427192186015692,
+        "mu_star": null,
+        "margin_mu10": -16.30984541049737
+      },
+      {
+        "v_T": 18.4137775419189,
+        "insertions_per_s": 0.3333333333333333,
+        "C_T": 0.5390023280929797,
+        "mu_star": null,
+        "margin_mu10": -16.58284169491523
+      },
+      {
+        "v_T": 18.01676109633689,
+        "insertions_per_s": 0.6666666666666666,
+        "C_T": 0.5453323568731725,
+        "mu_star": null,
+        "margin_mu10": -16.12184086657124
+      },
+      {
+        "v_T": 16.734686400940838,
+        "insertions_per_s": 1.25,
+        "C_T": 0.5678247585141657,
+        "mu_star": null,
+        "margin_mu10": -14.625933957146525
+      },
+      {
+        "v_T": 13.639161851404014,
+        "insertions_per_s": 2.5,
+        "C_T": 0.6395621846948056,
+        "mu_star": null,
+        "margin_mu10": -10.968108299130002
+      },
+      {
+        "v_T": 10.888643013461522,
+        "insertions_per_s": 4.0,
+        "C_T": 0.7375269676677256,
+        "mu_star": null,
+        "margin_mu10": -7.662220345341764
+      }
+    ]
+  },
+  "bpr_fits": {
+    "phoenix": {
+      "v_free": 40.565230632099116,
+      "alpha": 0.2262246930590127,
+      "beta": 1.3103156284314847
+    },
+    "sanfrancisco": {
+      "v_free": 32.01107192661559,
+      "alpha": 0.2162469859343451,
+      "beta": 1.3804484880971397
+    },
+    "paris": {
+      "v_free": 18.78205309275728,
+      "alpha": 0.11418105450649403,
+      "beta": 1.1092240441392867
+    }
+  }
+}

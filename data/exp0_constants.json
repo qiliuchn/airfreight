@@ -1,0 +1,22 @@
+{
+  "c_h": {
+    "disc": {
+      "monte_carlo": 0.3761764684757438,
+      "analytic": 0.37612638903183754
+    },
+    "hexagon": {
+      "monte_carlo": 0.3772795129319283,
+      "analytic": 0.37729
+    },
+    "square": {
+      "monte_carlo": 0.38276887531398546,
+      "analytic": 0.38258
+    }
+  },
+  "circuity": {
+    "grid_theory_4_over_pi": 1.2732395447351628,
+    "spider_monte_carlo": 1.1182989339733835
+  },
+  "k_tsp_bhh": 0.7124,
+  "c_h_spread": 0.017524771990533816
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "city": "phoenix",
+    "name": "Phoenix (north suburbs)",
+    "backend": "gui",
+    "mu": 12.0,
+    "n_parcels": 883,
+    "n_air": 710,
+    "n_ground": 173,
+    "n_hubs": 1,
+    "rho_rule": 0.06006960319171603,
+    "mean_leg_km": 1.7457762110754629,
+    "delivered": 67,
+    "completed": false,
+    "drones_used": 10,
+    "staff": 0.8333333333333334,
+    "drone_km": 261.21993133869864,
+    "drone_kwh": 9.051069128228134,
+    "drone_busy_h": 9.452777777777778,
+    "mean_sortie_s": 502.75,
+    "sim_cost_breakdown": {
+      "drone_time": 1.1618866452053458,
+      "drone_energy": 0.017561775920442647,
+      "hub": 2.2388059701492535,
+      "truck_time": 0.4662023217247098,
+      "truck_energy": 0.0,
+      "total_per_parcel": 3.884456712999752,
+      "utilisation": 0.09267429193899782
+    },
+    "sim_drone_cost_per_parcel": 3.418254391275042,
+    "ca_drone_cost_per_parcel": 1.3761870987199796,
+    "error_pct": 148.3858767789955,
+    "truck": {
+      "trucks": 2,
+      "truck_km": 17.736631294656554,
+      "truck_active_h": 0.9761111111111112,
+      "stops_served": 13,
+      "stops_skipped_unreachable": 0,
+      "parcels_served": 13.65,
+      "mean_speed_kmh": 18.170709351384062,
+      "moving_share": 0.549800796812749,
+      "completed": false
+    },
+    "ca_truck_cost_per_parcel": 1.2274366930694947,
+    "wall_clock_s": 86.02238583564758
+  }
+]

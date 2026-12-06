@@ -1,0 +1,138 @@
+{
+  "uniform": [
+    {
+      "n": 100,
+      "k_mean": 0.8044675775596198,
+      "k_sd": 0.012495203999674818
+    },
+    {
+      "n": 200,
+      "k_mean": 0.8038112246536405,
+      "k_sd": 0.011817663043515699
+    },
+    {
+      "n": 400,
+      "k_mean": 0.7825290368527682,
+      "k_sd": 0.0067796806842356375
+    },
+    {
+      "n": 800,
+      "k_mean": 0.7774520275198983,
+      "k_sd": 0.00536917435051972
+    },
+    {
+      "n": 1600,
+      "k_mean": 0.7856899681336034,
+      "k_sd": 0.0015563301869151351
+    },
+    {
+      "n": 3200,
+      "k_mean": 0.7792052898068654,
+      "k_sd": 0.00584938070691971
+    }
+  ],
+  "cities": [
+    {
+      "key": "manhattan",
+      "name": "New York (Midtown/Upper West)",
+      "morphology": "grid",
+      "k_euclidean": 0.6114349649404842,
+      "k_sd": 0.0035120402042034438,
+      "tau": 1.40190020878038,
+      "k_times_tau": 0.8571708050056892,
+      "street_density": 15.628901849417984
+    },
+    {
+      "key": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "morphology": "grid",
+      "k_euclidean": 0.6459590678343455,
+      "k_sd": 0.008448529071641642,
+      "tau": 1.3329422370102169,
+      "k_times_tau": 0.8610261248961469,
+      "street_density": 23.89291159525756
+    },
+    {
+      "key": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "morphology": "grid",
+      "k_euclidean": 0.7207957450451375,
+      "k_sd": 0.009237502346144795,
+      "tau": 1.2936962878817067,
+      "k_times_tau": 0.9324907796858235,
+      "street_density": 37.29592350639777
+    },
+    {
+      "key": "chongqing",
+      "name": "Chongqing (Yuzhong)",
+      "morphology": "mountainous",
+      "k_euclidean": 0.5716804866718593,
+      "k_sd": 0.006984247928704729,
+      "tau": 1.70205766883025,
+      "k_times_tau": 0.9730331564604477,
+      "street_density": 18.422162834838275
+    },
+    {
+      "key": "shenzhen",
+      "name": "Shenzhen (Nanshan)",
+      "morphology": "grid",
+      "k_euclidean": 0.6236004749831555,
+      "k_sd": 0.007229519213858318,
+      "tau": 1.419980487351805,
+      "k_times_tau": 0.8855005063793983,
+      "street_density": 19.332688711827476
+    },
+    {
+      "key": "paris",
+      "name": "Paris (11e/12e)",
+      "morphology": "radial",
+      "k_euclidean": 0.6964215768415878,
+      "k_sd": 0.004707781324552263,
+      "tau": 1.3596401750271192,
+      "k_times_tau": 0.9468827546295587,
+      "street_density": 22.889523128675407
+    },
+    {
+      "key": "saopaulo",
+      "name": "Sao Paulo (Pinheiros/Butanta)",
+      "morphology": "organic",
+      "k_euclidean": 0.7046942421453138,
+      "k_sd": 0.00576298388536857,
+      "tau": 1.3864929234835714,
+      "k_times_tau": 0.977053579954096,
+      "street_density": 29.720782209728263
+    },
+    {
+      "key": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "morphology": "organic",
+      "k_euclidean": 0.6632284254086812,
+      "k_sd": 0.008220572740056399,
+      "tau": 1.53766174418251,
+      "k_times_tau": 1.0198209774053324,
+      "street_density": 21.02299732177454
+    },
+    {
+      "key": "bergen",
+      "name": "Bergen",
+      "morphology": "mountainous",
+      "k_euclidean": 0.4982485593035582,
+      "k_sd": 0.0049777107873468646,
+      "tau": 1.7016715949720567,
+      "k_times_tau": 0.8478554206026153,
+      "street_density": 10.757863922200317
+    },
+    {
+      "key": "tokyo",
+      "name": "Tokyo (Setagaya)",
+      "morphology": "organic",
+      "k_euclidean": 0.7476616498268638,
+      "k_sd": 0.007885848475212327,
+      "tau": 1.2322001017935884,
+      "k_times_tau": 0.9212687610238238,
+      "street_density": 47.285167536567
+    }
+  ],
+  "k_uniform_asymptote": 0.780782428486789,
+  "k_city_mean": 0.6483725193000988
+}

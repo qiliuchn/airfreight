@@ -1,0 +1,1432 @@
+{
+ "classes": [
+  {
+   "share": 0.3,
+   "parcels": 1,
+   "eligible": 1
+  },
+  {
+   "share": 0.2,
+   "parcels": 2,
+   "eligible": 2
+  },
+  {
+   "share": 0.1,
+   "parcels": 3,
+   "eligible": 3
+  },
+  {
+   "share": 0.4,
+   "parcels": 3,
+   "eligible": 1
+  }
+ ],
+ "wages": [
+  45.0,
+  65.0,
+  85.0
+ ],
+ "parcel_seconds": 15.0,
+ "pads": 4,
+ "summary": {
+  "analytic_inverse_rule": {
+   "mean_saving_percent": 12.398844549395605,
+   "infeasible": 0
+  },
+  "analytic_two_radius": {
+   "mean_saving_percent": 12.271650995700902,
+   "infeasible": 0
+  },
+  "grid_common": {
+   "mean_saving_percent": 10.059341929394526,
+   "infeasible": 0
+  },
+  "grid_two_radius": {
+   "mean_saving_percent": 12.383183788052579,
+   "infeasible": 0
+  },
+  "routed_per_class": {
+   "mean_saving_percent": 12.655284826780358,
+   "infeasible": 0
+  },
+  "truck_only": {
+   "mean_saving_percent": 0.0,
+   "infeasible": 0
+  },
+  "inverse_rule_minus_two_radius_analytic_pp": 0.1271935536947019,
+  "per_class_benchmark_minus_two_radius_grid_pp": 0.2721010387277765,
+  "inverse_rule_gap_to_benchmark_pp": 0.2564402773847513,
+  "benchmark_radii_nonincreasing_in_parcels": 12,
+  "contexts": 12
+ },
+ "rows": [
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1790412720471763
+  },
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "grid_common",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1790412720471763
+  },
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 2.2529754605963643,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.1524777615176502
+  },
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028647,
+    0.7978845608028647,
+    0.7978845608028647,
+    0.0
+   ],
+   "saving_percent": 2.2529754605963643,
+   "predicted_saving_percent": 2.2500291649426334,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.1524777615176502
+  },
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.4024637064878575,
+    0.0
+   ],
+   "saving_percent": 1.70667817311718,
+   "predicted_saving_percent": 2.978203295243241,
+   "flown": 270,
+   "stops_removed": 186,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.15975650316277828,
+   "cost": 1.158918832005104
+  },
+  {
+   "replicate": 0,
+   "wage": 45.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 2.2529754605963643,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.1524777615176502
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.6379215922324406
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 10.83825600475767,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.29964162509741965,
+   "cost": 1.4603994569090857
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.858731676831988,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.394547217765728
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.858731676831988,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.394547217765728
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.858731676831988,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.394547217765728
+  },
+  {
+   "replicate": 0,
+   "wage": 65.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.858731676831988,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.394547217765728
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 2.0968019124177046
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 20.19001829594579,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.29964162509741965,
+   "cost": 1.6734572226708289
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.94700585108131,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.6366166740138062
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.797884560802865,
+    0.797884560802865,
+    0.797884560802865,
+    0.0
+   ],
+   "saving_percent": 21.94700585108131,
+   "predicted_saving_percent": 22.140161414340707,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.6366166740138062
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.94700585108131,
+   "predicted_saving_percent": 22.140161414340742,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.6366166740138062
+  },
+  {
+   "replicate": 0,
+   "wage": 85.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.94700585108131,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21436486665955978,
+   "cost": 1.6366166740138062
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1706167793500923
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "grid_common",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1706167793500923
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 0.17295870532419558,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.1685920957242206
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028647,
+    0.7978845608028647,
+    0.7978845608028647,
+    0.0
+   ],
+   "saving_percent": 0.17295870532419558,
+   "predicted_saving_percent": 2.2500291649426334,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.1685920957242206
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.4024637064878575,
+    0.0
+   ],
+   "saving_percent": 1.8322219447018298,
+   "predicted_saving_percent": 2.978203295243241,
+   "flown": 267,
+   "stops_removed": 185,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.15908077520775762,
+   "cost": 1.1491684818304782
+  },
+  {
+   "replicate": 1,
+   "wage": 45.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.6383076486422924,
+    0.3191538243211462,
+    0.0
+   ],
+   "saving_percent": 2.638158680988286,
+   "predicted_saving_percent": null,
+   "flown": 213,
+   "stops_removed": 159,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.13316632439112772,
+   "cost": 1.1397340511645624
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.6262693245556308
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 9.880391243515087,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.2964041609139351,
+   "cost": 1.4655875526162643
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.3191538243211462
+   ],
+   "saving_percent": 13.349898844385175,
+   "predicted_saving_percent": null,
+   "flown": 383,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.2255773985947514,
+   "cost": 1.409164014790188
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 12.838736702707696,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.4174768878990305
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 12.838736702707696,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.4174768878990305
+  },
+  {
+   "replicate": 1,
+   "wage": 65.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.3191538243211462
+   ],
+   "saving_percent": 13.349898844385175,
+   "predicted_saving_percent": null,
+   "flown": 383,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.2255773985947514,
+   "cost": 1.409164014790188
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 2.081921869761169
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 19.29469763753112,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.2964041609139351,
+   "cost": 1.6802213399411172
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.3191538243211462
+   ],
+   "saving_percent": 20.787643701084296,
+   "predicted_saving_percent": null,
+   "flown": 383,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.2255773985947514,
+   "cost": 1.6491393693402652
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.797884560802865,
+    0.797884560802865,
+    0.797884560802865,
+    0.0
+   ],
+   "saving_percent": 19.960412334541655,
+   "predicted_saving_percent": 22.140161414340707,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.6663616800738406
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 19.960412334541655,
+   "predicted_saving_percent": 22.140161414340742,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.2115340785892885,
+   "cost": 1.6663616800738406
+  },
+  {
+   "replicate": 1,
+   "wage": 85.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.3191538243211462
+   ],
+   "saving_percent": 20.787643701084296,
+   "predicted_saving_percent": null,
+   "flown": 383,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.2255773985947514,
+   "cost": 1.6491393693402652
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1829550105591224
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "grid_common",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1829550105591224
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 2.041122947295491,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.1588094443824184
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028647,
+    0.7978845608028647,
+    0.7978845608028647,
+    0.0
+   ],
+   "saving_percent": 2.041122947295491,
+   "predicted_saving_percent": 2.2500291649426334,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.1588094443824184
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.4024637064878575,
+    0.0
+   ],
+   "saving_percent": 2.4987984124878992,
+   "predicted_saving_percent": 2.978203295243241,
+   "flown": 270,
+   "stops_removed": 186,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.16340237332514973,
+   "cost": 1.153395349534825
+  },
+  {
+   "replicate": 2,
+   "wage": 45.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.3191538243211462,
+    0.0
+   ],
+   "saving_percent": 2.642443348476062,
+   "predicted_saving_percent": null,
+   "flown": 264,
+   "stops_removed": 184,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.15797611123894115,
+   "cost": 1.1516960945671386
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.6433348474156306
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 10.566152417849674,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.2984107204855221,
+   "cost": 1.4696975827020577
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.61900337827173,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.403095670555623
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.61900337827173,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.403095670555623
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.61900337827173,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.403095670555623
+  },
+  {
+   "replicate": 2,
+   "wage": 65.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.61900337827173,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.403095670555623
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 2.103714684272138
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 19.90954526108906,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.2984107204855221,
+   "cost": 1.6848746570428
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.691762241094796,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.6473818967288278
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.797884560802865,
+    0.797884560802865,
+    0.797884560802865,
+    0.0
+   ],
+   "saving_percent": 21.691762241094796,
+   "predicted_saving_percent": 22.140161414340707,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.6473818967288278
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.691762241094796,
+   "predicted_saving_percent": 22.140161414340742,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.6473818967288278
+  },
+  {
+   "replicate": 2,
+   "wage": 85.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.691762241094796,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.214748006551366,
+   "cost": 1.6473818967288278
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1729237646209723
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "grid_common",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.1729237646209723
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 1.5531616490660662,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.1547063625360974
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028647,
+    0.7978845608028647,
+    0.7978845608028647,
+    0.0
+   ],
+   "saving_percent": 1.5531616490660662,
+   "predicted_saving_percent": 2.2500291649426334,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.1547063625360974
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.4024637064878575,
+    0.0
+   ],
+   "saving_percent": 1.5088428763116308,
+   "predicted_saving_percent": 2.978203295243241,
+   "flown": 297,
+   "stops_removed": 195,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.17848666699750487,
+   "cost": 1.1552261879539225
+  },
+  {
+   "replicate": 3,
+   "wage": 45.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 1.7518537369547231,
+   "predicted_saving_percent": null,
+   "flown": 252,
+   "stops_removed": 180,
+   "tours": 4,
+   "feasible": true,
+   "utilization": 0.1471291494869459,
+   "cost": 1.1523758558188297
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 1.6294602122291468
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 10.345871700090036,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.29382961663669066,
+   "cost": 1.4608783492679045
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.126947520284219,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.3992672231836234
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.126947520284219,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.3992672231836234
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.126947520284219,
+   "predicted_saving_percent": 14.981677164503862,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.3992672231836234
+  },
+  {
+   "replicate": 3,
+   "wage": 65.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 14.126947520284219,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.3992672231836234
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "truck_only",
+   "radii": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "saving_percent": 0.0,
+   "predicted_saving_percent": null,
+   "flown": 0,
+   "stops_removed": 0,
+   "tours": 6,
+   "feasible": true,
+   "utilization": 0.0,
+   "cost": 2.0859966598373214
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "grid_common",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654
+   ],
+   "saving_percent": 19.68717059195586,
+   "predicted_saving_percent": null,
+   "flown": 504,
+   "stops_removed": 216,
+   "tours": 2,
+   "feasible": true,
+   "utilization": 0.29382961663669066,
+   "cost": 1.6753229388726467
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "grid_two_radius",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.196993481315324,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.643828083831149
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "analytic_two_radius",
+   "radii": [
+    0.797884560802865,
+    0.797884560802865,
+    0.797884560802865,
+    0.0
+   ],
+   "saving_percent": 21.196993481315324,
+   "predicted_saving_percent": 22.140161414340707,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.643828083831149
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "analytic_inverse_rule",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.196993481315324,
+   "predicted_saving_percent": 22.140161414340742,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.643828083831149
+  },
+  {
+   "replicate": 3,
+   "wage": 85.0,
+   "policy": "routed_per_class",
+   "radii": [
+    0.7978845608028654,
+    0.7978845608028654,
+    0.7978845608028654,
+    0.0
+   ],
+   "saving_percent": 21.196993481315324,
+   "predicted_saving_percent": null,
+   "flown": 360,
+   "stops_removed": 216,
+   "tours": 3,
+   "feasible": true,
+   "utilization": 0.21044342582927797,
+   "cost": 1.643828083831149
+  }
+ ]
+}

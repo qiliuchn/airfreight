@@ -1,0 +1,880 @@
+{
+ "spans": [
+  4.0,
+  8.0,
+  16.0,
+  30.0
+ ],
+ "sites": [
+  20.0,
+  50.0,
+  100.0,
+  250.0
+ ],
+ "rows": [
+  {
+   "metro": "All",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 48,
+   "entry_wage": 52,
+   "hub_density": 0.10942354159475319,
+   "saving_percent": 0.49415887382441015
+  },
+  {
+   "metro": "All",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 57,
+   "entry_wage": 61,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.41431391071837415
+  },
+  {
+   "metro": "All",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 70,
+   "entry_wage": 74,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.44550665827037195
+  },
+  {
+   "metro": "All",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 103,
+   "entry_wage": 107,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.17963191110212032
+  },
+  {
+   "metro": "All",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 33,
+   "entry_wage": 36,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.5436771638129285
+  },
+  {
+   "metro": "All",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 42,
+   "entry_wage": 44,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.11759888840758063
+  },
+  {
+   "metro": "All",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 54,
+   "entry_wage": 56,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.15578053457225316
+  },
+  {
+   "metro": "All",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 85,
+   "entry_wage": 88,
+   "hub_density": 0.09544356230583362,
+   "saving_percent": 0.21489724040119976
+  },
+  {
+   "metro": "All",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 26,
+   "entry_wage": 28,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.6392673281669512
+  },
+  {
+   "metro": "All",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 34,
+   "entry_wage": 36,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.5807890823686106
+  },
+  {
+   "metro": "All",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 46,
+   "entry_wage": 47,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.10454387908559493
+  },
+  {
+   "metro": "All",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 75,
+   "entry_wage": 78,
+   "hub_density": 0.07133816591876654,
+   "saving_percent": 0.31251540461675853
+  },
+  {
+   "metro": "All",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 23,
+   "entry_wage": 24,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.43760850432872217
+  },
+  {
+   "metro": "All",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 30,
+   "entry_wage": 32,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.6549420398963
+  },
+  {
+   "metro": "All",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 41,
+   "entry_wage": 43,
+   "hub_density": 0.10522379473018065,
+   "saving_percent": 0.32957651601658106
+  },
+  {
+   "metro": "All",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 70,
+   "entry_wage": 73,
+   "hub_density": 0.07133816591876654,
+   "saving_percent": 0.28123713735841765
+  },
+  {
+   "metro": "Austin",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 53,
+   "entry_wage": 58,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.1667866130137932
+  },
+  {
+   "metro": "Austin",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 65,
+   "entry_wage": 71,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.2843000972302915
+  },
+  {
+   "metro": "Austin",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 83,
+   "entry_wage": 89,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.3046375970053315
+  },
+  {
+   "metro": "Austin",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 130,
+   "entry_wage": 137,
+   "hub_density": 0.10372771474878444,
+   "saving_percent": 0.20857632019447014
+  },
+  {
+   "metro": "Austin",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 37,
+   "entry_wage": 41,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.22822482756355292
+  },
+  {
+   "metro": "Austin",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 49,
+   "entry_wage": 53,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.4310699827672615
+  },
+  {
+   "metro": "Austin",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 66,
+   "entry_wage": 70,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.3396542103316588
+  },
+  {
+   "metro": "Austin",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 109,
+   "entry_wage": 116,
+   "hub_density": 0.07698541329011345,
+   "saving_percent": 0.2700536578468722
+  },
+  {
+   "metro": "Austin",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 30,
+   "entry_wage": 33,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.8160303460379149
+  },
+  {
+   "metro": "Austin",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 41,
+   "entry_wage": 44,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.6886309298880362
+  },
+  {
+   "metro": "Austin",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 57,
+   "entry_wage": 60,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.21576143569744902
+  },
+  {
+   "metro": "Austin",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 99,
+   "entry_wage": 104,
+   "hub_density": 0.07698541329011345,
+   "saving_percent": 0.04625132975151949
+  },
+  {
+   "metro": "Austin",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 26,
+   "entry_wage": 29,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 1.008261083445807
+  },
+  {
+   "metro": "Austin",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 37,
+   "entry_wage": 39,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.17914878189746417
+  },
+  {
+   "metro": "Austin",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 52,
+   "entry_wage": 56,
+   "hub_density": 0.1053484602917342,
+   "saving_percent": 0.7435254874221734
+  },
+  {
+   "metro": "Austin",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 94,
+   "entry_wage": 99,
+   "hub_density": 0.07698541329011345,
+   "saving_percent": 0.13527519579505276
+  },
+  {
+   "metro": "Boston",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 52,
+   "entry_wage": 59,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.4187848706477376
+  },
+  {
+   "metro": "Boston",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 67,
+   "entry_wage": 73,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.01778809374348815
+  },
+  {
+   "metro": "Boston",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 88,
+   "entry_wage": 96,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.4014135447460307
+  },
+  {
+   "metro": "Boston",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 144,
+   "entry_wage": 157,
+   "hub_density": 0.09167249825052484,
+   "saving_percent": 0.1305468784141526
+  },
+  {
+   "metro": "Boston",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 37,
+   "entry_wage": 42,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.3735556873485777
+  },
+  {
+   "metro": "Boston",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 51,
+   "entry_wage": 56,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.3942283835035995
+  },
+  {
+   "metro": "Boston",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 71,
+   "entry_wage": 77,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.22254721890314053
+  },
+  {
+   "metro": "Boston",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 125,
+   "entry_wage": 136,
+   "hub_density": 0.0648472125029158,
+   "saving_percent": 0.1323589365933029
+  },
+  {
+   "metro": "Boston",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 30,
+   "entry_wage": 33,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.0026249603788082304
+  },
+  {
+   "metro": "Boston",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 43,
+   "entry_wage": 47,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.431402100469846
+  },
+  {
+   "metro": "Boston",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 62,
+   "entry_wage": 68,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.5075058102324735
+  },
+  {
+   "metro": "Boston",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 115,
+   "entry_wage": 125,
+   "hub_density": 0.0648472125029158,
+   "saving_percent": 0.07130201912242365
+  },
+  {
+   "metro": "Boston",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 26,
+   "entry_wage": 29,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.027520768803071333
+  },
+  {
+   "metro": "Boston",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 39,
+   "entry_wage": 43,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.6666303446094141
+  },
+  {
+   "metro": "Boston",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 58,
+   "entry_wage": 63,
+   "hub_density": 0.10450198273851179,
+   "saving_percent": 0.17469768701007685
+  },
+  {
+   "metro": "Boston",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 110,
+   "entry_wage": 120,
+   "hub_density": 0.0648472125029158,
+   "saving_percent": 0.06982906900080164
+  },
+  {
+   "metro": "Chicago",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 52,
+   "entry_wage": 56,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.21883351242751017
+  },
+  {
+   "metro": "Chicago",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 63,
+   "entry_wage": 67,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.1809780139459192
+  },
+  {
+   "metro": "Chicago",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 78,
+   "entry_wage": 83,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.28453574134058124
+  },
+  {
+   "metro": "Chicago",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 120,
+   "entry_wage": 125,
+   "hub_density": 0.10338941721531333,
+   "saving_percent": 0.05194531923630706
+  },
+  {
+   "metro": "Chicago",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 36,
+   "entry_wage": 39,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.1472045757964209
+  },
+  {
+   "metro": "Chicago",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 47,
+   "entry_wage": 50,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.5938903639724775
+  },
+  {
+   "metro": "Chicago",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 61,
+   "entry_wage": 64,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.017696518493550775
+  },
+  {
+   "metro": "Chicago",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 101,
+   "entry_wage": 106,
+   "hub_density": 0.10338941721531333,
+   "saving_percent": 0.38641961405545705
+  },
+  {
+   "metro": "Chicago",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 28,
+   "entry_wage": 31,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.600506178318323
+  },
+  {
+   "metro": "Chicago",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 38,
+   "entry_wage": 41,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.7585398125347185
+  },
+  {
+   "metro": "Chicago",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 52,
+   "entry_wage": 55,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.31472521575771967
+  },
+  {
+   "metro": "Chicago",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 90,
+   "entry_wage": 95,
+   "hub_density": 0.06900755913191904,
+   "saving_percent": 0.06421979246698681
+  },
+  {
+   "metro": "Chicago",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 25,
+   "entry_wage": 27,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.6546270814652686
+  },
+  {
+   "metro": "Chicago",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 34,
+   "entry_wage": 36,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.10269615683823743
+  },
+  {
+   "metro": "Chicago",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 48,
+   "entry_wage": 51,
+   "hub_density": 0.10534016093635698,
+   "saving_percent": 0.6974283371134752
+  },
+  {
+   "metro": "Chicago",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 85,
+   "entry_wage": 90,
+   "hub_density": 0.06071689831748354,
+   "saving_percent": 0.13693051757014238
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 46,
+   "entry_wage": 48,
+   "hub_density": 0.13786078098471988,
+   "saving_percent": 0.14753219232804055
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 53,
+   "entry_wage": 55,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.08634666629396749
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 63,
+   "entry_wage": 65,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.118789348327803
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 88,
+   "entry_wage": 89,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.014095217376986954
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 32,
+   "entry_wage": 33,
+   "hub_density": 0.11171477079796265,
+   "saving_percent": 0.251066094602847
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 38,
+   "entry_wage": 40,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.6536407166578312
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 47,
+   "entry_wage": 49,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.6838820269731479
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 70,
+   "entry_wage": 71,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.14322583972785802
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 24,
+   "entry_wage": 25,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.03230113597071593
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 30,
+   "entry_wage": 32,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.8570183305783798
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 39,
+   "entry_wage": 40,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.445220694337707
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 61,
+   "entry_wage": 62,
+   "hub_density": 0.099830220713073,
+   "saving_percent": 0.5161592139650268
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 21,
+   "entry_wage": 22,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.7321875706696627
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 27,
+   "entry_wage": 28,
+   "hub_density": 0.10560271646859083,
+   "saving_percent": 0.7857886379995516
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 35,
+   "entry_wage": 36,
+   "hub_density": 0.1035653650254669,
+   "saving_percent": 0.576980574333653
+  },
+  {
+   "metro": "Los Angeles",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 56,
+   "entry_wage": 57,
+   "hub_density": 0.0765704584040747,
+   "saving_percent": 0.2892891998786856
+  },
+  {
+   "metro": "Seattle",
+   "mu": 4.0,
+   "site": 20.0,
+   "rule_out_wage": 43,
+   "entry_wage": 46,
+   "hub_density": 0.13101604278074866,
+   "saving_percent": 0.35194474658725566
+  },
+  {
+   "metro": "Seattle",
+   "mu": 4.0,
+   "site": 50.0,
+   "rule_out_wage": 51,
+   "entry_wage": 53,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.1905797172541016
+  },
+  {
+   "metro": "Seattle",
+   "mu": 4.0,
+   "site": 100.0,
+   "rule_out_wage": 61,
+   "entry_wage": 64,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.5055379587084603
+  },
+  {
+   "metro": "Seattle",
+   "mu": 4.0,
+   "site": 250.0,
+   "rule_out_wage": 87,
+   "entry_wage": 90,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.4353422410410058
+  },
+  {
+   "metro": "Seattle",
+   "mu": 8.0,
+   "site": 20.0,
+   "rule_out_wage": 30,
+   "entry_wage": 32,
+   "hub_density": 0.10588235294117647,
+   "saving_percent": 0.7812921579450999
+  },
+  {
+   "metro": "Seattle",
+   "mu": 8.0,
+   "site": 50.0,
+   "rule_out_wage": 37,
+   "entry_wage": 38,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.17474379961279507
+  },
+  {
+   "metro": "Seattle",
+   "mu": 8.0,
+   "site": 100.0,
+   "rule_out_wage": 46,
+   "entry_wage": 48,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.575971096848445
+  },
+  {
+   "metro": "Seattle",
+   "mu": 8.0,
+   "site": 250.0,
+   "rule_out_wage": 71,
+   "entry_wage": 72,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.09060880471711813
+  },
+  {
+   "metro": "Seattle",
+   "mu": 16.0,
+   "site": 20.0,
+   "rule_out_wage": 23,
+   "entry_wage": 24,
+   "hub_density": 0.10588235294117647,
+   "saving_percent": 0.2755778545669097
+  },
+  {
+   "metro": "Seattle",
+   "mu": 16.0,
+   "site": 50.0,
+   "rule_out_wage": 29,
+   "entry_wage": 31,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.828486335318824
+  },
+  {
+   "metro": "Seattle",
+   "mu": 16.0,
+   "site": 100.0,
+   "rule_out_wage": 38,
+   "entry_wage": 40,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.8032907435186262
+  },
+  {
+   "metro": "Seattle",
+   "mu": 16.0,
+   "site": 250.0,
+   "rule_out_wage": 62,
+   "entry_wage": 63,
+   "hub_density": 0.08823529411764706,
+   "saving_percent": 0.09538516428230008
+  },
+  {
+   "metro": "Seattle",
+   "mu": 30.0,
+   "site": 20.0,
+   "rule_out_wage": 20,
+   "entry_wage": 21,
+   "hub_density": 0.10588235294117647,
+   "saving_percent": 0.8106682671065896
+  },
+  {
+   "metro": "Seattle",
+   "mu": 30.0,
+   "site": 50.0,
+   "rule_out_wage": 26,
+   "entry_wage": 27,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.5239212356935219
+  },
+  {
+   "metro": "Seattle",
+   "mu": 30.0,
+   "site": 100.0,
+   "rule_out_wage": 35,
+   "entry_wage": 36,
+   "hub_density": 0.10427807486631016,
+   "saving_percent": 0.7387993812344716
+  },
+  {
+   "metro": "Seattle",
+   "mu": 30.0,
+   "site": 250.0,
+   "rule_out_wage": 58,
+   "entry_wage": 59,
+   "hub_density": 0.07379679144385026,
+   "saving_percent": 0.3476816020982899
+  }
+ ]
+}

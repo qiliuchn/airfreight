@@ -1,0 +1,10 @@
+data/lmrrc/almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/eval_package_data.json filter=lfs diff=lfs merge=lfs -text
+data/lmrrc/almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/eval_travel_times.json filter=lfs diff=lfs merge=lfs -text
+data/lmrrc/almrrc2021/almrrc2021-data-training/model_build_inputs/package_data.json filter=lfs diff=lfs merge=lfs -text
+data/lmrrc/almrrc2021/almrrc2021-data-training/model_build_inputs/route_data.json filter=lfs diff=lfs merge=lfs -text
+data/lmrrc/cache/evaluation.pkl filter=lfs diff=lfs merge=lfs -text
+data/lmrrc/cache/training.pkl filter=lfs diff=lfs merge=lfs -text
+data/sumo/paris_c/paris_c.osm.xml filter=lfs diff=lfs merge=lfs -text
+data/sumo/paris_case/paris_case.osm.xml filter=lfs diff=lfs merge=lfs -text
+data/sumo/sanfrancisco_c/sanfrancisco_c.osm.xml filter=lfs diff=lfs merge=lfs -text
+data/sumo/tokyo_wide/tokyo_wide.net.xml filter=lfs diff=lfs merge=lfs -text

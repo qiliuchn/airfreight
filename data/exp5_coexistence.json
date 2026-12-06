@@ -1,0 +1,218 @@
+{
+  "coexistence": {
+    "max_dilution_penalty_pct": 12.71940732349986,
+    "argmax_phi": 0.41204013377926424
+  },
+  "consolidation": {
+    "handling_split_sensitivity": [
+      {
+        "s_p_seconds": 0.0,
+        "sigma_crit": 2.141,
+        "sigma_full_inf": 2.175,
+        "mu_star_bergen_like": 8.69
+      },
+      {
+        "s_p_seconds": 5.0,
+        "sigma_crit": 2.43,
+        "sigma_full_inf": 2.435,
+        "mu_star_bergen_like": 7.59
+      },
+      {
+        "s_p_seconds": 10.0,
+        "sigma_crit": 2.809,
+        "sigma_full_inf": 2.774,
+        "mu_star_bergen_like": 6.73
+      },
+      {
+        "s_p_seconds": 15.0,
+        "sigma_crit": 3.328,
+        "sigma_full_inf": 3.241,
+        "mu_star_bergen_like": 6.04
+      },
+      {
+        "s_p_seconds": 20.0,
+        "sigma_crit": 4.083,
+        "sigma_full_inf": 3.943,
+        "mu_star_bergen_like": 5.47
+      },
+      {
+        "s_p_seconds": 30.0,
+        "sigma_crit": 7.474,
+        "sigma_full_inf": 8.727,
+        "mu_star_bergen_like": 4.61
+      },
+      {
+        "s_p_seconds": 42.0,
+        "sigma_crit": 2167.5,
+        "sigma_full_inf": null,
+        "mu_star_bergen_like": 3.87
+      }
+    ],
+    "drone_overhead_usd_per_sortie": 0.3971,
+    "truck_seconds_equivalent": 42.0,
+    "sigma_crit": 2.1407407407407413,
+    "sigma_crit_dense_full": 2.1749,
+    "mu_parity_at_sigma_1.2": 8.503937007874013,
+    "mu_parity_at_sigma_2.0": 94.73684210526297,
+    "mu_parity_at_sigma_3.0": null
+  },
+  "corner_check": {
+    "cases": 1350,
+    "interior_optima": 0,
+    "grid": {
+      "delta": [
+        5.0,
+        5000.0,
+        25
+      ],
+      "mu": [
+        1.0,
+        3.0,
+        8.0,
+        15.0,
+        30.0,
+        60.0
+      ],
+      "pi": [
+        0.0,
+        0.2,
+        0.4
+      ],
+      "sigma": [
+        1.05,
+        2.2,
+        4.0
+      ],
+      "phi_resolution": 300
+    }
+  },
+  "radial_corner_check": {
+    "cases": 576,
+    "interior": 0,
+    "full_cell": 91,
+    "pad_limited": 0,
+    "range_limited": 0,
+    "no_drones": 485,
+    "label_changed_on_refinement": 0,
+    "method": "exact coverage candidates {0, 1, truck capacity-duration transition}; replenishment-aware hub optimisation",
+    "unstable_cases": [],
+    "partial_allocations": 0,
+    "extremal_allocations": 576,
+    "partial_cases": [],
+    "grid": {
+      "delta": [
+        5.0,
+        5000.0,
+        16
+      ],
+      "mu": [
+        1.0,
+        8.0,
+        30.0,
+        60.0
+      ],
+      "pi": [
+        0.0,
+        0.2,
+        0.4
+      ],
+      "sigma": [
+        1.05,
+        2.2,
+        4.0
+      ],
+      "range_constraint": "flown radius only; no full-cell floor for partial coverage",
+      "full_boundary": "globally minimised using equal-disc cost and capacity geometry"
+    }
+  },
+  "radial_short_shift_stress_case": {
+    "scenario_changes": {
+      "zone__demand_density": 440.0,
+      "drone__span_of_control": 300.0,
+      "truck__wage": 90.0,
+      "truck__parcels_per_stop": 4.2,
+      "truck__shift_hours": 3.0,
+      "hub__cost_per_day": 11.0,
+      "zone__linehaul_km": 3.5,
+      "drone__range_km": 3.0
+    },
+    "compatibility_argument_checks": [
+      {
+        "resolution": [
+          90,
+          180
+        ],
+        "coverage": 0.8899298210766049,
+        "phi": 0.7119438568612839,
+        "rho": 0.7789926695405107,
+        "radius_km": 0.6030263063937681,
+        "binding": "interior",
+        "cost_per_parcel": 0.9928296103896196,
+        "saving_pct": 1.004801534580569,
+        "stop_survival": 0.651394924943642,
+        "residual_sigma": 1.8573000108763225,
+        "residual_truck_binding": "capacity",
+        "residual_parcels_per_tour": 150,
+        "residual_local_access_factor": 0.8041458479755071,
+        "pad_utilisation": 0.297032064198826,
+        "range_utilisation": 0.4623201682352222
+      },
+      {
+        "resolution": [
+          360,
+          720
+        ],
+        "coverage": 0.8899298210766049,
+        "phi": 0.7119438568612839,
+        "rho": 0.7789926695405107,
+        "radius_km": 0.6030263063937681,
+        "binding": "interior",
+        "cost_per_parcel": 0.9928296103896196,
+        "saving_pct": 1.004801534580569,
+        "stop_survival": 0.651394924943642,
+        "residual_sigma": 1.8573000108763225,
+        "residual_truck_binding": "capacity",
+        "residual_parcels_per_tour": 150,
+        "residual_local_access_factor": 0.8041458479755071,
+        "pad_utilisation": 0.297032064198826,
+        "range_utilisation": 0.4623201682352222
+      },
+      {
+        "resolution": [
+          720,
+          1440
+        ],
+        "coverage": 0.8899298210766049,
+        "phi": 0.7119438568612839,
+        "rho": 0.7789926695405107,
+        "radius_km": 0.6030263063937681,
+        "binding": "interior",
+        "cost_per_parcel": 0.9928296103896196,
+        "saving_pct": 1.004801534580569,
+        "stop_survival": 0.651394924943642,
+        "residual_sigma": 1.8573000108763225,
+        "residual_truck_binding": "capacity",
+        "residual_parcels_per_tour": 150,
+        "residual_local_access_factor": 0.8041458479755071,
+        "pad_utilisation": 0.297032064198826,
+        "range_utilisation": 0.4623201682352222
+      }
+    ],
+    "method": "exact coverage candidates; legacy grid arguments do not affect the solution",
+    "truck_only_cost": 1.0029068336444928,
+    "truck_only_binding": "capacity",
+    "optimal_full_radial_cost": 1.0138409611511325,
+    "optimal_full_radial_rho": 0.8911344868614826,
+    "full_residual_truck_binding": "duration",
+    "full_residual_parcels_per_tour": 110.69238427121421,
+    "full_stop_survival": 0.6082780160860009,
+    "scattered_endpoint_cost": 1.0145476151774597,
+    "scattered_endpoint_introduce": false,
+    "closed_form_interior_regime": false,
+    "four_hour_shift_control": {
+      "binding": "full-cell",
+      "phi": 0.8,
+      "cost_per_parcel": 0.9912902604351309
+    }
+  }
+}

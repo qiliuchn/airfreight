@@ -1,0 +1,54 @@
+{
+ "route_id": "RouteID_0e0d620a-18c3-4c66-8f23-6d80d0a5fa78",
+ "zone": "Chicago|1",
+ "wage": 45.0,
+ "stops": 169,
+ "parcels": 265,
+ "clearable": 109,
+ "drive_s": 13897.6,
+ "service_s": 17859.3,
+ "policies": {
+  "inverse_rule": {
+   "hub_density": 0.10550458715596331,
+   "cell_km": 1.7369583007693596,
+   "cleared": 81,
+   "beyond": 28,
+   "partial": 0,
+   "parcels_flown": 86,
+   "stops_kept": 88,
+   "drive_saved_min": 39.583333333333336,
+   "doorstep_saved_min": 105.96666666666667,
+   "saved_min": 145.55,
+   "saved_share": 0.2749953553400993,
+   "net_saving_percent": 2.38121154209519
+  },
+  "two_radii": {
+   "hub_density": 0.11926605504587157,
+   "cell_km": 1.633678661417778,
+   "cleared": 109,
+   "beyond": 0,
+   "partial": 0,
+   "parcels_flown": 149,
+   "stops_kept": 60,
+   "drive_saved_min": 55.55666666666672,
+   "doorstep_saved_min": 161.90166666666664,
+   "saved_min": 217.45833333333337,
+   "saved_share": 0.4108555935875354,
+   "net_saving_percent": 0.8141973775634306
+  },
+  "all_eligible": {
+   "hub_density": 0.16055045871559634,
+   "cell_km": 1.4080539274176191,
+   "cleared": 109,
+   "beyond": 0,
+   "partial": 25,
+   "parcels_flown": 194,
+   "stops_kept": 60,
+   "drive_saved_min": 55.55666666666672,
+   "doorstep_saved_min": 186.6074314215593,
+   "saved_min": 242.16409808822604,
+   "saved_share": 0.4575335087900129,
+   "net_saving_percent": -4.0248002039506625
+  }
+ }
+}

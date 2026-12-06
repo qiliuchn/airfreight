@@ -1,0 +1,1977 @@
+{
+  "runs": [
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 22.442819971119533,
+      "n_air": 273,
+      "leg_optimised": 1.5109403983430225,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9014409872320821,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.06326042130255863,
+      "theory": {
+        "hubs": 0.5899706945817472,
+        "leg_km": 2.2185224831112733,
+        "cycle_s": 536.2226979733529,
+        "fleet": 3.986622999638489,
+        "cost": 1.5600863982407882,
+        "truck_km": 0.32393184298371486
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.557935239280358,
+        "cycle_s": 484.9950630206893,
+        "fleet": 4.0,
+        "cost": 1.6536272543989894,
+        "truck_km": 0.382225136850906
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 22.442819971119533,
+      "n_air": 273,
+      "leg_optimised": 1.5203044339869942,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9005494408338359,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.06326042130255863,
+      "theory": {
+        "hubs": 0.5899706945817472,
+        "leg_km": 2.2185224831112733,
+        "cycle_s": 536.2226979733529,
+        "fleet": 3.986622999638489,
+        "cost": 1.5600863982407882,
+        "truck_km": 0.32393184298371486
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5544593584348312,
+        "cycle_s": 484.51539146400677,
+        "fleet": 4.0,
+        "cost": 1.6525071824489193,
+        "truck_km": 0.3776865187155441
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 22.442819971119533,
+      "n_air": 273,
+      "leg_optimised": 1.5410811484345266,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9001406019793536,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.06326042130255863,
+      "theory": {
+        "hubs": 0.5899706945817472,
+        "leg_km": 2.2185224831112733,
+        "cycle_s": 536.2226979733529,
+        "fleet": 3.986622999638489,
+        "cost": 1.5600863982407882,
+        "truck_km": 0.32393184298371486
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5528654143103324,
+        "cycle_s": 484.2954271748258,
+        "fleet": 4.0,
+        "cost": 1.651993548011154,
+        "truck_km": 0.37707048279661176
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 1.0,
+      "seed": 0,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.4932850653229497,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.8981084570991522,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 0.9376632446290295,
+        "leg_km": 1.759768777058857,
+        "cycle_s": 481.17225324706277,
+        "fleet": 7.167789284481029,
+        "cost": 1.3665449510813428,
+        "truck_km": 0.2705805799632581
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5385414561302355,
+        "cycle_s": 482.3187209459724,
+        "fleet": 8.0,
+        "cost": 1.3829627735959213,
+        "truck_km": 0.300540503094461
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 1.0,
+      "seed": 1,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.5460267390864182,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9105407111079521,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 0.9376632446290295,
+        "leg_km": 1.759768777058857,
+        "cycle_s": 481.17225324706277,
+        "fleet": 7.167789284481029,
+        "cost": 1.3665449510813428,
+        "truck_km": 0.2705805799632581
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5869225988272266,
+        "cycle_s": 488.9953186381572,
+        "fleet": 8.0,
+        "cost": 1.398553170176109,
+        "truck_km": 0.2959781667337341
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 1.0,
+      "seed": 2,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.5671311717432452,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9118067481939998,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 0.9376632446290295,
+        "leg_km": 1.759768777058857,
+        "cycle_s": 481.17225324706277,
+        "fleet": 7.167789284481029,
+        "cost": 1.3665449510813428,
+        "truck_km": 0.2705805799632581
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.591849486652748,
+        "cycle_s": 489.6752291580792,
+        "fleet": 8.0,
+        "cost": 1.4001408163296332,
+        "truck_km": 0.32913517810211135
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 17.428123933616632,
+      "n_air": 212,
+      "leg_optimised": 1.5357732867350082,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9302870355868874,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.02595658661295182,
+      "theory": {
+        "hubs": 0.6068929241134444,
+        "leg_km": 2.187373856614113,
+        "cycle_s": 532.4848627936935,
+        "fleet": 3.074259011771869,
+        "cost": 1.096503572227393,
+        "truck_km": 0.40830327684606454
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5463638173452114,
+        "cycle_s": 483.3982067936392,
+        "fleet": 3.0,
+        "cost": 1.1526699302290404,
+        "truck_km": 0.47816365380385184
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 17.428123933616632,
+      "n_air": 212,
+      "leg_optimised": 1.5258219086855136,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9256214296369604,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.02595658661295182,
+      "theory": {
+        "hubs": 0.6068929241134444,
+        "leg_km": 2.187373856614113,
+        "cycle_s": 532.4848627936935,
+        "fleet": 3.074259011771869,
+        "cost": 1.096503572227393,
+        "truck_km": 0.40830327684606454
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5287960312006956,
+        "cycle_s": 480.97385230569597,
+        "fleet": 3.0,
+        "cost": 1.148648155110273,
+        "truck_km": 0.4705066513397352
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 17.428123933616632,
+      "n_air": 212,
+      "leg_optimised": 1.4698561186569978,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9126764682493903,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.02595658661295182,
+      "theory": {
+        "hubs": 0.6068929241134444,
+        "leg_km": 2.187373856614113,
+        "cycle_s": 532.4848627936935,
+        "fleet": 3.074259011771869,
+        "cost": 1.096503572227393,
+        "truck_km": 0.40830327684606454
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.4800533135887624,
+        "cycle_s": 474.2473572752492,
+        "fleet": 3.0,
+        "cost": 1.1374895351623646,
+        "truck_km": 0.4679354179610296
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 1.0,
+      "seed": 0,
+      "delta": 34.938455998995614,
+      "n_air": 425,
+      "leg_optimised": 1.5359815917174815,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9309170743240295,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.023175930079384382,
+      "theory": {
+        "hubs": 0.9648966236768071,
+        "leg_km": 1.7347570485766552,
+        "cycle_s": 478.1708458291986,
+        "fleet": 5.534384789689798,
+        "cost": 0.9607926043875786,
+        "truck_km": 0.3365502180635661
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5404884878954843,
+        "cycle_s": 482.5874113295768,
+        "fleet": 6.0,
+        "cost": 0.9708557755216964,
+        "truck_km": 0.3738864086165547
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 1.0,
+      "seed": 1,
+      "delta": 34.938455998995614,
+      "n_air": 425,
+      "leg_optimised": 1.5385823904738125,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9343240145401536,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.023175930079384382,
+      "theory": {
+        "hubs": 0.9648966236768071,
+        "leg_km": 1.7347570485766552,
+        "cycle_s": 478.1708458291986,
+        "fleet": 5.534384789689798,
+        "cost": 0.9607926043875786,
+        "truck_km": 0.3365502180635661
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5532867328812725,
+        "cycle_s": 484.3535691376156,
+        "fleet": 6.0,
+        "cost": 0.9737856645142148,
+        "truck_km": 0.36890501583385715
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 1.0,
+      "seed": 2,
+      "delta": 34.938455998995614,
+      "n_air": 425,
+      "leg_optimised": 1.4743648589911849,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.914885270084547,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.023175930079384382,
+      "theory": {
+        "hubs": 0.9648966236768071,
+        "leg_km": 1.7347570485766552,
+        "cycle_s": 478.1708458291986,
+        "fleet": 5.534384789689798,
+        "cost": 0.9607926043875786,
+        "truck_km": 0.3365502180635661
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.4802646667523849,
+        "cycle_s": 474.2765240118291,
+        "fleet": 6.0,
+        "cost": 0.9570687984126865,
+        "truck_km": 0.3733872197969937
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 2.0,
+      "seed": 0,
+      "delta": 69.95912012975357,
+      "n_air": 851,
+      "leg_optimised": 1.500848189278653,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9623202874657895,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.021650921485611877,
+      "theory": {
+        "hubs": 1.532878996048178,
+        "leg_km": 1.3763380530216398,
+        "cycle_s": 435.1605663625968,
+        "fleet": 10.085012036344496,
+        "cost": 0.8533364515877687,
+        "truck_km": 0.2859447814971238
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.6542074240784537,
+        "cycle_s": 498.2806245228266,
+        "fleet": 12.0,
+        "cost": 0.9069728738872345,
+        "truck_km": 0.31056907946867585
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 2.0,
+      "seed": 1,
+      "delta": 69.95912012975357,
+      "n_air": 851,
+      "leg_optimised": 1.5132419169764204,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9652538669852329,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.021650921485611877,
+      "theory": {
+        "hubs": 1.532878996048178,
+        "leg_km": 1.3763380530216398,
+        "cycle_s": 435.1605663625968,
+        "fleet": 10.085012036344496,
+        "cost": 0.8533364515877687,
+        "truck_km": 0.2859447814971238
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.6652145297805907,
+        "cycle_s": 499.7996051097215,
+        "fleet": 12.0,
+        "cost": 0.9094927192154015,
+        "truck_km": 0.31140692303975204
+      }
+    },
+    {
+      "city": "nairobi",
+      "name": "Nairobi (Westlands/Karen)",
+      "mult": 2.0,
+      "seed": 2,
+      "delta": 69.95912012975357,
+      "n_air": 851,
+      "leg_optimised": 1.498274107360995,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9617934155966361,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.021650921485611877,
+      "theory": {
+        "hubs": 1.532878996048178,
+        "leg_km": 1.3763380530216398,
+        "cycle_s": 435.1605663625968,
+        "fleet": 10.085012036344496,
+        "cost": 0.8533364515877687,
+        "truck_km": 0.2859447814971238
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.6522305441892886,
+        "cycle_s": 498.0078150981218,
+        "fleet": 12.0,
+        "cost": 0.9065203088180999,
+        "truck_km": 0.30057143272068637
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.320615429790113,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9673200384484247,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 0.8544523888579028,
+        "leg_km": 1.843465948592341,
+        "cycle_s": 491.21591383108085,
+        "fleet": 7.317404816601341,
+        "cost": 1.6947405200920083,
+        "truck_km": 0.307947637026615
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.3373333158835152,
+        "cycle_s": 454.55199759192516,
+        "fleet": 7.0,
+        "cost": 1.642146446493035,
+        "truck_km": 0.36600104419763757
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.3577323481587846,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.981342822831023,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 0.8544523888579028,
+        "leg_km": 1.843465948592341,
+        "cycle_s": 491.21591383108085,
+        "fleet": 7.317404816601341,
+        "cost": 1.6947405200920083,
+        "truck_km": 0.307947637026615
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.3850827859535033,
+        "cycle_s": 461.1414244615834,
+        "fleet": 7.0,
+        "cost": 1.6607393269402255,
+        "truck_km": 0.3608466836883515
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 44.96784807400141,
+      "n_air": 547,
+      "leg_optimised": 1.3034222814545449,
+      "completed": true,
+      "within_operating_window": true,
+      "utilisation": 0.9707368809623189,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 0.8544523888579028,
+        "leg_km": 1.843465948592341,
+        "cycle_s": 491.21591383108085,
+        "fleet": 7.317404816601341,
+        "cost": 1.6947405200920083,
+        "truck_km": 0.307947637026615
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.3489681249841616,
+        "cycle_s": 456.15760124781434,
+        "fleet": 7.0,
+        "cost": 1.646676855193218,
+        "truck_km": 0.36472692693962494
+      }
+    }
+  ],
+  "excluded_runs": [
+    {
+      "city": "manhattan",
+      "name": "New York (Midtown/Upper West)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.8807129042675221,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.114915003061601,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.07805780362489156,
+      "theory": {
+        "hubs": 3.1289507816097015,
+        "leg_km": 0.9633402101514926,
+        "cycle_s": 385.6008252181791,
+        "fleet": 36.75389129258243,
+        "cost": 1.1391574429186886,
+        "truck_km": 0.2000691243539504
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.0948829003047442,
+        "cycle_s": 421.0938402420546,
+        "fleet": 36.0,
+        "cost": 1.221194604490372,
+        "truck_km": 0.23862397314417977
+      }
+    },
+    {
+      "city": "manhattan",
+      "name": "New York (Midtown/Upper West)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.8731761019651139,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1121228901669784,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.07805780362489156,
+      "theory": {
+        "hubs": 3.1289507816097015,
+        "leg_km": 0.9633402101514926,
+        "cycle_s": 385.6008252181791,
+        "fleet": 36.75389129258243,
+        "cost": 1.1391574429186886,
+        "truck_km": 0.2000691243539504
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.0872411821315362,
+        "cycle_s": 420.03928313415196,
+        "fleet": 36.0,
+        "cost": 1.2184676989820995,
+        "truck_km": 0.20756853535223546
+      }
+    },
+    {
+      "city": "manhattan",
+      "name": "New York (Midtown/Upper West)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.860549087877191,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1125503497562166,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.07805780362489156,
+      "theory": {
+        "hubs": 3.1289507816097015,
+        "leg_km": 0.9633402101514926,
+        "cycle_s": 385.6008252181791,
+        "fleet": 36.75389129258243,
+        "cost": 1.1391574429186886,
+        "truck_km": 0.2000691243539504
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.0884110938917964,
+        "cycle_s": 420.2007309570679,
+        "fleet": 36.0,
+        "cost": 1.2188851756216375,
+        "truck_km": 0.20611901681450243
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 2.0,
+      "seed": 0,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.489292623020085,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.2078227964902586,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 1.4884476209160367,
+        "leg_km": 1.3967294039620108,
+        "cycle_s": 437.60752847544126,
+        "fleet": 13.037653489981828,
+        "cost": 1.2135143182642656,
+        "truck_km": 0.2329730687937102
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5687348451730625,
+        "cycle_s": 486.48540863388257,
+        "fleet": 12.0,
+        "cost": 1.2609673334806883,
+        "truck_km": 0.2426145504723119
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 2.0,
+      "seed": 1,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.522681975003227,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.2260537034143986,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 1.4884476209160367,
+        "leg_km": 1.3967294039620108,
+        "cycle_s": 437.60752847544126,
+        "fleet": 13.037653489981828,
+        "cost": 1.2135143182642656,
+        "truck_km": 0.2329730687937102
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.6219451545486618,
+        "cycle_s": 493.82843132771535,
+        "fleet": 12.0,
+        "cost": 1.278113886436571,
+        "truck_km": 0.2438856701538725
+      }
+    },
+    {
+      "city": "phoenix",
+      "name": "Phoenix (north suburbs)",
+      "mult": 2.0,
+      "seed": 2,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.5424794232182402,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.2305176213435876,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.0587205486810901,
+      "theory": {
+        "hubs": 1.4884476209160367,
+        "leg_km": 1.3967294039620108,
+        "cycle_s": 437.60752847544126,
+        "fleet": 13.037653489981828,
+        "cost": 1.2135143182642656,
+        "truck_km": 0.2329730687937102
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.634973933370681,
+        "cycle_s": 495.62640280515393,
+        "fleet": 12.0,
+        "cost": 1.282312295516385,
+        "truck_km": 0.2429420725267186
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 259.94211263252737,
+      "n_air": 3162,
+      "leg_optimised": 0.8875758507869798,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.034740082879684,
+      "pad_shortfall": 2,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 2.9207187318077104,
+        "leg_km": 0.9970895993425984,
+        "cycle_s": 389.6507519211118,
+        "fleet": 33.55325919320685,
+        "cost": 1.1898568526899387,
+        "truck_km": 0.195831332777761
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1781747251334043,
+        "cycle_s": 432.5881120684098,
+        "fleet": 36.0,
+        "cost": 1.3039292671614353,
+        "truck_km": 0.20980554666793774
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 259.94211263252737,
+      "n_air": 3162,
+      "leg_optimised": 0.8737854199514207,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.0315831277310454,
+      "pad_shortfall": 2,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 2.9207187318077104,
+        "leg_km": 0.9970895993425984,
+        "cycle_s": 389.6507519211118,
+        "fleet": 33.55325919320685,
+        "cost": 1.1898568526899387,
+        "truck_km": 0.195831332777761
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1686108778387911,
+        "cycle_s": 431.26830114175317,
+        "fleet": 36.0,
+        "cost": 1.3004059966780115,
+        "truck_km": 0.20865256198490398
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 259.94211263252737,
+      "n_air": 3162,
+      "leg_optimised": 0.850790916093317,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.0487047875077096,
+      "pad_shortfall": 2,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 2.9207187318077104,
+        "leg_km": 0.9970895993425984,
+        "cycle_s": 389.6507519211118,
+        "fleet": 33.55325919320685,
+        "cost": 1.1898568526899387,
+        "truck_km": 0.195831332777761
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.2204801416783353,
+        "cycle_s": 438.4262595516103,
+        "fleet": 36.0,
+        "cost": 1.31951435763916,
+        "truck_km": 0.20639580307129007
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 1.0,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9267783532741543,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1410511341023033,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 3.1253154231244475,
+        "leg_km": 0.9639003246872261,
+        "cycle_s": 385.6680389624671,
+        "fleet": 36.76029783138984,
+        "cost": 1.1738468672122602,
+        "truck_km": 0.19296773864062555
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1664147312474467,
+        "cycle_s": 430.9652329121476,
+        "fleet": 36.0,
+        "cost": 1.2836936834211046,
+        "truck_km": 0.2043320887029913
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 1.0,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9129686350031602,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1434876410132482,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 3.1253154231244475,
+        "leg_km": 0.9639003246872261,
+        "cycle_s": 385.6680389624671,
+        "fleet": 36.76029783138984,
+        "cost": 1.1738468672122602,
+        "truck_km": 0.19296773864062555
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.173083193391787,
+        "cycle_s": 431.88548068806654,
+        "fleet": 36.0,
+        "cost": 1.2861503094126354,
+        "truck_km": 0.23428861272049237
+      }
+    },
+    {
+      "city": "sanfrancisco",
+      "name": "San Francisco (central/hilly)",
+      "mult": 1.0,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.8551530417703452,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1604187536159873,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.07658682024259704,
+      "theory": {
+        "hubs": 3.1253154231244475,
+        "leg_km": 0.9639003246872261,
+        "cycle_s": 385.6680389624671,
+        "fleet": 36.76029783138984,
+        "cost": 1.1738468672122602,
+        "truck_km": 0.19296773864062555
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.2194218608282525,
+        "cycle_s": 438.28021679429884,
+        "fleet": 36.0,
+        "cost": 1.3032212280702382,
+        "truck_km": 0.20708984878735648
+      }
+    },
+    {
+      "city": "chongqing",
+      "name": "Chongqing (Yuzhong)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7076600756914678,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9824454678296184,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.03000160317591454,
+      "theory": {
+        "hubs": 3.7015318390438634,
+        "leg_km": 0.8857033951666029,
+        "cycle_s": 376.2844074199923,
+        "fleet": 35.86588850680755,
+        "cost": 0.7361160761395492,
+        "truck_km": 0.23891639541860518
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 1.0310888263936722,
+        "cycle_s": 412.29025804232674,
+        "fleet": 40.0,
+        "cost": 0.8040547103891758,
+        "truck_km": 0.2556814275969886
+      }
+    },
+    {
+      "city": "chongqing",
+      "name": "Chongqing (Yuzhong)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7752705366550237,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9931525367977827,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.03000160317591454,
+      "theory": {
+        "hubs": 3.7015318390438634,
+        "leg_km": 0.8857033951666029,
+        "cycle_s": 376.2844074199923,
+        "fleet": 35.86588850680755,
+        "cost": 0.7361160761395492,
+        "truck_km": 0.23891639541860518
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.9881446892285063,
+        "cycle_s": 406.3639671135339,
+        "fleet": 39.0,
+        "cost": 0.7938535647193962,
+        "truck_km": 0.25710356649094307
+      }
+    },
+    {
+      "city": "chongqing",
+      "name": "Chongqing (Yuzhong)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7023931238047912,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9780315124685999,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.03000160317591454,
+      "theory": {
+        "hubs": 3.7015318390438634,
+        "leg_km": 0.8857033951666029,
+        "cycle_s": 376.2844074199923,
+        "fleet": 35.86588850680755,
+        "cost": 0.7361160761395492,
+        "truck_km": 0.23891639541860518
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 1.0176660155566868,
+        "cycle_s": 410.43791014682273,
+        "fleet": 40.0,
+        "cost": 0.800866194850504,
+        "truck_km": 0.2566368484050939
+      }
+    },
+    {
+      "city": "shenzhen",
+      "name": "Shenzhen (Nanshan)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7376341232306552,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9591845562580877,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.024082869065486612,
+      "theory": {
+        "hubs": 3.7243545646586194,
+        "leg_km": 0.882985443854144,
+        "cycle_s": 375.9582532624973,
+        "fleet": 35.83480082839707,
+        "cost": 0.729431769191027,
+        "truck_km": 0.20366781858565508
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.8874306818345388,
+        "cycle_s": 392.4654340931663,
+        "fleet": 39.0,
+        "cost": 0.7629017996029825,
+        "truck_km": 0.2131816198612222
+      }
+    },
+    {
+      "city": "shenzhen",
+      "name": "Shenzhen (Nanshan)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7347919816156129,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9854001174495527,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.024082869065486612,
+      "theory": {
+        "hubs": 3.7243545646586194,
+        "leg_km": 0.882985443854144,
+        "cycle_s": 375.9582532624973,
+        "fleet": 35.83480082839707,
+        "cost": 0.729431769191027,
+        "truck_km": 0.20366781858565508
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.890244115702708,
+        "cycle_s": 392.85368796697367,
+        "fleet": 38.0,
+        "cost": 0.7635648287993915,
+        "truck_km": 0.21423643433632797
+      }
+    },
+    {
+      "city": "shenzhen",
+      "name": "Shenzhen (Nanshan)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7477982744864345,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9911267626713083,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.024082869065486612,
+      "theory": {
+        "hubs": 3.7243545646586194,
+        "leg_km": 0.882985443854144,
+        "cycle_s": 375.9582532624973,
+        "fleet": 35.83480082839707,
+        "cost": 0.729431769191027,
+        "truck_km": 0.20366781858565508
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.9067880736253348,
+        "cycle_s": 395.13675416029616,
+        "fleet": 38.0,
+        "cost": 0.7674636683104127,
+        "truck_km": 0.24554912320340289
+      }
+    },
+    {
+      "city": "paris",
+      "name": "Paris (11e/12e)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9147048890001559,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1415002209725045,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.0634498748345989,
+      "theory": {
+        "hubs": 3.231870937319312,
+        "leg_km": 0.947877140126686,
+        "cycle_s": 383.7452568152023,
+        "fleet": 36.577026112560134,
+        "cost": 1.0397611991626805,
+        "truck_km": 0.20085020860039737
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1676438345920765,
+        "cycle_s": 431.1348491737066,
+        "fleet": 36.0,
+        "cost": 1.1387215477314414,
+        "truck_km": 0.21376159229343134
+      }
+    },
+    {
+      "city": "paris",
+      "name": "Paris (11e/12e)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9161149148573744,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1417392991312008,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.0634498748345989,
+      "theory": {
+        "hubs": 3.231870937319312,
+        "leg_km": 0.947877140126686,
+        "cycle_s": 383.7452568152023,
+        "fleet": 36.577026112560134,
+        "cost": 1.0397611991626805,
+        "truck_km": 0.20085020860039737
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1682981662681506,
+        "cycle_s": 431.2251469450047,
+        "fleet": 36.0,
+        "cost": 1.138936359497502,
+        "truck_km": 0.21732838392082313
+      }
+    },
+    {
+      "city": "paris",
+      "name": "Paris (11e/12e)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9355173152092998,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1457983542963515,
+      "pad_shortfall": 6,
+      "replenishment_model_per_air_parcel": 0.0634498748345989,
+      "theory": {
+        "hubs": 3.231870937319312,
+        "leg_km": 0.947877140126686,
+        "cycle_s": 383.7452568152023,
+        "fleet": 36.577026112560134,
+        "cost": 1.0397611991626805,
+        "truck_km": 0.20085020860039737
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1794073716592812,
+        "cycle_s": 432.7582172889808,
+        "fleet": 36.0,
+        "cost": 1.1425834212505173,
+        "truck_km": 0.21690268910486382
+      }
+    },
+    {
+      "city": "saopaulo",
+      "name": "Sao Paulo (Pinheiros/Butanta)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7479097103913436,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9599850981704399,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0279516973374288,
+      "theory": {
+        "hubs": 3.6831431773793706,
+        "leg_km": 0.8879116478950709,
+        "cycle_s": 376.54939774740853,
+        "fleet": 35.89114629945343,
+        "cost": 0.7663589016915889,
+        "truck_km": 0.20549317340276843
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.9627869817655114,
+        "cycle_s": 402.86460348364056,
+        "fleet": 40.0,
+        "cost": 0.8195909358716803,
+        "truck_km": 0.21770977995775573
+      }
+    },
+    {
+      "city": "saopaulo",
+      "name": "Sao Paulo (Pinheiros/Butanta)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7370909877078324,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9665001537595068,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0279516973374288,
+      "theory": {
+        "hubs": 3.6831431773793706,
+        "leg_km": 0.8879116478950709,
+        "cycle_s": 376.54939774740853,
+        "fleet": 35.89114629945343,
+        "cost": 0.7663589016915889,
+        "truck_km": 0.20549317340276843
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.9825992253456807,
+        "cycle_s": 405.5986930977039,
+        "fleet": 40.0,
+        "cost": 0.8244960908868547,
+        "truck_km": 0.21953460858506096
+      }
+    },
+    {
+      "city": "saopaulo",
+      "name": "Sao Paulo (Pinheiros/Butanta)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.7420520327689165,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 0.9868308482600676,
+      "pad_shortfall": 0,
+      "replenishment_model_per_air_parcel": 0.0279516973374288,
+      "theory": {
+        "hubs": 3.6831431773793706,
+        "leg_km": 0.8879116478950709,
+        "cycle_s": 376.54939774740853,
+        "fleet": 35.89114629945343,
+        "cost": 0.7663589016915889,
+        "truck_km": 0.20549317340276843
+      },
+      "sim": {
+        "hubs": 4.0,
+        "leg_km": 0.9694010790399117,
+        "cycle_s": 403.7773489075078,
+        "fleet": 39.0,
+        "cost": 0.8212284673448371,
+        "truck_km": 0.2183921460013878
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 1.0,
+      "seed": 0,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.314771236600274,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1876469023363259,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 1.3563586209297758,
+        "leg_km": 1.4631598930315184,
+        "cycle_s": 445.5791871637822,
+        "fleet": 13.275153343060397,
+        "cost": 1.5013016479915513,
+        "truck_km": 0.2709153899454703
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5098477270320236,
+        "cycle_s": 478.35898633041927,
+        "fleet": 12.0,
+        "cost": 1.5264238303419984,
+        "truck_km": 0.32505452662053935
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 1.0,
+      "seed": 1,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.348369580720406,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1961295942521781,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 1.3563586209297758,
+        "leg_km": 1.4631598930315184,
+        "cycle_s": 445.5791871637822,
+        "fleet": 13.275153343060397,
+        "cost": 1.5013016479915513,
+        "truck_km": 0.2709153899454703
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5346060488784659,
+        "cycle_s": 481.7756347452283,
+        "fleet": 12.0,
+        "cost": 1.5360643251472654,
+        "truck_km": 0.31868818607380395
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 1.0,
+      "seed": 2,
+      "delta": 89.93569614800282,
+      "n_air": 1094,
+      "leg_optimised": 1.3085962630985009,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1990984484712266,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 1.3563586209297758,
+        "leg_km": 1.4631598930315184,
+        "cycle_s": 445.5791871637822,
+        "fleet": 13.275153343060397,
+        "cost": 1.5013016479915513,
+        "truck_km": 0.2709153899454703
+      },
+      "sim": {
+        "hubs": 1.0,
+        "leg_km": 1.5432712048218293,
+        "cycle_s": 482.97142626541245,
+        "fleet": 12.0,
+        "cost": 1.539438398373106,
+        "truck_km": 0.32794690783670144
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 2.0,
+      "seed": 0,
+      "delta": 179.95360042776798,
+      "n_air": 2189,
+      "leg_optimised": 1.0653013112521583,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.0798425522452046,
+      "pad_shortfall": 2,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 2.153741080115889,
+        "leg_km": 1.16113390938229,
+        "cycle_s": 409.3360691258748,
+        "fleet": 24.401869698162855,
+        "cost": 1.347679151668208,
+        "truck_km": 0.2447151953353604
+      },
+      "sim": {
+        "hubs": 2.0,
+        "leg_km": 1.1937607816508562,
+        "cycle_s": 434.7389878678182,
+        "fleet": 24.0,
+        "cost": 1.4032610731989092,
+        "truck_km": 0.278060336828289
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 2.0,
+      "seed": 1,
+      "delta": 179.95360042776798,
+      "n_air": 2189,
+      "leg_optimised": 1.0689462309797828,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.0930096476713491,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 2.153741080115889,
+        "leg_km": 1.16113390938229,
+        "cycle_s": 409.3360691258748,
+        "fleet": 24.401869698162855,
+        "cost": 1.347679151668208,
+        "truck_km": 0.2447151953353604
+      },
+      "sim": {
+        "hubs": 2.0,
+        "leg_km": 1.2321738544494756,
+        "cycle_s": 440.0399919140276,
+        "fleet": 24.0,
+        "cost": 1.418218509775841,
+        "truck_km": 0.28140658589256967
+      }
+    },
+    {
+      "city": "bergen",
+      "name": "Bergen",
+      "mult": 2.0,
+      "seed": 2,
+      "delta": 179.95360042776798,
+      "n_air": 2189,
+      "leg_optimised": 1.063624298831242,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.0918967283739216,
+      "pad_shortfall": 3,
+      "replenishment_model_per_air_parcel": 0.11789180809966408,
+      "theory": {
+        "hubs": 2.153741080115889,
+        "leg_km": 1.16113390938229,
+        "cycle_s": 409.3360691258748,
+        "fleet": 24.401869698162855,
+        "cost": 1.347679151668208,
+        "truck_km": 0.2447151953353604
+      },
+      "sim": {
+        "hubs": 2.0,
+        "leg_km": 1.2289270753681767,
+        "cycle_s": 439.5919364008084,
+        "fleet": 24.0,
+        "cost": 1.4169542658960965,
+        "truck_km": 0.28091234547691946
+      }
+    },
+    {
+      "city": "tokyo",
+      "name": "Tokyo (Setagaya)",
+      "mult": 0.5,
+      "seed": 0,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9299911138679868,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1275055189387242,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.03877322986977159,
+      "theory": {
+        "hubs": 3.497235460929732,
+        "leg_km": 0.9112060979639472,
+        "cycle_s": 379.34473175567365,
+        "fleet": 36.15758608782293,
+        "cost": 0.8995745602093678,
+        "truck_km": 0.18574656971205067
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1293418128270771,
+        "cycle_s": 425.8491701701366,
+        "fleet": 36.0,
+        "cost": 0.9772073733355094,
+        "truck_km": 0.20177012714105186
+      }
+    },
+    {
+      "city": "tokyo",
+      "name": "Tokyo (Setagaya)",
+      "mult": 0.5,
+      "seed": 1,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.9360908148173476,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1293385430177698,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.03877322986977159,
+      "theory": {
+        "hubs": 3.497235460929732,
+        "leg_km": 0.9112060979639472,
+        "cycle_s": 379.34473175567365,
+        "fleet": 36.15758608782293,
+        "cost": 0.8995745602093678,
+        "truck_km": 0.18574656971205067
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1343586061822983,
+        "cycle_s": 426.54148765315716,
+        "fleet": 36.0,
+        "cost": 0.9786531582330668,
+        "truck_km": 0.20402936188313714
+      }
+    },
+    {
+      "city": "tokyo",
+      "name": "Tokyo (Setagaya)",
+      "mult": 0.5,
+      "seed": 2,
+      "delta": 287.72846116819915,
+      "n_air": 3500,
+      "leg_optimised": 0.940385452547871,
+      "completed": true,
+      "within_operating_window": false,
+      "utilisation": 1.1317380803061734,
+      "pad_shortfall": 5,
+      "replenishment_model_per_air_parcel": 0.03877322986977159,
+      "theory": {
+        "hubs": 3.497235460929732,
+        "leg_km": 0.9112060979639472,
+        "cycle_s": 379.34473175567365,
+        "fleet": 36.15758608782293,
+        "cost": 0.8995745602093678,
+        "truck_km": 0.18574656971205067
+      },
+      "sim": {
+        "hubs": 3.0,
+        "leg_km": 1.1409258863733682,
+        "cycle_s": 427.4477723195248,
+        "fleet": 36.0,
+        "cost": 0.9805457764547031,
+        "truck_km": 0.20120793239583099
+      }
+    }
+  ],
+  "failures": [],
+  "duplicate_target_runs": [],
+  "overall": {
+    "hubs": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": 21.138423678008323,
+      "bias_ci95_pct": 17.25026463776298,
+      "bias_ci95_clustered_pct": 39.77042338890044,
+      "mape_pct": 32.72618321245213,
+      "rmse_rel_pct": 41.99593649596684,
+      "r2_vs_identity": NaN,
+      "ols_slope": -2.1656906346949174e-16,
+      "ols_intercept": 0.9999999999999996,
+      "corr": NaN
+    },
+    "leg_km": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": -14.869447577134942,
+      "bias_ci95_pct": 8.422954311022602,
+      "bias_ci95_clustered_pct": 24.017886953602595,
+      "mape_pct": 21.672026485980687,
+      "rmse_rel_pct": 23.131238978982932,
+      "r2_vs_identity": -23.960272988953687,
+      "ols_slope": -0.11511991059494234,
+      "ols_intercept": 1.7441856474767834,
+      "corr": -0.3570839718413975
+    },
+    "cycle_s": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": -1.6998798755070044,
+      "bias_ci95_pct": 4.066127985138789,
+      "bias_ci95_clustered_pct": 10.999635111422815,
+      "mape_pct": 7.216463527355733,
+      "rmse_rel_pct": 8.720884810052334,
+      "r2_vs_identity": -9.962307754109478,
+      "ols_slope": -0.1323878971841835,
+      "ols_intercept": 546.4423515915256,
+      "corr": -0.3570839718413969
+    },
+    "fleet": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": 5.432396907020218,
+      "bias_ci95_pct": 3.947961042171237,
+      "bias_ci95_clustered_pct": 11.523417643689633,
+      "mape_pct": 7.683456408345335,
+      "rmse_rel_pct": 9.923934344245207,
+      "r2_vs_identity": 0.9087729169621038,
+      "ols_slope": 1.2407910569207539,
+      "ols_intercept": -1.019097741392438,
+      "corr": 0.9856185549487129
+    },
+    "cost": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": 2.81078658699637,
+      "bias_ci95_pct": 1.52716830248371,
+      "bias_ci95_clustered_pct": 5.895315930755798,
+      "mape_pct": 3.736705762025408,
+      "rmse_rel_pct": 4.268636217009503,
+      "r2_vs_identity": 0.9686371300509891,
+      "ols_slope": 0.9648598174407915,
+      "ols_intercept": 0.07504809338092697,
+      "corr": 0.9902082226920543
+    },
+    "truck_km": {
+      "n": 18,
+      "n_clusters": 3,
+      "bias_pct": 13.821924977236286,
+      "bias_ci95_pct": 2.102125385721596,
+      "bias_ci95_clustered_pct": 8.326895626640443,
+      "mape_pct": 13.821924977236286,
+      "rmse_rel_pct": 14.512079059190272,
+      "r2_vs_identity": 0.2593975138315199,
+      "ols_slope": 1.2173038793380315,
+      "ols_intercept": -0.025030343011945642,
+      "corr": 0.9730619972907179
+    },
+    "leg_diagnostic": {
+      "theory_km": 1.8533710278291469,
+      "lattice_km": 1.5308257404538363,
+      "optimised_km": 1.4862935213998147,
+      "lattice_bias_pct": -14.869447577134942,
+      "optimised_bias_pct": -17.716927027385665
+    }
+  },
+  "per_city": {
+    "phoenix": {
+      "hubs": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": 38.0740204045513,
+        "bias_ci95_pct": 27.54603701048658,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 38.0740204045513,
+        "rmse_rel_pct": 49.3682057226381,
+        "r2_vs_identity": NaN,
+        "ols_slope": -2.314398600189068e-16,
+        "ols_intercept": 1.0000000000000004,
+        "corr": NaN
+      },
+      "leg_km": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": -20.274800118392005,
+        "bias_ci95_pct": 8.48332753637864,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 20.274800118392005,
+        "rmse_rel_pct": 22.466315283894335,
+        "r2_vs_identity": -647.6661185009885,
+        "ols_slope": -0.03782242257514767,
+        "ols_intercept": 1.6389965655238747,
+        "corr": -0.45300379341680286
+      },
+      "cycle_s": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": -4.208161123594631,
+        "bias_ci95_pct": 4.768914545769819,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 5.418573741467748,
+        "rmse_rel_pct": 6.878152120489952,
+        "r2_vs_identity": -192.9736558216545,
+        "ols_slope": -0.04349578596141698,
+        "ols_intercept": 507.9253882518766,
+        "corr": -0.4530037934167963
+      },
+      "fleet": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": 5.972985498770711,
+        "bias_ci95_pct": 4.941432572688685,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 5.972985498770711,
+        "rmse_rel_pct": 8.213237288785628,
+        "r2_vs_identity": 0.9134057976045913,
+        "ols_slope": 1.2574004757497264,
+        "ols_intercept": -1.0127816563802357,
+        "corr": 1.0
+      },
+      "cost": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": 3.968875497069757,
+        "bias_ci95_pct": 1.760832169353975,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 3.968875497069757,
+        "rmse_rel_pct": 4.448307499630812,
+        "r2_vs_identity": 0.7202520092930158,
+        "ols_slope": 1.3373039490222107,
+        "ols_intercept": -0.43360037289688924,
+        "corr": 0.9990975131583403
+      },
+      "truck_km": {
+        "n": 6,
+        "n_clusters": 0,
+        "bias_pct": 15.51556544161844,
+        "bias_ci95_pct": 3.630426114530398,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 15.51556544161844,
+        "rmse_rel_pct": 16.05886277332257,
+        "r2_vs_identity": -0.7375114759505705,
+        "ols_slope": 1.3203579351172066,
+        "ols_intercept": -0.048711933199668024,
+        "corr": 0.9583043323378536
+      }
+    },
+    "nairobi": {
+      "hubs": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": 11.216159626409494,
+        "bias_ci95_pct": 28.402951875031828,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 34.39167869529712,
+        "rmse_rel_pct": 42.49452789109629,
+        "r2_vs_identity": NaN,
+        "ols_slope": 1.3422052737945586e-16,
+        "ols_intercept": 0.9999999999999999,
+        "corr": NaN
+      },
+      "leg_km": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": -7.428457821395582,
+        "bias_ci95_pct": 14.635055820260076,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 21.033615639087063,
+        "rmse_rel_pct": 22.38782246326306,
+        "r2_vs_identity": -39.52331919604046,
+        "ols_slope": -0.16438900850729557,
+        "ols_intercept": 1.8571039692948679,
+        "corr": -0.7950285424719093
+      },
+      "cycle_s": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": 1.7082827964220817,
+        "bias_ci95_pct": 6.986082450300743,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 8.517942762026632,
+        "rmse_rel_pct": 10.225149893397942,
+        "r2_vs_identity": -24.576516201962686,
+        "ols_slope": -0.1890473597833898,
+        "ols_intercept": 577.323134904207,
+        "corr": -0.7950285424719088
+      },
+      "fleet": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": 8.328693222295696,
+        "bias_ci95_pct": 6.0553577621736165,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 9.939032743407793,
+        "rmse_rel_pct": 12.071687667256647,
+        "r2_vs_identity": 0.9073930755750714,
+        "ols_slope": 1.288098014118869,
+        "ols_intercept": -1.0264203204332458,
+        "corr": 0.9998071494177857
+      },
+      "cost": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": 3.8585112997385145,
+        "bias_ci95_pct": 1.690570901494535,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 3.9446394022120317,
+        "rmse_rel_pct": 4.565069404190773,
+        "r2_vs_identity": 0.8201268843732883,
+        "ols_slope": 0.9957936852909587,
+        "ols_intercept": 0.04092610964140694,
+        "corr": 0.975587361176114
+      },
+      "truck_km": {
+        "n": 9,
+        "n_clusters": 0,
+        "bias_pct": 11.248182062286654,
+        "bias_ci95_pct": 2.4702110363579886,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 11.248182062286654,
+        "rmse_rel_pct": 11.799520559296655,
+        "r2_vs_identity": 0.576169297749343,
+        "ols_slope": 1.3492575232639958,
+        "ols_intercept": -0.07967835396077588,
+        "corr": 0.99795300785516
+      }
+    },
+    "bergen": {
+      "hubs": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": 17.03402237971882,
+        "bias_ci95_pct": 3.846726523775249e-15,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 17.03402237971882,
+        "rmse_rel_pct": 17.03402237971882,
+        "r2_vs_identity": NaN,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      },
+      "leg_km": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": -26.381711761838915,
+        "bias_ci95_pct": 1.5283953331645566,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 26.381711761838915,
+        "rmse_rel_pct": 26.404750924908747,
+        "r2_vs_identity": -572.2906932037002,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      },
+      "cycle_s": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": -6.907805395119008,
+        "bias_ci95_pct": 0.791548410630346,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 6.907805395119008,
+        "rmse_rel_pct": 6.931375549531311,
+        "r2_vs_identity": -146.28755223657078,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      },
+      "fleet": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": -4.337669222307201,
+        "bias_ci95_pct": 0.0,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 4.337669222307201,
+        "rmse_rel_pct": 4.337669222307201,
+        "r2_vs_identity": NaN,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      },
+      "cost": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": -2.6485653713768413,
+        "bias_ci95_pct": 0.6473598051080992,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 2.6485653713768413,
+        "rmse_rel_pct": 2.6894378039307107,
+        "r2_vs_identity": -32.15230252353683,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      },
+      "truck_km": {
+        "n": 3,
+        "n_clusters": 0,
+        "bias_pct": 18.155872793320864,
+        "bias_ci95_pct": 0.9865552491262213,
+        "bias_ci95_clustered_pct": NaN,
+        "mape_pct": 18.155872793320864,
+        "rmse_rel_pct": 18.16982191130471,
+        "r2_vs_identity": -650.5393722237168,
+        "ols_slope": NaN,
+        "ols_intercept": NaN,
+        "corr": NaN
+      }
+    }
+  },
+  "overall_all_completed_including_infeasible": {
+    "hubs": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 3.4036242237921996,
+      "bias_ci95_pct": 7.573460945945655,
+      "bias_ci95_clustered_pct": 7.634243886975874,
+      "mape_pct": 18.758221054574832,
+      "rmse_rel_pct": 27.53386255515319,
+      "r2_vs_identity": 0.9335032238540136,
+      "ols_slope": 0.9865791801729152,
+      "ols_intercept": 0.00028449827141542074,
+      "corr": 0.9665781344903583
+    },
+    "leg_km": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 3.7711978788485396,
+      "bias_ci95_pct": 5.119999981218159,
+      "bias_ci95_clustered_pct": 10.44576638285853,
+      "mape_pct": 16.668188724654055,
+      "rmse_rel_pct": 18.85240306390457,
+      "r2_vs_identity": -0.5729595646358923,
+      "ols_slope": 0.4193746892356362,
+      "ols_intercept": 0.7483513583180672,
+      "corr": 0.7843212944052127
+    },
+    "cycle_s": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 5.642730194393904,
+      "bias_ci95_pct": 2.1449955920566133,
+      "bias_ci95_clustered_pct": 3.608413461982939,
+      "mape_pct": 8.789674924816042,
+      "rmse_rel_pct": 9.577284889279955,
+      "r2_vs_identity": -0.47969229247285594,
+      "ols_slope": 0.4822808926209818,
+      "ols_intercept": 243.05664644022818,
+      "corr": 0.7843212944052125
+    },
+    "fleet": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 2.5077194652556565,
+      "bias_ci95_pct": 2.1082166202002584,
+      "bias_ci95_clustered_pct": 4.5392393313336425,
+      "mape_pct": 6.283879726851706,
+      "rmse_rel_pct": 8.008536325384911,
+      "r2_vs_identity": 0.985650808740187,
+      "ols_slope": 1.0358772064553523,
+      "ols_intercept": -0.18065666867059962,
+      "corr": 0.9943021256888102
+    },
+    "cost": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 5.584674391112218,
+      "bias_ci95_pct": 0.9577186036222546,
+      "bias_ci95_clustered_pct": 2.48195305697147,
+      "mape_pct": 5.9114693940636425,
+      "rmse_rel_pct": 6.567088146555052,
+      "r2_vs_identity": 0.9352598900673662,
+      "ols_slope": 0.9690164749621266,
+      "ols_intercept": 0.09352849360913677,
+      "corr": 0.9901374285291867
+    },
+    "truck_km": {
+      "n": 51,
+      "n_clusters": 10,
+      "bias_pct": 11.071799314322567,
+      "bias_ci95_pct": 1.5581939331784975,
+      "bias_ci95_clustered_pct": 2.950648182875934,
+      "mape_pct": 11.071799314322567,
+      "rmse_rel_pct": 12.417155228932426,
+      "r2_vs_identity": 0.7885950442613358,
+      "ols_slope": 1.2345288208935732,
+      "ols_intercept": -0.029774157259438865,
+      "corr": 0.9873748847392679
+    }
+  },
+  "n_distinct_city_density_cells": 6,
+  "n_distinct_city_density_cells_all_completed": 17,
+  "n_target_requests": 90,
+  "n_duplicate_target_requests": 39,
+  "comparison_basis": "direct drone and hub cost; replenishment excluded on both sides",
+  "shared_with_theory": [
+    "hub density design rule",
+    "fleet sizing cycle equation",
+    "cost rates",
+    "city-specific k calibrated by experiment 4"
+  ],
+  "truck_geometry": "Euclidean savings/2-opt tours multiplied by measured scalar circuity",
+  "truck_reuse": {
+    "n_reference_runs": 0,
+    "verification": "identical city, density, seed, parcel count and analytical truck prediction"
+  },
+  "config": {
+    "mu": 12.0,
+    "radius_km": 2.2,
+    "mults": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  }
+}

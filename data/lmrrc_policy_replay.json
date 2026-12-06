@@ -1,0 +1,1973 @@
+{
+ "draws": 5,
+ "seed": 20261107,
+ "wages": [
+  35.0,
+  45.0,
+  65.0
+ ],
+ "station_layout": false,
+ "results": [
+  {
+   "metro": "All",
+   "wage": 35.0,
+   "routes": 3052,
+   "parcels": 724913,
+   "kept": {
+    "common_radius": 2.3314683517128287e-13,
+    "two_radii": 2.3314683517128287e-13,
+    "inverse_rule": 0.13984558178732343,
+    "all_eligible": -27.773972110344825,
+    "inverse_rule_corner": 0.13984558178732343
+   },
+   "pooled": {
+    "common_radius": 2.3314683517128287e-13,
+    "two_radii": 2.3314683517128287e-13,
+    "inverse_rule": 0.37149895175979664,
+    "all_eligible": -18.781012942965813,
+    "inverse_rule_corner": 0.37149895175979664
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 3.948230668414155,
+    "removed_per_route": 3.5305373525557013,
+    "model_percent": 0.06668523431586161
+   },
+   "all_eligible": {
+    "flown_per_route": 164.1132372214941,
+    "removed_per_route": 84.29495412844037,
+    "model_percent": -18.427925222014835
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 3.948230668414155,
+    "removed_per_route": 3.5305373525557013,
+    "model_percent": 0.06668523431586161
+   },
+   "rule_minus_two_kept": {
+    "points": 0.139845581787089,
+    "low": 0.09036922293793327,
+    "high": 0.19552023220514425,
+    "routes_better": 0.053735255570117955,
+    "routes_worse": 0.03309305373525557
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.3714989517594302,
+    "low": 0.2939962343994909,
+    "high": 0.4555042758063414,
+    "routes_better": 0.0737221494102228,
+    "routes_worse": 0.01310615989515072
+   }
+  },
+  {
+   "metro": "All",
+   "wage": 45.0,
+   "routes": 3052,
+   "parcels": 724913,
+   "kept": {
+    "common_radius": -0.7430424643727118,
+    "two_radii": -2.6145385220663453,
+    "inverse_rule": -1.6611003056240303,
+    "all_eligible": -14.429823817820031,
+    "inverse_rule_corner": -1.6611979960193146
+   },
+   "pooled": {
+    "common_radius": 0.3106155350716677,
+    "two_radii": 2.007672977684738,
+    "inverse_rule": 2.34600175190538,
+    "all_eligible": -5.467891232376143,
+    "inverse_rule_corner": 2.346005882640656
+   },
+   "common_radius": {
+    "flown_per_route": 16.86245085190039,
+    "removed_per_route": 8.102424639580603,
+    "model_percent": 0.1612342273808734
+   },
+   "two_radii": {
+    "flown_per_route": 84.96834862385322,
+    "removed_per_route": 61.290629095674966,
+    "model_percent": 2.9733534942642383
+   },
+   "inverse_rule": {
+    "flown_per_route": 73.29908256880734,
+    "removed_per_route": 58.01048492791612,
+    "model_percent": 3.4145674874590255
+   },
+   "all_eligible": {
+    "flown_per_route": 164.07555701179552,
+    "removed_per_route": 84.27496723460027,
+    "model_percent": -4.823038526930902
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 73.30065530799476,
+    "removed_per_route": 58.011271297509836,
+    "model_percent": 3.4145674874590255
+   },
+   "rule_minus_two_kept": {
+    "points": 0.9534382164422749,
+    "low": 0.8901889130352035,
+    "high": 1.0125528431584812,
+    "routes_better": 0.6657929226736566,
+    "routes_worse": 0.12549148099606816
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.3383287742207451,
+    "low": 0.282337540171777,
+    "high": 0.3941804699452914,
+    "routes_better": 0.5360419397116645,
+    "routes_worse": 0.2552424639580603
+   }
+  },
+  {
+   "metro": "All",
+   "wage": 65.0,
+   "routes": 3052,
+   "parcels": 724913,
+   "kept": {
+    "common_radius": 1.9322777749879783,
+    "two_radii": 4.3669696623325205,
+    "inverse_rule": 4.403290780588909,
+    "all_eligible": 1.0555117805467806,
+    "inverse_rule_corner": 4.40329733119137
+   },
+   "pooled": {
+    "common_radius": 10.226563481315354,
+    "two_radii": 11.110161115259377,
+    "inverse_rule": 11.089954938185231,
+    "all_eligible": 9.980899818638312,
+    "inverse_rule_corner": 11.090042556307257
+   },
+   "common_radius": {
+    "flown_per_route": 155.11959370904324,
+    "removed_per_route": 78.3697247706422,
+    "model_percent": 11.041422238225909
+   },
+   "two_radii": {
+    "flown_per_route": 123.28073394495415,
+    "removed_per_route": 83.18204456094365,
+    "model_percent": 13.050848796491165
+   },
+   "inverse_rule": {
+    "flown_per_route": 122.16815203145478,
+    "removed_per_route": 82.94967234600263,
+    "model_percent": 13.07183861046199
+   },
+   "all_eligible": {
+    "flown_per_route": 164.02588466579292,
+    "removed_per_route": 84.2483617300131,
+    "model_percent": 10.97566695463008
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 122.16926605504587,
+    "removed_per_route": 82.94980340760156,
+    "model_percent": 13.07183861046199
+   },
+   "rule_minus_two_kept": {
+    "points": 0.03632111825634567,
+    "low": 0.02379044166797768,
+    "high": 0.0486883404829736,
+    "routes_better": 0.20511140235910877,
+    "routes_worse": 0.09043250327653997
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.02020617707410297,
+    "low": -0.03336051751863164,
+    "high": -0.008771811502888102,
+    "routes_better": 0.15727391874180865,
+    "routes_worse": 0.1382699868938401
+   }
+  },
+  {
+   "metro": "Austin",
+   "wage": 35.0,
+   "routes": 121,
+   "parcels": 29059,
+   "kept": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": -2.220446049250313e-14,
+    "inverse_rule": -2.220446049250313e-14,
+    "all_eligible": -36.024623565793476,
+    "inverse_rule_corner": -2.220446049250313e-14
+   },
+   "pooled": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": -2.220446049250313e-14,
+    "inverse_rule": -2.220446049250313e-14,
+    "all_eligible": -28.473228207347567,
+    "inverse_rule_corner": -2.220446049250313e-14
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "all_eligible": {
+    "flown_per_route": 163.24462809917358,
+    "removed_per_route": 86.7487603305785,
+    "model_percent": -27.541976771001305
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   }
+  },
+  {
+   "metro": "Austin",
+   "wage": 45.0,
+   "routes": 121,
+   "parcels": 29059,
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -21.256193646832067,
+    "inverse_rule_corner": 0.0
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -13.728660365594658,
+    "inverse_rule_corner": 0.0
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "all_eligible": {
+    "flown_per_route": 163.24462809917358,
+    "removed_per_route": 86.7487603305785,
+    "model_percent": -12.533620773745486
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   }
+  },
+  {
+   "metro": "Austin",
+   "wage": 65.0,
+   "routes": 121,
+   "parcels": 29059,
+   "kept": {
+    "common_radius": -4.0754493235167555,
+    "two_radii": 0.11093623012510268,
+    "inverse_rule": 0.1464347729400517,
+    "all_eligible": -4.1101564226764475,
+    "inverse_rule_corner": 0.1464347729400517
+   },
+   "pooled": {
+    "common_radius": 3.410695565648958,
+    "two_radii": 5.654254265427561,
+    "inverse_rule": 5.634899078786715,
+    "all_eligible": 3.389673164511542,
+    "inverse_rule_corner": 5.634899078786715
+   },
+   "common_radius": {
+    "flown_per_route": 163.0876033057851,
+    "removed_per_route": 86.65785123966941,
+    "model_percent": 4.929605322891516
+   },
+   "two_radii": {
+    "flown_per_route": 120.1685950413223,
+    "removed_per_route": 86.65785123966941,
+    "model_percent": 7.872418542576734
+   },
+   "inverse_rule": {
+    "flown_per_route": 118.7107438016529,
+    "removed_per_route": 86.4099173553719,
+    "model_percent": 7.897270840611895
+   },
+   "all_eligible": {
+    "flown_per_route": 163.24462809917358,
+    "removed_per_route": 86.7487603305785,
+    "model_percent": 4.894299395325455
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 118.7107438016529,
+    "removed_per_route": 86.4099173553719,
+    "model_percent": 7.897270840611895
+   },
+   "rule_minus_two_kept": {
+    "points": 0.03549854281496028,
+    "low": -0.010626270281583148,
+    "high": 0.0940321855630481,
+    "routes_better": 0.2727272727272727,
+    "routes_worse": 0.2809917355371901
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.01935518664084928,
+    "low": -0.06796512107879073,
+    "high": 0.03273465585027501,
+    "routes_better": 0.32231404958677684,
+    "routes_worse": 0.23140495867768596
+   }
+  },
+  {
+   "metro": "Boston",
+   "wage": 35.0,
+   "routes": 414,
+   "parcels": 95534,
+   "kept": {
+    "common_radius": 4.440892098500626e-14,
+    "two_radii": 4.440892098500626e-14,
+    "inverse_rule": 0.41713943250235586,
+    "all_eligible": -34.69572142354682,
+    "inverse_rule_corner": 0.41713943250235586
+   },
+   "pooled": {
+    "common_radius": 4.440892098500626e-14,
+    "two_radii": 4.440892098500626e-14,
+    "inverse_rule": 0.6519628146430256,
+    "all_eligible": -25.323426474100398,
+    "inverse_rule_corner": 0.6519628146430256
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 3.817391304347826,
+    "removed_per_route": 3.470531400966184,
+    "model_percent": 0.020229511282855914
+   },
+   "all_eligible": {
+    "flown_per_route": 152.42753623188406,
+    "removed_per_route": 83.0497584541063,
+    "model_percent": -27.920342910539578
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 3.817391304347826,
+    "removed_per_route": 3.470531400966184,
+    "model_percent": 0.020229511282855914
+   },
+   "rule_minus_two_kept": {
+    "points": 0.41713943250232466,
+    "low": 0.22488352195170636,
+    "high": 0.6237937228739583,
+    "routes_better": 0.10869565217391304,
+    "routes_worse": 0.033816425120772944
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.6519628146430135,
+    "low": 0.41848187072629484,
+    "high": 0.9060351482978972,
+    "routes_better": 0.12560386473429952,
+    "routes_worse": 0.016908212560386472
+   }
+  },
+  {
+   "metro": "Boston",
+   "wage": 45.0,
+   "routes": 414,
+   "parcels": 95534,
+   "kept": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": -1.1269859227609036,
+    "inverse_rule": -0.30685163487182976,
+    "all_eligible": -20.938819497972094,
+    "inverse_rule_corner": -0.30685163487182976
+   },
+   "pooled": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": 1.8418807251051494,
+    "inverse_rule": 2.053024276773041,
+    "all_eligible": -11.598469719663228,
+    "inverse_rule_corner": 2.053024276773041
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 54.012077294686,
+    "removed_per_route": 39.159903381642515,
+    "model_percent": 0.8699557867618719
+   },
+   "inverse_rule": {
+    "flown_per_route": 42.76956521739131,
+    "removed_per_route": 35.29323671497585,
+    "model_percent": 1.1658518828741056
+   },
+   "all_eligible": {
+    "flown_per_route": 152.3463768115942,
+    "removed_per_route": 83.00772946859904,
+    "model_percent": -13.462534013001394
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 42.76956521739131,
+    "removed_per_route": 35.29323671497585,
+    "model_percent": 1.1658518828741056
+   },
+   "rule_minus_two_kept": {
+    "points": 0.8201342878890703,
+    "low": 0.6491200387043395,
+    "high": 0.9869196429650412,
+    "routes_better": 0.463768115942029,
+    "routes_worse": 0.0821256038647343
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.21114355166781623,
+    "low": 0.07153219529588221,
+    "high": 0.3306824428993778,
+    "routes_better": 0.34782608695652173,
+    "routes_worse": 0.19806763285024154
+   }
+  },
+  {
+   "metro": "Boston",
+   "wage": 65.0,
+   "routes": 414,
+   "parcels": 95534,
+   "kept": {
+    "common_radius": 1.2950056854027836,
+    "two_radii": -1.2626228284048802,
+    "inverse_rule": -1.2268199467224905,
+    "all_eligible": -4.978681643493599,
+    "inverse_rule_corner": -1.2268199467224905
+   },
+   "pooled": {
+    "common_radius": 6.059397968777769,
+    "two_radii": 5.59248222246842,
+    "inverse_rule": 5.578912815193671,
+    "all_eligible": 4.309361310651882,
+    "inverse_rule_corner": 5.578912815193671
+   },
+   "common_radius": {
+    "flown_per_route": 87.43719806763285,
+    "removed_per_route": 40.17874396135266,
+    "model_percent": 3.7214566863633465
+   },
+   "two_radii": {
+    "flown_per_route": 111.0135265700483,
+    "removed_per_route": 81.69082125603865,
+    "model_percent": 5.710606288270883
+   },
+   "inverse_rule": {
+    "flown_per_route": 110.20241545893721,
+    "removed_per_route": 81.53864734299516,
+    "model_percent": 5.723076484399345
+   },
+   "all_eligible": {
+    "flown_per_route": 151.980193236715,
+    "removed_per_route": 82.81159420289855,
+    "model_percent": 3.3360446113289592
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 110.20241545893721,
+    "removed_per_route": 81.53864734299516,
+    "model_percent": 5.723076484399345
+   },
+   "rule_minus_two_kept": {
+    "points": 0.035802881682459445,
+    "low": 0.012034971898342456,
+    "high": 0.056319152208652745,
+    "routes_better": 0.2463768115942029,
+    "routes_worse": 0.07971014492753623
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.013569407274832697,
+    "low": -0.03701649073239391,
+    "high": 0.005942927757911663,
+    "routes_better": 0.21256038647342995,
+    "routes_worse": 0.11352657004830918
+   }
+  },
+  {
+   "metro": "Chicago",
+   "wage": 35.0,
+   "routes": 468,
+   "parcels": 119203,
+   "kept": {
+    "common_radius": -4.440892098500626e-14,
+    "two_radii": -4.440892098500626e-14,
+    "inverse_rule": -4.440892098500626e-14,
+    "all_eligible": -35.343736563003006,
+    "inverse_rule_corner": -4.440892098500626e-14
+   },
+   "pooled": {
+    "common_radius": -4.440892098500626e-14,
+    "two_radii": -4.440892098500626e-14,
+    "inverse_rule": -4.440892098500626e-14,
+    "all_eligible": -26.587255786643226,
+    "inverse_rule_corner": -4.440892098500626e-14
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "all_eligible": {
+    "flown_per_route": 176.3179487179487,
+    "removed_per_route": 97.21111111111112,
+    "model_percent": -25.75768127247899
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   }
+  },
+  {
+   "metro": "Chicago",
+   "wage": 45.0,
+   "routes": 468,
+   "parcels": 119203,
+   "kept": {
+    "common_radius": -4.440892098500626e-14,
+    "two_radii": -0.194719796255316,
+    "inverse_rule": 0.42893638026191283,
+    "all_eligible": -20.828142846944964,
+    "inverse_rule_corner": 0.42893638026191283
+   },
+   "pooled": {
+    "common_radius": -4.440892098500626e-14,
+    "two_radii": 0.7203225248140321,
+    "inverse_rule": 1.166246788170544,
+    "all_eligible": -12.098376013145007,
+    "inverse_rule_corner": 1.166246788170544
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 22.743162393162393,
+    "removed_per_route": 15.656410256410256,
+    "model_percent": 0.04515718034483387
+   },
+   "inverse_rule": {
+    "flown_per_route": 18.157264957264953,
+    "removed_per_route": 15.651282051282053,
+    "model_percent": 0.4804228772431516
+   },
+   "all_eligible": {
+    "flown_per_route": 176.3179487179487,
+    "removed_per_route": 97.21111111111112,
+    "model_percent": -10.946353889238681
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 18.157264957264953,
+    "removed_per_route": 15.651282051282053,
+    "model_percent": 0.4804228772431516
+   },
+   "rule_minus_two_kept": {
+    "points": 0.6236561765171451,
+    "low": 0.443027163956431,
+    "high": 0.8200685274466375,
+    "routes_better": 0.23504273504273504,
+    "routes_worse": 0.07692307692307693
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.44592426335651836,
+    "low": 0.23781919701624848,
+    "high": 0.6583537099432629,
+    "routes_better": 0.22008547008547008,
+    "routes_worse": 0.09188034188034189
+   }
+  },
+  {
+   "metro": "Chicago",
+   "wage": 65.0,
+   "routes": 468,
+   "parcels": 119203,
+   "kept": {
+    "common_radius": -3.8945973958114166,
+    "two_radii": 0.8452707521551583,
+    "inverse_rule": 1.0088229113765501,
+    "all_eligible": -3.9695983043187777,
+    "inverse_rule_corner": 1.0088229113765501
+   },
+   "pooled": {
+    "common_radius": 4.754216244900434,
+    "two_radii": 7.25865112882701,
+    "inverse_rule": 7.201402468606988,
+    "all_eligible": 4.729146498422631,
+    "inverse_rule_corner": 7.201402468606988
+   },
+   "common_radius": {
+    "flown_per_route": 175.37307692307692,
+    "removed_per_route": 96.61153846153847,
+    "model_percent": 6.298325892393092
+   },
+   "two_radii": {
+    "flown_per_route": 127.29743589743589,
+    "removed_per_route": 96.43076923076924,
+    "model_percent": 9.885639964589055
+   },
+   "inverse_rule": {
+    "flown_per_route": 122.64871794871796,
+    "removed_per_route": 95.32094017094016,
+    "model_percent": 9.978540439112301
+   },
+   "all_eligible": {
+    "flown_per_route": 176.3179487179487,
+    "removed_per_route": 97.21111111111112,
+    "model_percent": 6.2568162544389825
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 122.64871794871796,
+    "removed_per_route": 95.32094017094016,
+    "model_percent": 9.978540439112301
+   },
+   "rule_minus_two_kept": {
+    "points": 0.1635521592212597,
+    "low": 0.10350136313506295,
+    "high": 0.22714449240151147,
+    "routes_better": 0.6517094017094017,
+    "routes_worse": 0.25213675213675213
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.05724866022003839,
+    "low": -0.12700679539096962,
+    "high": 0.000521977613181193,
+    "routes_better": 0.4700854700854701,
+    "routes_worse": 0.4337606837606838
+   }
+  },
+  {
+   "metro": "Los Angeles",
+   "wage": 35.0,
+   "routes": 1626,
+   "parcels": 385979,
+   "kept": {
+    "common_radius": 6.661338147750939e-14,
+    "two_radii": 6.661338147750939e-14,
+    "inverse_rule": 6.661338147750939e-14,
+    "all_eligible": -25.34642723000644,
+    "inverse_rule_corner": 6.661338147750939e-14
+   },
+   "pooled": {
+    "common_radius": 6.661338147750939e-14,
+    "two_radii": 6.661338147750939e-14,
+    "inverse_rule": 6.661338147750939e-14,
+    "all_eligible": -16.296782456107017,
+    "inverse_rule_corner": 6.661338147750939e-14
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "all_eligible": {
+    "flown_per_route": 167.04920049200493,
+    "removed_per_route": 83.23234932349322,
+    "model_percent": -14.803478751293525
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "routes_better": 0.0,
+    "routes_worse": 0.0
+   }
+  },
+  {
+   "metro": "Los Angeles",
+   "wage": 45.0,
+   "routes": 1626,
+   "parcels": 385979,
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -4.4200794767564,
+    "inverse_rule": -3.1604304943209316,
+    "all_eligible": -12.100461133863538,
+    "inverse_rule_corner": -3.1604304943209316
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 1.6747983113039044,
+    "inverse_rule": 2.128877237282445,
+    "all_eligible": -3.080985631570954,
+    "inverse_rule_corner": 2.128877237282445
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 112.76949569495696,
+    "removed_per_route": 81.18376383763837,
+    "model_percent": 3.844176187393052
+   },
+   "inverse_rule": {
+    "flown_per_route": 97.62619926199262,
+    "removed_per_route": 76.7161131611316,
+    "model_percent": 4.392152517225502
+   },
+   "all_eligible": {
+    "flown_per_route": 167.04920049200493,
+    "removed_per_route": 83.23234932349322,
+    "model_percent": -1.48159394331651
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 97.62619926199262,
+    "removed_per_route": 76.7161131611316,
+    "model_percent": 4.392152517225502
+   },
+   "rule_minus_two_kept": {
+    "points": 1.2596489824357986,
+    "low": 1.1857863610528119,
+    "high": 1.3321500678375298,
+    "routes_better": 0.8640836408364083,
+    "routes_worse": 0.13530135301353013
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.45407892597866706,
+    "low": 0.3754657232594536,
+    "high": 0.5254198765724337,
+    "routes_better": 0.7004920049200491,
+    "routes_worse": 0.2988929889298893
+   }
+  },
+  {
+   "metro": "Los Angeles",
+   "wage": 65.0,
+   "routes": 1626,
+   "parcels": 385979,
+   "kept": {
+    "common_radius": 3.2781487903292716,
+    "two_radii": 6.119516849668994,
+    "inverse_rule": 6.126998696479868,
+    "all_eligible": 3.2781487903292716,
+    "inverse_rule_corner": 6.126998696479868
+   },
+   "pooled": {
+    "common_radius": 12.262611186740003,
+    "two_radii": 12.983232025616264,
+    "inverse_rule": 12.969916382210888,
+    "all_eligible": 12.262611186740003,
+    "inverse_rule_corner": 12.969916382210888
+   },
+   "common_radius": {
+    "flown_per_route": 167.04920049200493,
+    "removed_per_route": 83.23234932349322,
+    "model_percent": 13.98592981748291
+   },
+   "two_radii": {
+    "flown_per_route": 127.63948339483395,
+    "removed_per_route": 81.74760147601476,
+    "model_percent": 15.555794031154944
+   },
+   "inverse_rule": {
+    "flown_per_route": 127.26949569495694,
+    "removed_per_route": 81.69827798277984,
+    "model_percent": 15.559864874639045
+   },
+   "all_eligible": {
+    "flown_per_route": 167.04920049200493,
+    "removed_per_route": 83.23234932349322,
+    "model_percent": 13.98592981748291
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 127.26949569495694,
+    "removed_per_route": 81.69827798277984,
+    "model_percent": 15.559864874639045
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0074818468108121755,
+    "low": -0.003377875501784954,
+    "high": 0.01748725860002808,
+    "routes_better": 0.0940959409594096,
+    "routes_worse": 0.047355473554735544
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.013315643405452753,
+    "low": -0.025146294247377368,
+    "high": -0.003154143395787311,
+    "routes_better": 0.06765067650676507,
+    "routes_worse": 0.07380073800738007
+   }
+  },
+  {
+   "metro": "Seattle",
+   "wage": 35.0,
+   "routes": 423,
+   "parcels": 95138,
+   "kept": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": -2.220446049250313e-14,
+    "inverse_rule": 0.5871681925633254,
+    "all_eligible": -19.306564772270505,
+    "inverse_rule_corner": 0.5871681925633254
+   },
+   "pooled": {
+    "common_radius": -2.220446049250313e-14,
+    "two_radii": -2.220446049250313e-14,
+    "inverse_rule": 2.007551623141224,
+    "all_eligible": -10.236343529443893,
+    "inverse_rule_corner": 2.007551623141224
+   },
+   "common_radius": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "two_radii": {
+    "flown_per_route": 0.0,
+    "removed_per_route": 0.0,
+    "model_percent": 0.0
+   },
+   "inverse_rule": {
+    "flown_per_route": 24.75082742316785,
+    "removed_per_route": 22.076595744680855,
+    "model_percent": 0.3813185072849465
+   },
+   "all_eligible": {
+    "flown_per_route": 151.00992907801418,
+    "removed_per_route": 74.60614657210401,
+    "model_percent": -11.309136215599422
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 24.75082742316785,
+    "removed_per_route": 22.076595744680855,
+    "model_percent": 0.3813185072849465
+   },
+   "rule_minus_two_kept": {
+    "points": 0.5871681925633224,
+    "low": 0.27067012799343515,
+    "high": 0.945542191948805,
+    "routes_better": 0.28132387706855794,
+    "routes_worse": 0.20567375886524822
+   },
+   "rule_minus_two_pooled": {
+    "points": 2.0075516231412727,
+    "low": 1.633818346624144,
+    "high": 2.4104876164174627,
+    "routes_better": 0.408983451536643,
+    "routes_worse": 0.07801418439716312
+   }
+  },
+  {
+   "metro": "Seattle",
+   "wage": 45.0,
+   "routes": 423,
+   "parcels": 95138,
+   "kept": {
+    "common_radius": -5.294565207293345,
+    "two_radii": -0.7443165061126855,
+    "inverse_rule": -0.17505191970981215,
+    "all_eligible": -7.711650567787376,
+    "inverse_rule_corner": -0.17574801474153912
+   },
+   "pooled": {
+    "common_radius": 2.2132977369247575,
+    "two_radii": 5.414730754594044,
+    "inverse_rule": 5.416390486337619,
+    "all_eligible": 1.318402318949674,
+    "inverse_rule_corner": 5.416419919981552
+   },
+   "common_radius": {
+    "flown_per_route": 121.66477541371158,
+    "removed_per_route": 58.460047281323874,
+    "model_percent": 0.9658212861287134
+   },
+   "two_radii": {
+    "flown_per_route": 101.54940898345153,
+    "removed_per_route": 74.50307328605201,
+    "model_percent": 5.832318162840046
+   },
+   "inverse_rule": {
+    "flown_per_route": 91.64160756501182,
+    "removed_per_route": 71.8,
+    "model_percent": 6.193631027081742
+   },
+   "all_eligible": {
+    "flown_per_route": 150.81749408983453,
+    "removed_per_route": 74.50307328605201,
+    "model_percent": 0.8668048314372592
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 91.65295508274231,
+    "removed_per_route": 71.80567375886524,
+    "model_percent": 6.193631027081742
+   },
+   "rule_minus_two_kept": {
+    "points": 0.5692645864029205,
+    "low": 0.4373384118130589,
+    "high": 0.7021842548839331,
+    "routes_better": 0.7683215130023641,
+    "routes_worse": 0.2198581560283688
+   },
+   "rule_minus_two_pooled": {
+    "points": 0.001659731743625731,
+    "low": -0.12976327660693537,
+    "high": 0.12015462074064528,
+    "routes_better": 0.5910165484633569,
+    "routes_worse": 0.3971631205673759
+   }
+  },
+  {
+   "metro": "Seattle",
+   "wage": 65.0,
+   "routes": 423,
+   "parcels": 95138,
+   "kept": {
+    "common_radius": 5.704840438433156,
+    "two_radii": 8.443653783860295,
+    "inverse_rule": 8.445986525891325,
+    "all_eligible": 5.704840438433156,
+    "inverse_rule_corner": 8.446033195136849
+   },
+   "pooled": {
+    "common_radius": 14.699421288648251,
+    "two_radii": 15.325450434085418,
+    "inverse_rule": 15.314252636054304,
+    "all_eligible": 14.699421288648251,
+    "inverse_rule_corner": 15.314876864385873
+   },
+   "common_radius": {
+    "flown_per_route": 150.81749408983453,
+    "removed_per_route": 74.50307328605201,
+    "model_percent": 15.003367944065296
+   },
+   "two_radii": {
+    "flown_per_route": 114.97825059101656,
+    "removed_per_route": 74.50307328605201,
+    "model_percent": 16.563891725840524
+   },
+   "inverse_rule": {
+    "flown_per_route": 114.72718676122933,
+    "removed_per_route": 74.46382978723403,
+    "model_percent": 16.57040786676613
+   },
+   "all_eligible": {
+    "flown_per_route": 150.81749408983453,
+    "removed_per_route": 74.50307328605201,
+    "model_percent": 15.003367944065296
+   },
+   "inverse_rule_corner": {
+    "flown_per_route": 114.73522458628841,
+    "removed_per_route": 74.46477541371158,
+    "model_percent": 16.57040786676613
+   },
+   "rule_minus_two_kept": {
+    "points": 0.0023327420310047748,
+    "low": -0.018607918796936247,
+    "high": 0.017790820671581158,
+    "routes_better": 0.07801418439716312,
+    "routes_worse": 0.03309692671394799
+   },
+   "rule_minus_two_pooled": {
+    "points": -0.011197798031103467,
+    "low": -0.03363076215008396,
+    "high": 0.0016354698524655448,
+    "routes_better": 0.054373522458628844,
+    "routes_worse": 0.05673758865248227
+   }
+  }
+ ],
+ "by_zone": [
+  {
+   "zone": "Austin|0",
+   "wage": 35.0,
+   "routes": 104,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -27.465946453974055
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -34.246927402227655
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -27.51000241855406
+   }
+  },
+  {
+   "zone": "Austin|0",
+   "wage": 45.0,
+   "routes": 104,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -12.167126728236978
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -19.539137042949008
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -12.824186080318324
+   }
+  },
+  {
+   "zone": "Austin|0",
+   "wage": 65.0,
+   "routes": 104,
+   "model": {
+    "common_radius": 5.593027520595388,
+    "two_radii": 8.64079874835784,
+    "inverse_rule": 8.671857282116314,
+    "all_eligible": 5.593027520595388
+   },
+   "kept": {
+    "common_radius": -2.467268796129085,
+    "two_radii": 1.7667232150364032,
+    "inverse_rule": 1.8107490104026236,
+    "all_eligible": -2.467268796129085
+   },
+   "pooled": {
+    "common_radius": 4.22217611950646,
+    "two_radii": 6.673181929898564,
+    "inverse_rule": 6.649410751265561,
+    "all_eligible": 4.22217611950646
+   }
+  },
+  {
+   "zone": "Austin|1",
+   "wage": 35.0,
+   "routes": 17,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -27.75199385399189
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -46.33566314611699
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -34.060155510558275
+   }
+  },
+  {
+   "zone": "Austin|1",
+   "wage": 45.0,
+   "routes": 17,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -13.546482177236502
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -31.222429338169142
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -18.97846044989744
+   }
+  },
+  {
+   "zone": "Austin|1",
+   "wage": 65.0,
+   "routes": 17,
+   "model": {
+    "common_radius": 3.095082391236729,
+    "two_radii": 5.747661317669613,
+    "inverse_rule": 5.755351871956859,
+    "all_eligible": 2.9621470295524692
+   },
+   "kept": {
+    "common_radius": -13.417273901421446,
+    "two_radii": -9.507431414547929,
+    "inverse_rule": -9.52146717221054,
+    "all_eligible": -13.653592465486074
+   },
+   "pooled": {
+    "common_radius": -1.3031464772166768,
+    "two_radii": -0.26463564584646715,
+    "inverse_rule": -0.2583385989066489,
+    "all_eligible": -1.4462867502518018
+   }
+  },
+  {
+   "zone": "Boston|0",
+   "wage": 35.0,
+   "routes": 59,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.2666709034102659,
+    "all_eligible": -19.147424548474373
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 3.0724858153530765,
+    "all_eligible": -16.186135546334167
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 4.802102951792131,
+    "all_eligible": -6.568773539678796
+   }
+  },
+  {
+   "zone": "Boston|0",
+   "wage": 45.0,
+   "routes": 59,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 3.1485952724025457,
+    "inverse_rule": 3.9105348007350313,
+    "all_eligible": -5.7921202455055685
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 5.987024685015552,
+    "inverse_rule": 6.393066933911207,
+    "all_eligible": -6.036157221625049
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 10.286632613338542,
+    "inverse_rule": 9.51444768880969,
+    "all_eligible": 3.5444923091996428
+   }
+  },
+  {
+   "zone": "Boston|0",
+   "wage": 65.0,
+   "routes": 59,
+   "model": {
+    "common_radius": 9.714167314852402,
+    "two_radii": 11.022534326259926,
+    "inverse_rule": 11.025593309744067,
+    "all_eligible": 9.714167314852402
+   },
+   "kept": {
+    "common_radius": 5.734787291422094,
+    "two_radii": 10.604656599476247,
+    "inverse_rule": 10.640320371871749,
+    "all_eligible": 5.734787291422094
+   },
+   "pooled": {
+    "common_radius": 15.272874604153463,
+    "two_radii": 16.24824168203124,
+    "inverse_rule": 16.265526061253656,
+    "all_eligible": 15.272874604153463
+   }
+  },
+  {
+   "zone": "Boston|1",
+   "wage": 35.0,
+   "routes": 167,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -17.97629523555791
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -26.36944554730696
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -17.62405103964564
+   }
+  },
+  {
+   "zone": "Boston|1",
+   "wage": 45.0,
+   "routes": 167,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 2.1790281565622673,
+    "inverse_rule": 3.0011432129100197,
+    "all_eligible": -4.895419928197156
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -4.829173592085789,
+    "inverse_rule": -2.9254668344598223,
+    "all_eligible": -13.553213850608259
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 1.105316598260997,
+    "inverse_rule": 1.8918904139115233,
+    "all_eligible": -4.84531129060799
+   }
+  },
+  {
+   "zone": "Boston|1",
+   "wage": 65.0,
+   "routes": 167,
+   "model": {
+    "common_radius": 10.301283918093878,
+    "two_radii": 13.287320270363017,
+    "inverse_rule": 13.299814512612535,
+    "all_eligible": 10.301283918093878
+   },
+   "kept": {
+    "common_radius": 1.281422111428443,
+    "two_radii": 5.479203831377799,
+    "inverse_rule": 5.5002992584409665,
+    "all_eligible": 1.281422111428443
+   },
+   "pooled": {
+    "common_radius": 9.907966233640519,
+    "two_radii": 11.716584975192712,
+    "inverse_rule": 11.695014803927851,
+    "all_eligible": 9.907966233640519
+   }
+  },
+  {
+   "zone": "Boston|2",
+   "wage": 35.0,
+   "routes": 188,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -33.50554032261011
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -47.36239835431626
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -37.51746087716656
+   }
+  },
+  {
+   "zone": "Boston|2",
+   "wage": 45.0,
+   "routes": 188,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -18.289798757318263
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -31.738648681692094
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -21.91920291248668
+   }
+  },
+  {
+   "zone": "Boston|2",
+   "wage": 65.0,
+   "routes": 188,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 1.6154320990967685,
+    "inverse_rule": 1.6290174705740583,
+    "all_eligible": -0.607510831710989
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -10.61969649325587,
+    "inverse_rule": -10.571060172081271,
+    "all_eligible": -13.577137817707818
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": -2.8706943404595897,
+    "inverse_rule": -2.886386320593992,
+    "all_eligible": -3.787324367278333
+   }
+  },
+  {
+   "zone": "Chicago|0",
+   "wage": 35.0,
+   "routes": 53,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -31.97046703942066
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -28.98367284307426
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -20.535475940355276
+   }
+  },
+  {
+   "zone": "Chicago|0",
+   "wage": 45.0,
+   "routes": 53,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 1.7005105588153513,
+    "all_eligible": -16.227479056828358
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 2.5434315590098233,
+    "all_eligible": -16.38414952059588
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 4.254502487721556,
+    "all_eligible": -7.968515702515377
+   }
+  },
+  {
+   "zone": "Chicago|0",
+   "wage": 65.0,
+   "routes": 53,
+   "model": {
+    "common_radius": 2.0467943110327567,
+    "two_radii": 7.483898600413194,
+    "inverse_rule": 7.604267324089914,
+    "all_eligible": 2.0467943110327567
+   },
+   "kept": {
+    "common_radius": -1.7731237960460389,
+    "two_radii": 7.197086435218991,
+    "inverse_rule": 7.342145579823612,
+    "all_eligible": -1.7731237960460389
+   },
+   "pooled": {
+    "common_radius": 6.604761394668479,
+    "two_radii": 10.977587746256646,
+    "inverse_rule": 10.789387268283967,
+    "all_eligible": 6.604761394668479
+   }
+  },
+  {
+   "zone": "Chicago|1",
+   "wage": 35.0,
+   "routes": 93,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -24.27424733993487
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -24.878500991995665
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -17.544632417429874
+   }
+  },
+  {
+   "zone": "Chicago|1",
+   "wage": 45.0,
+   "routes": 93,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.314598123489922,
+    "inverse_rule": 2.5940994443293164,
+    "all_eligible": -9.454341051232516
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -1.00327877885662,
+    "inverse_rule": 0.8347204117748586,
+    "all_eligible": -11.764015896445912
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 3.7114064259326396,
+    "inverse_rule": 3.708406983448409,
+    "all_eligible": -4.4562849114924585
+   }
+  },
+  {
+   "zone": "Chicago|1",
+   "wage": 65.0,
+   "routes": 93,
+   "model": {
+    "common_radius": 7.755180854048235,
+    "two_radii": 12.259543329084657,
+    "inverse_rule": 12.37460066950973,
+    "all_eligible": 7.755180854048235
+   },
+   "kept": {
+    "common_radius": 3.4563282900404335,
+    "two_radii": 9.386801372741205,
+    "inverse_rule": 9.286779492128838,
+    "all_eligible": 3.4563282900404335
+   },
+   "pooled": {
+    "common_radius": 10.733740292408832,
+    "two_radii": 14.076431432162506,
+    "inverse_rule": 13.674104186108382,
+    "all_eligible": 10.733740292408832
+   }
+  },
+  {
+   "zone": "Chicago|2",
+   "wage": 35.0,
+   "routes": 322,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -25.528432147288814
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -39.19030453665477
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -29.994131053657558
+   }
+  },
+  {
+   "zone": "Chicago|2",
+   "wage": 45.0,
+   "routes": 322,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -10.79317883776353
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -24.003169529844428
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -14.83263812610347
+   }
+  },
+  {
+   "zone": "Chicago|2",
+   "wage": 65.0,
+   "routes": 322,
+   "model": {
+    "common_radius": 6.375434157503257,
+    "two_radii": 9.648334016707125,
+    "inverse_rule": 9.735019196237253,
+    "all_eligible": 6.323078476315175
+   },
+   "kept": {
+    "common_radius": -6.249779200316796,
+    "two_radii": -2.4740183818724892,
+    "inverse_rule": -2.234649825608348,
+    "all_eligible": -6.3568082001795645
+   },
+   "pooled": {
+    "common_radius": 2.81970437893615,
+    "two_radii": 4.811749747120874,
+    "inverse_rule": 4.869763104734481,
+    "all_eligible": 2.783928947068326
+   }
+  },
+  {
+   "zone": "Los Angeles|0",
+   "wage": 35.0,
+   "routes": 1288,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -14.833875640227411
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -23.363772552475304
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -14.588842245704136
+   }
+  },
+  {
+   "zone": "Los Angeles|0",
+   "wage": 45.0,
+   "routes": 1288,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 4.296956072521616,
+    "inverse_rule": 4.904383514613106,
+    "all_eligible": -1.451422553025736
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -2.2697113086779908,
+    "inverse_rule": -0.9887447627243695,
+    "all_eligible": -10.444208454029912
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 3.354703888312338,
+    "inverse_rule": 3.765042031888688,
+    "all_eligible": -1.6996523948039632
+   }
+  },
+  {
+   "zone": "Los Angeles|0",
+   "wage": 65.0,
+   "routes": 1288,
+   "model": {
+    "common_radius": 14.085851973753947,
+    "two_radii": 15.651255793593355,
+    "inverse_rule": 15.653894847607626,
+    "all_eligible": 14.085851973753947
+   },
+   "kept": {
+    "common_radius": 4.553022332168766,
+    "two_radii": 7.431271373516779,
+    "inverse_rule": 7.436124381756615,
+    "all_eligible": 4.553022332168766
+   },
+   "pooled": {
+    "common_radius": 13.262337158700888,
+    "two_radii": 13.974746225636359,
+    "inverse_rule": 13.963377185261994,
+    "all_eligible": 13.262337158700888
+   }
+  },
+  {
+   "zone": "Los Angeles|1",
+   "wage": 35.0,
+   "routes": 338,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -14.7319315669733
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -32.78663848217214
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -22.706086161624906
+   }
+  },
+  {
+   "zone": "Los Angeles|1",
+   "wage": 45.0,
+   "routes": 338,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 2.778139726387977,
+    "inverse_rule": 3.1861428476105784,
+    "all_eligible": -1.5526302308937443
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -12.494578943118473,
+    "inverse_rule": -11.314976093156236,
+    "all_eligible": -18.319587503943403
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": -4.633143224686642,
+    "inverse_rule": -4.014820366246807,
+    "all_eligible": -8.267806497278007
+   }
+  },
+  {
+   "zone": "Los Angeles|1",
+   "wage": 65.0,
+   "routes": 338,
+   "model": {
+    "common_radius": 13.75059412705262,
+    "two_radii": 15.330963416889595,
+    "inverse_rule": 15.338406397004933,
+    "all_eligible": 13.75059412705262
+   },
+   "kept": {
+    "common_radius": -1.51230985630888,
+    "two_radii": 1.190474403650399,
+    "inverse_rule": 1.2078343615440135,
+    "all_eligible": -1.51230985630888
+   },
+   "pooled": {
+    "common_radius": 8.506045716145728,
+    "two_radii": 9.257523069497598,
+    "inverse_rule": 9.236892879969695,
+    "all_eligible": 8.506045716145728
+   }
+  },
+  {
+   "zone": "Seattle|0",
+   "wage": 35.0,
+   "routes": 206,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 1.3920412390033157,
+    "all_eligible": -10.666471598991754
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 1.230007298182001,
+    "all_eligible": -12.691424686574893
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 4.205444333013364,
+    "all_eligible": -4.143545502649659
+   }
+  },
+  {
+   "zone": "Seattle|0",
+   "wage": 45.0,
+   "routes": 206,
+   "model": {
+    "common_radius": 1.5754205390984617,
+    "two_radii": 6.6885192934367925,
+    "inverse_rule": 7.021716774302543,
+    "all_eligible": 1.5754205390984617
+   },
+   "kept": {
+    "common_radius": -2.1907146159550583,
+    "two_radii": 5.671489461139156,
+    "inverse_rule": 5.943062360582108,
+    "all_eligible": -2.1907146159550583
+   },
+   "pooled": {
+    "common_radius": 6.324682372444446,
+    "two_radii": 10.812688251544845,
+    "inverse_rule": 10.428234530395986,
+    "all_eligible": 6.324682372444446
+   }
+  },
+  {
+   "zone": "Seattle|0",
+   "wage": 65.0,
+   "routes": 206,
+   "model": {
+    "common_radius": 15.78526984946334,
+    "two_radii": 16.274017475235016,
+    "inverse_rule": 16.274081953900243,
+    "all_eligible": 15.78526984946334
+   },
+   "kept": {
+    "common_radius": 9.98698834369025,
+    "two_radii": 12.404509486655702,
+    "inverse_rule": 12.40559368369577,
+    "all_eligible": 9.98698834369025
+   },
+   "pooled": {
+    "common_radius": 18.464726033667546,
+    "two_radii": 18.983125423772673,
+    "inverse_rule": 18.98165698557348,
+    "all_eligible": 18.464726033667546
+   }
+  },
+  {
+   "zone": "Seattle|1",
+   "wage": 35.0,
+   "routes": 74,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -12.772902353247662
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -26.48791568785489
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -18.020485353366755
+   }
+  },
+  {
+   "zone": "Seattle|1",
+   "wage": 45.0,
+   "routes": 74,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 5.338508199574748,
+    "inverse_rule": 5.876339727469992,
+    "all_eligible": -0.370031520881288
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": -6.4493719038427155,
+    "inverse_rule": -5.0700734813899695,
+    "all_eligible": -13.37704182803332
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": -0.3766298723428374,
+    "inverse_rule": 0.3508847148689598,
+    "all_eligible": -4.989271552444374
+   }
+  },
+  {
+   "zone": "Seattle|1",
+   "wage": 65.0,
+   "routes": 74,
+   "model": {
+    "common_radius": 14.027594596363938,
+    "two_radii": 16.313775016160527,
+    "inverse_rule": 16.32637888021447,
+    "all_eligible": 14.027594596363938
+   },
+   "kept": {
+    "common_radius": 1.6203917804678447,
+    "two_radii": 4.9568359792035555,
+    "inverse_rule": 4.987554219679879,
+    "all_eligible": 1.6203917804678447
+   },
+   "pooled": {
+    "common_radius": 9.9781693448455,
+    "two_radii": 11.107940887703737,
+    "inverse_rule": 11.106785128035979,
+    "all_eligible": 9.9781693448455
+   }
+  },
+  {
+   "zone": "Seattle|2",
+   "wage": 35.0,
+   "routes": 143,
+   "model": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -10.883830704071967
+   },
+   "kept": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -24.75871509804437
+   },
+   "pooled": {
+    "common_radius": 0.0,
+    "two_radii": 0.0,
+    "inverse_rule": 0.0,
+    "all_eligible": -14.651945850329184
+   }
+  },
+  {
+   "zone": "Seattle|2",
+   "wage": 45.0,
+   "routes": 143,
+   "model": {
+    "common_radius": 1.138129481339938,
+    "two_radii": 5.602523542291886,
+    "inverse_rule": 5.8837147476987965,
+    "all_eligible": 1.129521189189385
+   },
+   "kept": {
+    "common_radius": -12.345249313887297,
+    "two_radii": -6.692168241806029,
+    "inverse_rule": -6.129465763593411,
+    "all_eligible": -12.438167550977063
+   },
+   "pooled": {
+    "common_radius": -2.3456616288891396,
+    "two_radii": 0.924148264397151,
+    "inverse_rule": 1.085570815743897,
+    "all_eligible": -2.3611053397730064
+   }
+  },
+  {
+   "zone": "Seattle|2",
+   "wage": 65.0,
+   "routes": 143,
+   "model": {
+    "common_radius": 15.080439328570819,
+    "two_radii": 16.870025648140786,
+    "inverse_rule": 16.876980007139167,
+    "all_eligible": 15.080439328570819
+   },
+   "kept": {
+    "common_radius": 1.872739886932251,
+    "two_radii": 4.7481934541669935,
+    "inverse_rule": 4.7375513517376895,
+    "all_eligible": 1.872739886932251
+   },
+   "pooled": {
+    "common_radius": 11.91529594910855,
+    "two_radii": 12.429803619447387,
+    "inverse_rule": 12.399886283418693,
+    "all_eligible": 11.91529594910855
+   }
+  }
+ ]
+}

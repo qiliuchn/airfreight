@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sumo-gui view settings for airfreight runs.
+
+  At district zoom a 6.5 m delivery van is two or three pixels across and is
+  effectively invisible, so a screenshot looks as though no vehicles are
+  running when in fact a hundred or more are.  Exaggerating vehicles fixes that.
+
+  Deliberately minimal: this file sets the vehicle block and nothing else.
+  Overriding the <edges> or <pois> blocks as well suppressed point-of-interest
+  rendering entirely — which hid the drones — so the rest of the scheme is left
+  at SUMO's defaults.
+-->
+<viewsettings>
+  <scheme name="skyfreight">
+    <vehicles vehicleMode="0" vehicleQuality="2" vehicle_minSize="14.00"
+              vehicle_exaggeration="12.00" vehicle_constantSize="0"/>
+  </scheme>
+</viewsettings>

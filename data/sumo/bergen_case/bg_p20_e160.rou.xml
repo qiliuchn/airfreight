@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-19 19:25:16.679535 by Eclipse SUMO randomTrips.py v1.27.1
+<configuration>
+    <net-file value="data/sumo/bergen_case/bergen_case.net.xml"/>
+    <output-trip-file value="data/sumo/bergen_case/bg_p20_e160.trips.xml.part"/>
+    <route-file value="data/sumo/bergen_case/bg_p20_e160.rou.xml.part"/>
+    <prefix value="bg"/>
+    <vehicle-class value="passenger"/>
+    <end value="160.0"/>
+    <period value="20.0"/>
+</configuration>
+-->
+
+<!-- generated on 2026-10-19T19:25:16.607506+08:00 by Eclipse SUMO duarouter 1.27.1
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="data/sumo/bergen_case/bergen_case.net.xml"/>
+        <route-files value="data/sumo/bergen_case/bg_p20_e160.trips.xml.part"/>
+    </input>
+
+    <output>
+        <output-file value="data/sumo/bergen_case/bg_p20_e160.rou.xml.part"/>
+        <alternatives-output value="NUL"/>
+    </output>
+
+    <processing>
+        <routing-threads value="5"/>
+    </processing>
+
+    <time>
+        <begin value="0.0"/>
+        <end value="160.0"/>
+    </time>
+
+    <report>
+        <no-warnings value="true"/>
+        <ignore-errors value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="bg_passenger" vClass="passenger"/>
+    <vehicle id="bg0" type="bg_passenger" depart="0.00">
+        <route edges="341121931 -1064615110#0 391573371#0 133731116#1 133731116#2 391573385#0 1371774760#0 1371774760#2 4680504#2 4680504#7 4720421#0 4720421#1 133600214 -1176993990 38093146#0 737993972#0 737993972#1 737993972#2 628282965#0 -626709806 -1137743628 1137743629#0 -391573444#2 -391573449 -391573443#5 -391573443#2 -1137743627#4 -1137743627#3 1137743632#0 -1137743631#1 391361500#0 8080220#0 8080220#3 8080220#4 8080220#6 8080220#7 8080220#9 15803167#0 15803167#5 -720762662 -4716913#2 -4788000#0 4972122#0 643407535 1293627103#0 -391287138#0 -391281029#3 10101171#0 10101171#1 10101171#2 11405671#0 11405671#2 -11406529#2"/>
+    </vehicle>
+    <vehicle id="bg1" type="bg_passenger" depart="20.00">
+        <route edges="-4605931#4 -4605931#2 1177313104#0 4936997 194859585#0 496877410#0 -124830906#2 496076495 1192958278#0 86149269#0 4311249#0 4698777#0 165511997#0 165511997#3 116447304#1 116447304#5 507390655#0 4079085 -1293563219 4697844#0 11845220 -4611071"/>
+    </vehicle>
+    <vehicle id="bg2" type="bg_passenger" depart="40.00">
+        <route edges="408618638#0 507733261#0 621815131#0 1137043115 133895491#2 133895491#3 1137043116 133895503#0 1177312990 485915983 485915978 53185053#5 1177312983 572908218#0 572908218#3 572908218#5 572908218#6 53187909#0 4309250#1 4309250#2 4309250#3 4309251 237893467#0 8150343#0 -155874171#10 -155874171#6 391573286#6"/>
+    </vehicle>
+    <vehicle id="bg3" type="bg_passenger" depart="60.00">
+        <route edges="496877406 496877409 -194859585#1 4717282#0 4691439#0 4691439#2 4691439#3 4936997 194859585#0 496877410#0 -124830906#2 496076495 1192958278#0 86149269#0 4311249#0 496066667#0 4311246#0 193744723#0 9545730#0 4344674 244922847#0 244922847#3 244922848 -165510863#4"/>
+    </vehicle>
+    <vehicle id="bg4" type="bg_passenger" depart="80.00">
+        <route edges="-947526946#2 -58113452#4 -1157782202#3"/>
+    </vehicle>
+    <vehicle id="bg5" type="bg_passenger" depart="100.00">
+        <route edges="-391573385#2 -391573382#9 -391573382#6 -391573382#3 -391573382#2 -391573382#0 -155844476#1 4271492#0 -183869726#1 -391573388#2 -61745201#3 61745209 4270713#8 61745206#0 -61745211 28482467#0 507649994#0 974838754#0 4701086#0 255588541 165411073#0 165411073#2 -4701088#3 4701089#2 4701089#3 165416234#0 165416227"/>
+    </vehicle>
+    <vehicle id="bg6" type="bg_passenger" depart="120.00">
+        <route edges="-11406529#2 11405839 487402449#1 487402448 -344277774#0 11407001#1 11407001#2 11407001#3 -4729967#2 391287126#3 -4264936#1 -4264935#2"/>
+    </vehicle>
+    <vehicle id="bg7" type="bg_passenger" depart="140.00">
+        <route edges="3631497 917867339#0 267251460 194859588#0 80458548 330480848 133726393#0 4040543#0 1089392717#0 193658492 193658493#0 -3506362#3 4605930#0 391361460 4605928#0 26468485 1089392715 1227#0 719488430#0 -1231#4 -481208686#1 -183973408#1 -183973408#0 -647429760 -8080220#13 -8080220#9 -8080220#8 -8080220#6 -8080220#5 -8080220#3 -8080220#2 -8590329#2 8590308#0 -391361413#3 -391361413#0 8590316#0 8590316#1 8590316#3 26225552#0 26225552#1 243750779#0 243750779#1"/>
+    </vehicle>
+</routes>

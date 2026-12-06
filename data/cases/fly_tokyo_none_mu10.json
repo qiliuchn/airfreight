@@ -1,0 +1,37 @@
+[
+  {
+    "city": "tokyo",
+    "name": "Tokyo (Setagaya)",
+    "backend": "none",
+    "mu": 10.0,
+    "n_parcels": 20106,
+    "n_air": 16132,
+    "n_ground": 3974,
+    "n_hubs": 12,
+    "rho_rule": 0.9413210285624699,
+    "mean_leg_km": 0.5409571923374501,
+    "delivered": 16132,
+    "completed": true,
+    "drones_used": 144,
+    "staff": 14.4,
+    "drone_km": 20071.459281611227,
+    "drone_kwh": 1261.731064025472,
+    "drone_busy_h": 1580.2822222222221,
+    "mean_sortie_s": 350.6541036449293,
+    "sim_cost_breakdown": {
+      "drone_time": 0.7491018541477257,
+      "drone_energy": 0.015642586957915598,
+      "hub": 0.11157946937763452,
+      "truck_time": 0.0,
+      "truck_energy": 0.0,
+      "total_per_parcel": 0.8763239104832758,
+      "utilisation": 1.0759002057613167
+    },
+    "sim_drone_cost_per_parcel": 0.8763239104832758,
+    "ca_drone_cost_per_parcel": 0.814776041297581,
+    "error_pct": 7.5539615877359525,
+    "truck": null,
+    "ca_truck_cost_per_parcel": 0.28162204991511114,
+    "wall_clock_s": 3.2882490158081055
+  }
+]

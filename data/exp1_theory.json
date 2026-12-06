@@ -1,0 +1,200 @@
+{
+  "cost_curves": {
+    "mu=1": {
+      "window_lo": null,
+      "window_hi": null,
+      "cost_truck_at_100": 1.1331106058031275,
+      "cost_drone_at_100": 4.655275607074973
+    },
+    "mu=10": {
+      "window_lo": 2145.194216717705,
+      "window_hi": null,
+      "cost_truck_at_100": 1.1331106058031275,
+      "cost_drone_at_100": 1.296253878194765
+    },
+    "mu=30": {
+      "window_lo": 108.06804486732901,
+      "window_hi": null,
+      "cost_truck_at_100": 1.1331106058031275,
+      "cost_drone_at_100": 1.017825517922898
+    }
+  },
+  "phase_points": [
+    {
+      "H_eff": 9.066571070856483,
+      "Theta": 7.588558948865826,
+      "label": "$\\mu$=1, $\\delta$=60",
+      "interior": false
+    },
+    {
+      "H_eff": 29.181025641732376,
+      "Theta": 12.813095584957866,
+      "label": "$\\mu$=1, $\\delta$=400",
+      "interior": false
+    },
+    {
+      "H_eff": 58.91354677563809,
+      "Theta": 16.609604188798418,
+      "label": "$\\mu$=1, $\\delta$=1500",
+      "interior": true
+    },
+    {
+      "H_eff": 0.14587895201625875,
+      "Theta": 3.461159493500971,
+      "label": "$\\mu$=5, $\\delta$=60",
+      "interior": false
+    },
+    {
+      "H_eff": 0.9956495199881849,
+      "Theta": 5.8440828784285195,
+      "label": "$\\mu$=5, $\\delta$=400",
+      "interior": true
+    },
+    {
+      "H_eff": 2.1937514932947084,
+      "Theta": 7.575679336317903,
+      "label": "$\\mu$=5, $\\delta$=1500",
+      "interior": false
+    },
+    {
+      "H_eff": -0.9712743086270481,
+      "Theta": 2.7783462260031464,
+      "label": "$\\mu$=10, $\\delta$=60",
+      "interior": true
+    },
+    {
+      "H_eff": -2.5247803282299244,
+      "Theta": 4.691169430423397,
+      "label": "$\\mu$=10, $\\delta$=400",
+      "interior": true
+    },
+    {
+      "H_eff": -4.896222916998218,
+      "Theta": 6.081158679046862,
+      "label": "$\\mu$=10, $\\delta$=1500",
+      "interior": false
+    },
+    {
+      "H_eff": -1.5251785594311826,
+      "Theta": 2.4038320716173733,
+      "label": "$\\mu$=20, $\\delta$=60",
+      "interior": true
+    },
+    {
+      "H_eff": -4.2849952523389785,
+      "Theta": 4.0588114701835565,
+      "label": "$\\mu$=20, $\\delta$=400",
+      "interior": false
+    },
+    {
+      "H_eff": -8.441210122144678,
+      "Theta": 5.261433628564128,
+      "label": "$\\mu$=20, $\\delta$=1500",
+      "interior": false
+    },
+    {
+      "H_eff": -1.8021306848332497,
+      "Theta": 2.2053032068034333,
+      "label": "$\\mu$=40, $\\delta$=60",
+      "interior": true
+    },
+    {
+      "H_eff": -5.165102714393505,
+      "Theta": 3.7236003532409407,
+      "label": "$\\mu$=40, $\\delta$=400",
+      "interior": false
+    },
+    {
+      "H_eff": -10.21370372471791,
+      "Theta": 4.826899761616457,
+      "label": "$\\mu$=40, $\\delta$=1500",
+      "interior": false
+    }
+  ],
+  "levers": {
+    "critical_mu_slope": -0.4796372451373971
+  },
+  "sensitivity": [
+    {
+      "label": "energy price $p_e$",
+      "low": 0.01645937031561917,
+      "high": -0.030932697857019353,
+      "span": 0.047392068172638524
+    },
+    {
+      "label": "ineligible share $\\pi$",
+      "low": 0.2812486277874109,
+      "high": -0.36880551263123484,
+      "span": 0.6500541404186457
+    },
+    {
+      "label": "road circuity $\\tau$",
+      "low": -0.7463969902247118,
+      "high": 0.5971175921797691,
+      "span": 1.343514582404481
+    },
+    {
+      "label": "drone speed $v_D$",
+      "low": -0.8961699040590851,
+      "high": 0.7729808459438979,
+      "span": 1.669150750002983
+    },
+    {
+      "label": "hub cost $c_H$",
+      "low": 0.7058022206082581,
+      "high": -1.12038674823518,
+      "span": 1.826188968843438
+    },
+    {
+      "label": "operator wage $w_D$",
+      "low": 0.8062050392251235,
+      "high": -1.3298516599963075,
+      "span": 2.136056699221431
+    },
+    {
+      "label": "demand density $\\delta$",
+      "low": -0.37211646959265043,
+      "high": 2.1646156518071265,
+      "span": 2.536732121399777
+    },
+    {
+      "label": "truck speed $v_T$",
+      "low": 1.1694699386009337,
+      "high": -1.6956011804659386,
+      "span": 2.8650711190668723
+    },
+    {
+      "label": "span of control $\\mu$",
+      "low": -2.641009136424905,
+      "high": 1.3438585613070677,
+      "span": 3.984867697731973
+    },
+    {
+      "label": "sortie overhead $s_D$",
+      "low": 2.1138219653531958,
+      "high": -3.253177478852102,
+      "span": 5.366999444205298
+    },
+    {
+      "label": "driver wage $w_T$",
+      "low": -2.8165351229012683,
+      "high": 2.5570169814957313,
+      "span": 5.373552104397
+    },
+    {
+      "label": "parcels per stop $\\sigma$",
+      "low": 2.971143858960708,
+      "high": -4.8665956881574095,
+      "span": 7.837739547118117
+    }
+  ],
+  "headline": {
+    "critical_mu_delta100_tau1.4": 31.881054897809918,
+    "critical_mu_delta100_tau2.0": 16.36873937976361,
+    "critical_mu_delta1000": 11.623515529411634,
+    "one_sixth_factor_for_64x": 2.0,
+    "sqrt_penalty_pi_0.25": 0.5,
+    "sqrt_penalty_pi_0.10": 0.683772233983162,
+    "energy_share_of_drone_cost": 0.003068587039130779
+  }
+}

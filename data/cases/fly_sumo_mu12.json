@@ -1,0 +1,47 @@
+[
+  {
+    "city": "bergen",
+    "name": "Bergen",
+    "backend": "sumo",
+    "mu": 12.0,
+    "n_parcels": 636,
+    "n_air": 511,
+    "n_ground": 125,
+    "n_hubs": 1,
+    "rho_rule": 0.10814537563515834,
+    "mean_leg_km": 0.9561315252360233,
+    "delivered": 511,
+    "completed": true,
+    "drones_used": 6,
+    "staff": 0.5,
+    "drone_km": 1123.7413816101437,
+    "drone_kwh": 50.66411943011096,
+    "drone_busy_h": 57.621944444444445,
+    "mean_sortie_s": 404.94716242661445,
+    "sim_cost_breakdown": {
+      "drone_time": 1.1276310067405957,
+      "drone_energy": 0.011897640570671848,
+      "hub": 0.29354207436399216,
+      "truck_time": 0.08355838225701238,
+      "truck_energy": 0.0,
+      "total_per_parcel": 1.5166291039322721,
+      "utilisation": 0.9415350399419028
+    },
+    "sim_drone_cost_per_parcel": 1.4330707216752598,
+    "ca_drone_cost_per_parcel": 1.4329885977197396,
+    "error_pct": 0.005730956662941265,
+    "truck": {
+      "trucks": 1,
+      "truck_km": 18.361306396051702,
+      "truck_active_h": 0.8372222222222222,
+      "stops_served": 13,
+      "stops_skipped_unreachable": 0,
+      "parcels_served": 18.2,
+      "mean_speed_kmh": 21.93122197272267,
+      "moving_share": 0.5832780358327804,
+      "completed": false
+    },
+    "ca_truck_cost_per_parcel": 1.6658527175090991,
+    "wall_clock_s": 176.11356902122498
+  }
+]

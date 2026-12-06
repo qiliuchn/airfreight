@@ -1,0 +1,4071 @@
+{
+ "mixes": [
+  [
+   1.65,
+   0.7
+  ],
+  [
+   2.5,
+   0.55
+  ],
+  [
+   1.3,
+   0.85
+  ]
+ ],
+ "timings": [
+  [
+   90.0,
+   15.0
+  ],
+  [
+   44.0,
+   42.0
+  ]
+ ],
+ "wages": [
+  45.0,
+  65.0
+ ],
+ "area_km2": 10.0,
+ "densities": [
+  32.0,
+  100.0
+ ],
+ "pads": 16,
+ "draws": 4,
+ "rows": [
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 4.887049008161478,
+    "predicted": 7.6280675419795605,
+    "flown": 92,
+    "removed": 84,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -1.3112934500086502,
+    "predicted": 5.526507897888678,
+    "flown": 169,
+    "removed": 111,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -10.101906489066074,
+    "predicted": -4.8986714589341345,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 12.07130359791383,
+    "predicted": 16.9063333060748,
+    "flown": 146,
+    "removed": 106,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 10.711168256017274,
+    "predicted": 16.675352345530754,
+    "flown": 169,
+    "removed": 111,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 6.280663232142165,
+    "predicted": 10.54633325457657,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 6.280663232142165,
+    "predicted": 10.54633325457657,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 0.37955509291678,
+    "predicted": 3.7992443008261008,
+    "flown": 113,
+    "removed": 92,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -2.755251941044132,
+    "predicted": 2.8210467231499687,
+    "flown": 169,
+    "removed": 111,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -6.360180930811876,
+    "predicted": -2.6641631608925262,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 9.195618482309062,
+    "predicted": 14.297485611368682,
+    "flown": 186,
+    "removed": 110,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 9.592303055067847,
+    "predicted": 14.293716836832788,
+    "flown": 191,
+    "removed": 111,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 9.835137451689171,
+    "predicted": 12.915240561955091,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 9.835137451689171,
+    "predicted": 12.915240561955091,
+    "flown": 239,
+    "removed": 111,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 4.4740358965401015,
+    "predicted": 7.436262179786817,
+    "flown": 111,
+    "removed": 95,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 1.4149249053533588,
+    "predicted": 5.384838791634633,
+    "flown": 170,
+    "removed": 118,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -7.855580697404248,
+    "predicted": -4.980348226766258,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 14.238378723733662,
+    "predicted": 16.74661172039211,
+    "flown": 148,
+    "removed": 111,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 13.617065215947669,
+    "predicted": 16.52366853290984,
+    "flown": 170,
+    "removed": 118,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 8.719319634918543,
+    "predicted": 10.429772471006542,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 8.719319634918543,
+    "predicted": 10.429772471006542,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 0.9153899540791759,
+    "predicted": 3.637819266379145,
+    "flown": 123,
+    "removed": 101,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -0.8995818859563897,
+    "predicted": 2.6939000124294843,
+    "flown": 170,
+    "removed": 118,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -5.02695977869759,
+    "predicted": -2.7594829746417195,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 14.569192694556953,
+    "predicted": 14.158034014068864,
+    "flown": 186,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.569192694556953,
+    "predicted": 14.154533179949732,
+    "flown": 186,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.561368392193101,
+    "predicted": 12.78402211947107,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.561368392193101,
+    "predicted": 12.78402211947107,
+    "flown": 239,
+    "removed": 118,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 4.37121811928492,
+    "predicted": 7.197017464797101,
+    "flown": 100,
+    "removed": 86,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.762053085060198,
+    "predicted": 5.204919953274067,
+    "flown": 160,
+    "removed": 109,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -5.9678666319739095,
+    "predicted": -5.088399041403726,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 12.849693371609893,
+    "predicted": 16.54716150470215,
+    "flown": 150,
+    "removed": 106,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 12.386913979940863,
+    "predicted": 16.33356956076479,
+    "flown": 160,
+    "removed": 109,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 8.984907966904297,
+    "predicted": 10.281751477513042,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 8.984907966904297,
+    "predicted": 10.281751477513042,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 0.70780260559556,
+    "predicted": 3.4350576685337515,
+    "flown": 114,
+    "removed": 90,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -1.1942835895520254,
+    "predicted": 2.5313103106049093,
+    "flown": 160,
+    "removed": 109,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -4.120505082667546,
+    "predicted": -2.883949562568749,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 13.458648712035387,
+    "predicted": 13.982553537803684,
+    "flown": 169,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 13.458648712035387,
+    "predicted": 13.979357966085894,
+    "flown": 169,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.060908197038273,
+    "predicted": 12.618388360816796,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.060908197038273,
+    "predicted": 12.618388360816796,
+    "flown": 211,
+    "removed": 109,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 5.816774686586306,
+    "predicted": 7.115285300788715,
+    "flown": 98,
+    "removed": 87,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 3.2120840601829137,
+    "predicted": 5.142699378614484,
+    "flown": 139,
+    "removed": 104,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -4.046455776880679,
+    "predicted": -5.1267630973452185,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 13.388362220141882,
+    "predicted": 16.478970374626115,
+    "flown": 128,
+    "removed": 101,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 13.46094224181082,
+    "predicted": 16.26841411295302,
+    "flown": 139,
+    "removed": 104,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 9.810766050715518,
+    "predicted": 10.230564309587397,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 9.810766050715518,
+    "predicted": 10.230564309587397,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 1.6802230371486604,
+    "predicted": 3.3654580181364775,
+    "flown": 107,
+    "removed": 91,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.3178272518372785,
+    "predicted": 2.474825737069187,
+    "flown": 139,
+    "removed": 104,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -2.9014549475505587,
+    "predicted": -2.927780176199081,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 194,
+   "inverse_rule": {
+    "saving": 10.564025300925849,
+    "predicted": 13.922242293700586,
+    "flown": 148,
+    "removed": 104,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 10.564025300925849,
+    "predicted": 13.919144192242209,
+    "flown": 148,
+    "removed": 104,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.233241072196781,
+    "predicted": 12.561341742975657,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.233241072196781,
+    "predicted": 12.561341742975657,
+    "flown": 193,
+    "removed": 104,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 8.637062331626655,
+    "predicted": 9.984671629557875,
+    "flown": 310,
+    "removed": 270,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 5.181084103553195,
+    "predicted": 6.893179377041023,
+    "flown": 497,
+    "removed": 345,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -8.714658113189817,
+    "predicted": -4.723190614993082,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 17.790539259843246,
+    "predicted": 18.84581105836229,
+    "flown": 445,
+    "removed": 330,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 17.35352110600904,
+    "predicted": 18.438154000286584,
+    "flown": 497,
+    "removed": 345,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 8.084830458185529,
+    "predicted": 11.569772023510515,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 8.084830458185529,
+    "predicted": 11.569772023510515,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 4.997705942626915,
+    "predicted": 5.614433347961343,
+    "flown": 344,
+    "removed": 282,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 2.919599630438803,
+    "predicted": 3.99032962194366,
+    "flown": 426,
+    "removed": 299,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.6304227162173673,
+    "predicted": 0.9555711653700293,
+    "flown": 314,
+    "removed": 150,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -5.9005156319786325,
+    "predicted": -2.2516935978022414,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 15.268965119217167,
+    "predicted": 15.835473970965257,
+    "flown": 539,
+    "removed": 344,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.821182963174236,
+    "predicted": 15.823099045182948,
+    "flown": 544,
+    "removed": 345,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 10.98550791992801,
+    "predicted": 14.196516575767939,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 10.98550791992801,
+    "predicted": 14.196516575767939,
+    "flown": 691,
+    "removed": 345,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 9.23829372735707,
+    "predicted": 9.979301163622127,
+    "flown": 314,
+    "removed": 284,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 5.853375780988824,
+    "predicted": 6.891857694446726,
+    "flown": 482,
+    "removed": 343,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -6.950721822109036,
+    "predicted": -4.7162228948536065,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 19.515199384299997,
+    "predicted": 18.841491071443254,
+    "flown": 422,
+    "removed": 327,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 17.69790055350631,
+    "predicted": 18.434608252014367,
+    "flown": 482,
+    "removed": 343,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 9.292069438441478,
+    "predicted": 11.572761172600103,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 9.292069438441478,
+    "predicted": 11.572761172600103,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 4.564321717800173,
+    "predicted": 5.611114872697488,
+    "flown": 339,
+    "removed": 293,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 3.885388994602343,
+    "predicted": 3.988660460234828,
+    "flown": 430,
+    "removed": 306,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": -0.07798131000614092,
+    "predicted": 0.9495826844064479,
+    "flown": 319,
+    "removed": 153,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -4.674898998925007,
+    "predicted": -2.2455673956906335,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 14.597165488827395,
+    "predicted": 15.832793116423446,
+    "flown": 515,
+    "removed": 341,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.64246136934892,
+    "predicted": 15.820474512236391,
+    "flown": 526,
+    "removed": 343,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.673465725587999,
+    "predicted": 14.198575102557339,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.673465725587999,
+    "predicted": 14.198575102557339,
+    "flown": 668,
+    "removed": 343,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 9.625358358987715,
+    "predicted": 9.977135608312816,
+    "flown": 300,
+    "removed": 273,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 6.265982637904002,
+    "predicted": 6.891318803974427,
+    "flown": 496,
+    "removed": 346,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -7.564009031867617,
+    "predicted": -4.713427631225466,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 19.257517406912182,
+    "predicted": 18.839748792999718,
+    "flown": 423,
+    "removed": 326,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 18.50899059472747,
+    "predicted": 18.43317694490338,
+    "flown": 496,
+    "removed": 346,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 9.076880864796149,
+    "predicted": 11.57395891715809,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 9.076880864796149,
+    "predicted": 11.57395891715809,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 5.0584690323905805,
+    "predicted": 5.609774015153374,
+    "flown": 318,
+    "removed": 280,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 3.5480623762944457,
+    "predicted": 3.9879854983995857,
+    "flown": 433,
+    "removed": 302,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.24171622708288923,
+    "predicted": 0.9471700702666591,
+    "flown": 312,
+    "removed": 152,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -5.0983737012422,
+    "predicted": -2.243110375659944,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 15.08357262722814,
+    "predicted": 15.831709390687141,
+    "flown": 538,
+    "removed": 345,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 15.090557087250435,
+    "predicted": 15.819413367627376,
+    "flown": 542,
+    "removed": 346,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.66047020443853,
+    "predicted": 14.199398813973657,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.66047020443853,
+    "predicted": 14.199398813973657,
+    "flown": 680,
+    "removed": 346,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 9.972431090281502,
+    "predicted": 9.99418469451062,
+    "flown": 299,
+    "removed": 267,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 6.846272850469511,
+    "predicted": 6.895468264933812,
+    "flown": 438,
+    "removed": 321,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -9.035031282813742,
+    "predicted": -4.735659367704928,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 17.370520695065625,
+    "predicted": 18.85346059463588,
+    "flown": 386,
+    "removed": 307,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 17.711177115309184,
+    "predicted": 18.44442126887302,
+    "flown": 438,
+    "removed": 321,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 7.147456830029079,
+    "predicted": 11.564410416813729,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 7.147456830029079,
+    "predicted": 11.564410416813729,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 4.64985157586201,
+    "predicted": 5.620287515170954,
+    "flown": 316,
+    "removed": 275,
+    "tours": 5,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 2.7513347426900525,
+    "predicted": 3.9932695906754274,
+    "flown": 384,
+    "removed": 283,
+    "tours": 5,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.15838642988984794,
+    "predicted": 0.9661978393581078,
+    "flown": 299,
+    "removed": 142,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -5.907806302004493,
+    "predicted": -2.2626621635956057,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.65,
+   "p": 0.7,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 606,
+   "inverse_rule": {
+    "saving": 14.475759676650531,
+    "predicted": 15.840198869067457,
+    "flown": 465,
+    "removed": 319,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.340145149909969,
+    "predicted": 15.827723036173412,
+    "flown": 474,
+    "removed": 321,
+    "tours": 4,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 10.318096205670923,
+    "predicted": 14.192814227605723,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 10.318096205670923,
+    "predicted": 14.192814227605723,
+    "flown": 662,
+    "removed": 321,
+    "tours": 3,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -28.220122565810343,
+    "predicted": -24.937222491278956,
+    "flown": 170,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 3.8845566236774616,
+    "predicted": 3.7949325974619184,
+    "flown": 57,
+    "removed": 38,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 2.7014017676897977,
+    "predicted": 3.5954384183674777,
+    "flown": 70,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -12.795046724710346,
+    "predicted": -9.330848081523,
+    "flown": 170,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -17.008627175899175,
+    "predicted": -13.904501456788795,
+    "flown": 170,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 2.7816678432925923,
+    "predicted": 2.961785929883991,
+    "flown": 93,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 2.7816678432925923,
+    "predicted": 2.9576946440446785,
+    "flown": 93,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": -2.981203629675499,
+    "predicted": 0.3323957538987413,
+    "flown": 170,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -2.981203629675499,
+    "predicted": 0.3323957538987413,
+    "flown": 170,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -24.71518239503597,
+    "predicted": -25.019178274202268,
+    "flown": 181,
+    "removed": 42,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 4.4346628188095165,
+    "predicted": 3.653260664742345,
+    "flown": 50,
+    "removed": 38,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 2.8063814796463733,
+    "predicted": 3.457161949540826,
+    "flown": 65,
+    "removed": 42,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -8.732994533356957,
+    "predicted": -9.425720793334715,
+    "flown": 181,
+    "removed": 42,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -13.033666349779178,
+    "predicted": -14.013049933119813,
+    "flown": 181,
+    "removed": 42,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": -0.0603990859807988,
+    "predicted": 2.8376461925720924,
+    "flown": 101,
+    "removed": 42,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -0.0603990859807988,
+    "predicted": 2.833696531756733,
+    "flown": 101,
+    "removed": 42,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 1.602889057847286,
+    "predicted": 0.2164269361689892,
+    "flown": 181,
+    "removed": 42,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 1.602889057847286,
+    "predicted": 0.2164269361689892,
+    "flown": 181,
+    "removed": 42,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -26.470386835524117,
+    "predicted": -25.019178274202268,
+    "flown": 178,
+    "removed": 44,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 2.678340234628154,
+    "predicted": 3.653260664742345,
+    "flown": 63,
+    "removed": 41,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 1.9336375348079826,
+    "predicted": 3.457161949540826,
+    "flown": 75,
+    "removed": 44,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -10.171609999303357,
+    "predicted": -9.425720793334715,
+    "flown": 178,
+    "removed": 44,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -15.01434440662259,
+    "predicted": -14.013049933119813,
+    "flown": 178,
+    "removed": 44,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.3360033838411068,
+    "predicted": 2.8376461925720924,
+    "flown": 96,
+    "removed": 44,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.3360033838411068,
+    "predicted": 2.833696531756733,
+    "flown": 96,
+    "removed": 44,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": -0.11249275968862864,
+    "predicted": 0.2164269361689892,
+    "flown": 178,
+    "removed": 44,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -0.11249275968862864,
+    "predicted": 0.2164269361689892,
+    "flown": 178,
+    "removed": 44,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -27.76250506319948,
+    "predicted": -24.991188849125482,
+    "flown": 173,
+    "removed": 39,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": -0.26666578367262794,
+    "predicted": 3.701322418354734,
+    "flown": 49,
+    "removed": 37,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.19218877143365418,
+    "predicted": 3.5040832186511026,
+    "flown": 57,
+    "removed": 39,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -11.608991504884653,
+    "predicted": -9.393437463421408,
+    "flown": 173,
+    "removed": 39,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -15.898136496614567,
+    "predicted": -13.976116053858718,
+    "flown": 173,
+    "removed": 39,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 129,
+   "inverse_rule": {
+    "saving": -1.156410324523584,
+    "predicted": 2.8797821833224675,
+    "flown": 69,
+    "removed": 38,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -1.1874906481074734,
+    "predicted": 2.8757850871395307,
+    "flown": 74,
+    "removed": 39,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": -1.1599067314045044,
+    "predicted": 0.25580706886516735,
+    "flown": 173,
+    "removed": 39,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -1.1599067314045044,
+    "predicted": 0.25580706886516735,
+    "flown": 173,
+    "removed": 39,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 1.519186257889549,
+    "predicted": 2.8999513524236886,
+    "flown": 99,
+    "removed": 89,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -0.051217362657182026,
+    "predicted": 0.8022857535844145,
+    "flown": 199,
+    "removed": 123,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 8,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -27.347772341785973,
+    "predicted": -23.84019869324577,
+    "flown": 585,
+    "removed": 127,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 5.382469277181007,
+    "predicted": 7.37985588734067,
+    "flown": 153,
+    "removed": 112,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 6.357226645894771,
+    "predicted": 7.035832410777047,
+    "flown": 204,
+    "removed": 127,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 8,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -9.795679881503474,
+    "predicted": -7.443776531850239,
+    "flown": 585,
+    "removed": 127,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 0.02947979881561688,
+    "predicted": 0.888202989841169,
+    "flown": 122,
+    "removed": 97,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 8,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 8,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -13.050662783802927,
+    "predicted": -11.716133433177506,
+    "flown": 585,
+    "removed": 127,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 4.737557171270099,
+    "predicted": 6.000627994957521,
+    "flown": 296,
+    "removed": 127,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 4.737557171270099,
+    "predicted": 5.988075610625867,
+    "flown": 296,
+    "removed": 127,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 3.211982292304041,
+    "predicted": 3.2313074618220146,
+    "flown": 496,
+    "removed": 116,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 2.495998255471089,
+    "predicted": 3.0785668807517825,
+    "flown": 585,
+    "removed": 127,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": -0.5856119708065689,
+    "predicted": 2.846455425031571,
+    "flown": 104,
+    "removed": 90,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -1.181729429280975,
+    "predicted": 0.7601944381410767,
+    "flown": 184,
+    "removed": 123,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -29.72722835755577,
+    "predicted": -23.831608814741774,
+    "flown": 573,
+    "removed": 129,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 5.2993026153741845,
+    "predicted": 7.337156970875193,
+    "flown": 178,
+    "removed": 124,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 5.069250251245303,
+    "predicted": 6.996134224638068,
+    "flown": 195,
+    "removed": 129,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -11.791626764444999,
+    "predicted": -7.454879853859215,
+    "flown": 573,
+    "removed": 129,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": -1.4801828362440221,
+    "predicted": 0.8449353822654065,
+    "flown": 119,
+    "removed": 96,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -15.464585193965483,
+    "predicted": -11.730064831847015,
+    "flown": 573,
+    "removed": 129,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 3.8099034967721974,
+    "predicted": 5.966475752656942,
+    "flown": 263,
+    "removed": 129,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 3.8099034967721974,
+    "predicted": 5.9541692923409215,
+    "flown": 263,
+    "removed": 129,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 1.223244923772988,
+    "predicted": 3.197244336439148,
+    "flown": 477,
+    "removed": 107,
+    "tours": 4,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 0.5159207574559989,
+    "predicted": 3.0498379228235346,
+    "flown": 573,
+    "removed": 129,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 0.30261383841177625,
+    "predicted": 2.822633242445307,
+    "flown": 122,
+    "removed": 107,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": -0.5573926702772471,
+    "predicted": 0.7414421110379942,
+    "flown": 188,
+    "removed": 129,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -27.06738875008735,
+    "predicted": -23.828137653393746,
+    "flown": 545,
+    "removed": 135,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 6.285508206143996,
+    "predicted": 7.318132866310399,
+    "flown": 178,
+    "removed": 131,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 6.16385090527669,
+    "predicted": 6.9784262451726295,
+    "flown": 194,
+    "removed": 135,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -9.711015797355497,
+    "predicted": -7.460013629401599,
+    "flown": 545,
+    "removed": 135,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": -0.5356446727985229,
+    "predicted": 0.8256367850622289,
+    "flown": 138,
+    "removed": 113,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -14.316105920789848,
+    "predicted": -11.736468506213178,
+    "flown": 545,
+    "removed": 135,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 4.357308176765922,
+    "predicted": 5.951228217742157,
+    "flown": 244,
+    "removed": 135,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 4.357308176765922,
+    "predicted": 5.939028841864462,
+    "flown": 244,
+    "removed": 135,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 2.0770152945610763,
+    "predicted": 3.182061224223083,
+    "flown": 415,
+    "removed": 114,
+    "tours": 5,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 1.2008860764780356,
+    "predicted": 3.036974788113144,
+    "flown": 545,
+    "removed": 135,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 0.4542045311170956,
+    "predicted": 2.8145681055184384,
+    "flown": 95,
+    "removed": 87,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.4583645031299507,
+    "predicted": 0.7350922278451236,
+    "flown": 137,
+    "removed": 105,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -25.467385568339513,
+    "predicted": -23.827010695944505,
+    "flown": 496,
+    "removed": 107,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 6.23806818154823,
+    "predicted": 7.311690793204614,
+    "flown": 131,
+    "removed": 104,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 4.8483495076238325,
+    "predicted": 6.972427011403927,
+    "flown": 140,
+    "removed": 107,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -10.069687973090696,
+    "predicted": -7.461777498733583,
+    "flown": 496,
+    "removed": 107,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": -0.9983884558142301,
+    "predicted": 0.8190988783611319,
+    "flown": 99,
+    "removed": 89,
+    "tours": 7,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.0,
+    "predicted": 0.0,
+    "flown": 0,
+    "removed": 0,
+    "tours": 7,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": -12.988652103913944,
+    "predicted": -11.738663752837441,
+    "flown": 496,
+    "removed": 107,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 2.5,
+   "p": 0.55,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 404,
+   "inverse_rule": {
+    "saving": 3.599481644751894,
+    "predicted": 5.946060719274346,
+    "flown": 223,
+    "removed": 107,
+    "tours": 6,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 3.599481644751894,
+    "predicted": 5.933897266542449,
+    "flown": 223,
+    "removed": 107,
+    "tours": 6,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 0.6601705042872488,
+    "predicted": 3.176918910723134,
+    "flown": 436,
+    "removed": 90,
+    "tours": 4,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 0.8027497752968908,
+    "predicted": 3.0326103684980974,
+    "flown": 496,
+    "removed": 107,
+    "tours": 4,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 16.50942918079868,
+    "predicted": 17.196240007357144,
+    "flown": 199,
+    "removed": 181,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.792208517613954,
+    "predicted": 16.00041179835891,
+    "flown": 244,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 12.10726518423277,
+    "predicted": 12.98458227914327,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 12.10726518423277,
+    "predicted": 12.98458227914327,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 29.875267800832376,
+    "predicted": 30.644727572091025,
+    "flown": 236,
+    "removed": 198,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 29.69313305563767,
+    "predicted": 30.577510110620015,
+    "flown": 244,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 27.93594586367843,
+    "predicted": 28.80468423960715,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 27.93594586367843,
+    "predicted": 28.80468423960715,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 9.41878810439401,
+    "predicted": 11.404648543351904,
+    "flown": 223,
+    "removed": 192,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 9.067352790870492,
+    "predicted": 10.919705064022544,
+    "flown": 244,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 7.381793774812746,
+    "predicted": 9.23496066764525,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 7.381793774812746,
+    "predicted": 9.23496066764525,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 25.035137992495173,
+    "predicted": 26.589425036914964,
+    "flown": 249,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 25.035137992495173,
+    "predicted": 26.589175394520023,
+    "flown": 249,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.42871022770975,
+    "predicted": 26.16577541866027,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.42871022770975,
+    "predicted": 26.16577541866027,
+    "flown": 261,
+    "removed": 200,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 14.200789148672024,
+    "predicted": 17.370771057553824,
+    "flown": 181,
+    "removed": 162,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 12.224379720547747,
+    "predicted": 16.096629382461824,
+    "flown": 248,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 8.938812924986403,
+    "predicted": 13.05217614293429,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 8.938812924986403,
+    "predicted": 13.05217614293429,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 27.454187357269006,
+    "predicted": 30.803900867548172,
+    "flown": 243,
+    "removed": 187,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 26.975370799896204,
+    "predicted": 30.731235632796885,
+    "flown": 248,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.80171300251894,
+    "predicted": 28.94165656111628,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.80171300251894,
+    "predicted": 28.94165656111628,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 11.471080147933607,
+    "predicted": 11.507416073096783,
+    "flown": 196,
+    "removed": 167,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 7.994269096389855,
+    "predicted": 10.971123796394686,
+    "flown": 248,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 5.81633897786836,
+    "predicted": 9.269248838887421,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 5.81633897786836,
+    "predicted": 9.269248838887421,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 23.485682170148852,
+    "predicted": 26.71380452540736,
+    "flown": 251,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 23.485682170148852,
+    "predicted": 26.71350565299972,
+    "flown": 251,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 22.558829460832605,
+    "predicted": 26.28581853882541,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 22.558829460832605,
+    "predicted": 26.28581853882541,
+    "flown": 267,
+    "removed": 188,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 16.98751886108656,
+    "predicted": 17.21039662861228,
+    "flown": 204,
+    "removed": 181,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 17.048268322800855,
+    "predicted": 16.008582920962695,
+    "flown": 226,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 12.701436305217465,
+    "predicted": 12.990525936175795,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 12.701436305217465,
+    "predicted": 12.990525936175795,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 30.586817904229832,
+    "predicted": 30.65764245383227,
+    "flown": 226,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 30.586817904229832,
+    "predicted": 30.590034445537157,
+    "flown": 226,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 27.743058029732456,
+    "predicted": 28.815904810354464,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 27.743058029732456,
+    "predicted": 28.815904810354464,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 10.881786706283012,
+    "predicted": 11.413237500789151,
+    "flown": 210,
+    "removed": 183,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 11.491663300242637,
+    "predicted": 10.924435816642664,
+    "flown": 226,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 8.777618745077005,
+    "predicted": 9.238359163148377,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 8.777618745077005,
+    "predicted": 9.238359163148377,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 25.76253670618368,
+    "predicted": 26.599699132747478,
+    "flown": 240,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 25.76253670618368,
+    "predicted": 26.599445910637815,
+    "flown": 240,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.939230905348673,
+    "predicted": 26.17571250773316,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.939230905348673,
+    "predicted": 26.17571250773316,
+    "flown": 254,
+    "removed": 190,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 15.538532449585437,
+    "predicted": 17.0828844455739,
+    "flown": 203,
+    "removed": 186,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 13.856163643452215,
+    "predicted": 15.932925226295147,
+    "flown": 230,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 12.134456635323906,
+    "predicted": 12.93440456784566,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 12.134456635323906,
+    "predicted": 12.93440456784566,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 28.892824748024882,
+    "predicted": 30.541287909811935,
+    "flown": 226,
+    "removed": 196,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 28.581695942337006,
+    "predicted": 30.476908403674805,
+    "flown": 230,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 27.45992600245366,
+    "predicted": 28.71421391284932,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 27.45992600245366,
+    "predicted": 28.71421391284932,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 7.953515174096136,
+    "predicted": 11.334462471198012,
+    "flown": 213,
+    "removed": 191,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 7.2710792091434024,
+    "predicted": 10.87868914016185,
+    "flown": 230,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 6.209363321394328,
+    "predicted": 9.204292518091272,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 6.209363321394328,
+    "predicted": 9.204292518091272,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 32.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 246,
+   "inverse_rule": {
+    "saving": 23.284858807828986,
+    "predicted": 26.50611644564183,
+    "flown": 234,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 23.284858807828986,
+    "predicted": 26.50589377027446,
+    "flown": 234,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 22.94066327510462,
+    "predicted": 26.085083629998408,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 22.94066327510462,
+    "predicted": 26.085083629998408,
+    "flown": 241,
+    "removed": 197,
+    "tours": 1,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 18.704526586817693,
+    "predicted": 18.328082458550515,
+    "flown": 576,
+    "removed": 532,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.163630949930557,
+    "predicted": 15.844203650169812,
+    "flown": 765,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 10.42697916453925,
+    "predicted": 12.402192104703062,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 10.42697916453925,
+    "predicted": 12.402192104703062,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 30.352103889144058,
+    "predicted": 31.54776902698204,
+    "flown": 724,
+    "removed": 599,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 30.177644488923384,
+    "predicted": 31.31983242278289,
+    "flown": 765,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 27.88863447900287,
+    "predicted": 29.264483566526827,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 27.88863447900287,
+    "predicted": 29.264483566526827,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 9.480644006615002,
+    "predicted": 11.634516438527365,
+    "flown": 615,
+    "removed": 548,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 8.186240550835182,
+    "predicted": 10.12327770136917,
+    "flown": 765,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 5.628359264184999,
+    "predicted": 8.30391689079112,
+    "flown": 705,
+    "removed": 522,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 5.943979081357876,
+    "predicted": 8.143062126136995,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 0,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 25.63666142307265,
+    "predicted": 26.886268653052348,
+    "flown": 776,
+    "removed": 611,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 25.57275390103436,
+    "predicted": 26.881232252600476,
+    "flown": 780,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.716371600128983,
+    "predicted": 26.337562000952225,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.716371600128983,
+    "predicted": 26.337562000952225,
+    "flown": 835,
+    "removed": 612,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 20.128505573018906,
+    "predicted": 18.32383577813431,
+    "flown": 577,
+    "removed": 536,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 15.021720153010596,
+    "predicted": 15.894745412116498,
+    "flown": 748,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.53540359854046,
+    "predicted": 12.461112764323133,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.53540359854046,
+    "predicted": 12.461112764323133,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 30.92370018249854,
+    "predicted": 31.567748718152636,
+    "flown": 708,
+    "removed": 596,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 30.793384938504612,
+    "predicted": 31.34429753468828,
+    "flown": 748,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 28.46765031498563,
+    "predicted": 29.293928132644094,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 28.46765031498563,
+    "predicted": 29.293928132644094,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 12.833701533467172,
+    "predicted": 11.652686032254529,
+    "flown": 596,
+    "removed": 544,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 8.867278173451675,
+    "predicted": 10.19284632690226,
+    "flown": 748,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 7.365726847788569,
+    "predicted": 8.360178432197586,
+    "flown": 704,
+    "removed": 528,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 6.52184354999014,
+    "predicted": 8.217832564642876,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 1,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 25.749492903335394,
+    "predicted": 26.92403170915584,
+    "flown": 756,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 25.749492903335394,
+    "predicted": 26.919242128547545,
+    "flown": 756,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.88640489792976,
+    "predicted": 26.376993414365675,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.88640489792976,
+    "predicted": 26.376993414365675,
+    "flown": 804,
+    "removed": 609,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 16.276434020082437,
+    "predicted": 18.325729685132316,
+    "flown": 536,
+    "removed": 496,
+    "tours": 4,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 12.15292807824619,
+    "predicted": 15.873737721065606,
+    "flown": 733,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 9.131341953915902,
+    "predicted": 12.436607813770694,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 9.131341953915902,
+    "predicted": 12.436607813770694,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 27.345284301754553,
+    "predicted": 31.559467357744108,
+    "flown": 676,
+    "removed": 559,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 27.556443318885048,
+    "predicted": 31.33414923252554,
+    "flown": 733,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 25.65294230970289,
+    "predicted": 29.281701447090832,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 25.65294230970289,
+    "predicted": 29.281701447090832,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 11.398010022936605,
+    "predicted": 11.645239474796291,
+    "flown": 574,
+    "removed": 512,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 6.7326204084105274,
+    "predicted": 10.163907259617618,
+    "flown": 733,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 5.128570729535776,
+    "predicted": 8.336664323974707,
+    "flown": 668,
+    "removed": 496,
+    "tours": 3,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 4.875012172896879,
+    "predicted": 8.1867225622106,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 2,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 23.623478474229586,
+    "predicted": 26.908338569347404,
+    "flown": 745,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 23.623478474229586,
+    "predicted": 26.903447149770457,
+    "flown": 745,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 22.73415211074787,
+    "predicted": 26.360605164043278,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 22.73415211074787,
+    "predicted": 26.360605164043278,
+    "flown": 788,
+    "removed": 577,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 17.71332141009554,
+    "predicted": 18.32340216063663,
+    "flown": 557,
+    "removed": 515,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 14.058078488142206,
+    "predicted": 15.899283467338178,
+    "flown": 730,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 11.05507319594703,
+    "predicted": 12.466409065717377,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 11.05507319594703,
+    "predicted": 12.466409065717377,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 90.0,
+   "s_p": 15.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 29.53548127077665,
+    "predicted": 31.569533233875163,
+    "flown": 727,
+    "removed": 594,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 29.457904997726793,
+    "predicted": 31.346485833109575,
+    "flown": 730,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 27.60099173557988,
+    "predicted": 29.296567051208093,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 27.60099173557988,
+    "predicted": 29.296567051208093,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 45.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 11.082112734078546,
+    "predicted": 11.654276283962258,
+    "flown": 585,
+    "removed": 527,
+    "tours": 3,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 7.953660953266555,
+    "predicted": 10.199102063423839,
+    "flown": 730,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 6.85684978285344,
+    "predicted": 8.365282505054592,
+    "flown": 682,
+    "removed": 513,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 6.161733438367598,
+    "predicted": 8.224558938778031,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   }
+  },
+  {
+   "sigma": 1.3,
+   "p": 0.85,
+   "density": 100.0,
+   "replicate": 3,
+   "s_T": 44.0,
+   "s_p": 42.0,
+   "wage": 65.0,
+   "addresses": 769,
+   "inverse_rule": {
+    "saving": 24.732023558591127,
+    "predicted": 26.927421139143057,
+    "flown": 740,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "two_radii": {
+    "saving": 24.732023558591127,
+    "predicted": 26.92265341440079,
+    "flown": 740,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "common_radius": {
+    "saving": 24.12691526920088,
+    "predicted": 26.380533316514608,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   },
+   "all_eligible": {
+    "saving": 24.12691526920088,
+    "predicted": 26.380533316514608,
+    "flown": 787,
+    "removed": 595,
+    "tours": 2,
+    "feasible": true
+   }
+  }
+ ]
+}

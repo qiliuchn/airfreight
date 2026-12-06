@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-19 19:25:16.179498 by Eclipse SUMO randomTrips.py v1.27.1
+<configuration>
+    <net-file value="data/sumo/bergen_case/bergen_case.net.xml"/>
+    <output-trip-file value="data/sumo/bergen_case/bg_p20_e160.trips.xml.part"/>
+    <route-file value="data/sumo/bergen_case/bg_p20_e160.rou.xml.part"/>
+    <prefix value="bg"/>
+    <vehicle-class value="passenger"/>
+    <end value="160.0"/>
+    <period value="20.0"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="bg_passenger" vClass="passenger"/>
+    <trip id="bg0" depart="0.00" from="341121931" to="-11406529#2" type="bg_passenger"/>
+    <trip id="bg1" depart="20.00" from="-4605931#4" to="-4611071" type="bg_passenger"/>
+    <trip id="bg2" depart="40.00" from="408618638#0" to="391573286#6" type="bg_passenger"/>
+    <trip id="bg3" depart="60.00" from="496877406" to="-165510863#4" type="bg_passenger"/>
+    <trip id="bg4" depart="80.00" from="-947526946#2" to="-1157782202#3" type="bg_passenger"/>
+    <trip id="bg5" depart="100.00" from="-391573385#2" to="165416227" type="bg_passenger"/>
+    <trip id="bg6" depart="120.00" from="-11406529#2" to="-4264935#2" type="bg_passenger"/>
+    <trip id="bg7" depart="140.00" from="3631497" to="243750779#1" type="bg_passenger"/>
+</routes>

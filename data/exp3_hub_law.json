@@ -1,0 +1,1121 @@
+{
+  "uniform_sweep": [
+    {
+      "delta": 8.0,
+      "n_hubs_predicted": 2.3102013029174366,
+      "n_hubs_optimised": 3,
+      "cost_ca": 2.0545540915571774,
+      "cost_optimised": 2.1452068654561014,
+      "cost_error_pct": -4.225829003192657,
+      "hub_share_optimised": 0.407735207948731,
+      "hub_share_ca": 0.3145471346810748,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.4182931435423226,
+      "reference_hub_workload_utilisation": [
+        0.4182931435423226,
+        0.33170326752524887,
+        0.3309758464032436
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 295,
+      "reference_site_capacity": 773.7906201706901,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 2,
+          "feasible": true,
+          "total_per_parcel": 2.1487801791711725,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 3,
+          "feasible": true,
+          "total_per_parcel": 2.1452068654561014,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 4,
+          "feasible": true,
+          "total_per_parcel": 2.1908975643366064,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 13.723745159703801,
+      "n_hubs_predicted": 3.310586423724277,
+      "n_hubs_optimised": 4,
+      "cost_ca": 1.8312508757518444,
+      "cost_optimised": 1.8452521086712186,
+      "cost_error_pct": -0.7587707313043835,
+      "hub_share_optimised": 0.39987094025585945,
+      "hub_share_ca": 0.3164564744049972,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.44832632805674927,
+      "reference_hub_workload_utilisation": [
+        0.38914947668153477,
+        0.44832632805674927,
+        0.42004094064146363,
+        0.3970278788084845
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 367,
+      "reference_site_capacity": 830.6626041592756,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 2,
+          "feasible": false,
+          "total_per_parcel": 1.984763183519277,
+          "over_workload": 2,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 3,
+          "feasible": true,
+          "total_per_parcel": 1.8781985433755135,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 4,
+          "feasible": true,
+          "total_per_parcel": 1.8452521086712186,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 5,
+          "feasible": true,
+          "total_per_parcel": 1.9048700921128479,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 6,
+          "feasible": true,
+          "total_per_parcel": 1.976232797318543,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 23.542647651061692,
+      "n_hubs_predicted": 4.7441677290661595,
+      "n_hubs_optimised": 4,
+      "cost_ca": 1.6465944969102833,
+      "cost_optimised": 1.6668968387306369,
+      "cost_error_pct": -1.2179723033018715,
+      "hub_share_optimised": 0.27401824399865016,
+      "hub_share_ca": 0.3180606913346556,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.7961768075684454,
+      "reference_hub_workload_utilisation": [
+        0.7961768075684454,
+        0.7453569138467528,
+        0.6565676016271039,
+        0.6810143557081272
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 640,
+      "reference_site_capacity": 830.1735852034805,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 2,
+          "feasible": false,
+          "total_per_parcel": 1.8977434813335974,
+          "over_workload": 2,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 3,
+          "feasible": false,
+          "total_per_parcel": 1.7906087245898314,
+          "over_workload": 3,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 4,
+          "feasible": true,
+          "total_per_parcel": 1.6668968387306369,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 5,
+          "feasible": true,
+          "total_per_parcel": 1.6778890079689097,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 6,
+          "feasible": true,
+          "total_per_parcel": 1.6881148243311463,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 7,
+          "feasible": true,
+          "total_per_parcel": 1.708808625976824,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 8,
+          "feasible": true,
+          "total_per_parcel": 1.7407355409262475,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 9,
+          "feasible": true,
+          "total_per_parcel": 1.7751552695612869,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 40.38666209348373,
+      "n_hubs_predicted": 6.798531909701104,
+      "n_hubs_optimised": 7,
+      "cost_ca": 1.4938524603253351,
+      "cost_optimised": 1.5070367239918192,
+      "cost_error_pct": -0.8748468737750305,
+      "hub_share_optimised": 0.33765948183843636,
+      "hub_share_ca": 0.33001945931203847,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.7351919877074895,
+      "reference_hub_workload_utilisation": [
+        0.6772446971716253,
+        0.5847443292620386,
+        0.6707864940122394,
+        0.7351919877074895,
+        0.5933082050780119,
+        0.5695427400143865,
+        0.504952220633886
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 663,
+      "reference_site_capacity": 942.3356026595213,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 2,
+          "feasible": false,
+          "total_per_parcel": 1.8434271356852925,
+          "over_workload": 2,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 3,
+          "feasible": false,
+          "total_per_parcel": 1.6880752538888155,
+          "over_workload": 3,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 4,
+          "feasible": false,
+          "total_per_parcel": 1.5546585587576793,
+          "over_workload": 4,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 5,
+          "feasible": true,
+          "total_per_parcel": 1.5278139341271464,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 6,
+          "feasible": true,
+          "total_per_parcel": 1.515764608464297,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 7,
+          "feasible": true,
+          "total_per_parcel": 1.5070367239918192,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 9,
+          "feasible": true,
+          "total_per_parcel": 1.5159937287018963,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 11,
+          "feasible": true,
+          "total_per_parcel": 1.5569613013786137,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 13,
+          "feasible": true,
+          "total_per_parcel": 1.5968746835654652,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 69.28203230275506,
+      "n_hubs_predicted": 9.742496211516132,
+      "n_hubs_optimised": 11,
+      "cost_ca": 1.3691150637075167,
+      "cost_optimised": 1.3785969215316751,
+      "cost_error_pct": -0.6877904394000627,
+      "hub_share_optimised": 0.37081276511867606,
+      "hub_share_ca": 0.33333333333333337,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.7628633606677663,
+      "reference_hub_workload_utilisation": [
+        0.6201673976911743,
+        0.6531256089884149,
+        0.5901458629528815,
+        0.636239249874261,
+        0.4904027503021475,
+        0.5896863997227584,
+        0.658512562311671,
+        0.6505364411051838,
+        0.5507091660660456,
+        0.7628633606677663,
+        0.5730670103336697
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 751,
+      "reference_site_capacity": 1030.0480239734811,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 3,
+          "feasible": false,
+          "total_per_parcel": 1.643574986807567,
+          "over_workload": 3,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 4,
+          "feasible": false,
+          "total_per_parcel": 1.4960561772268806,
+          "over_workload": 4,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 5,
+          "feasible": false,
+          "total_per_parcel": 1.5046971494366548,
+          "over_workload": 5,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 6,
+          "feasible": false,
+          "total_per_parcel": 1.4632359303145508,
+          "over_workload": 6,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 8,
+          "feasible": true,
+          "total_per_parcel": 1.3970559158513627,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 9,
+          "feasible": true,
+          "total_per_parcel": 1.3908885178499395,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 11,
+          "feasible": true,
+          "total_per_parcel": 1.3785969215316751,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 13,
+          "feasible": true,
+          "total_per_parcel": 1.3897799452234816,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 16,
+          "feasible": true,
+          "total_per_parcel": 1.417693111491461,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 19,
+          "feasible": true,
+          "total_per_parcel": 1.4575898254036035,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 118.85111943367215,
+      "n_hubs_predicted": 13.96128365536776,
+      "n_hubs_optimised": 15,
+      "cost_ca": 1.2649304150933467,
+      "cost_optimised": 1.2682087279997394,
+      "cost_error_pct": -0.25849947520573774,
+      "hub_share_optimised": 0.35592923902835627,
+      "hub_share_ca": 0.33333333333333337,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.9826566855755339,
+      "reference_hub_workload_utilisation": [
+        0.8021737105817135,
+        0.7756483686884814,
+        0.6443876896232346,
+        0.7447942564012939,
+        0.7942902352697205,
+        0.5895459877493687,
+        0.6341117855688198,
+        0.6458395829790838,
+        0.6523197771731578,
+        0.7611956281348985,
+        0.7141619020836868,
+        0.8755740091955095,
+        0.9826566855755339,
+        0.6662918981935093,
+        0.6792922836185903
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 1023,
+      "reference_site_capacity": 1087.246585910457,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 4,
+          "feasible": false,
+          "total_per_parcel": 1.4585503586913855,
+          "over_workload": 4,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 5,
+          "feasible": false,
+          "total_per_parcel": 1.4290875611086502,
+          "over_workload": 5,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 6,
+          "feasible": false,
+          "total_per_parcel": 1.3962575355527123,
+          "over_workload": 6,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 7,
+          "feasible": false,
+          "total_per_parcel": 1.3700876413226326,
+          "over_workload": 7,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 9,
+          "feasible": false,
+          "total_per_parcel": 1.3049950174771883,
+          "over_workload": 9,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 10,
+          "feasible": false,
+          "total_per_parcel": 1.307871166946372,
+          "over_workload": 10,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 13,
+          "feasible": true,
+          "total_per_parcel": 1.2740179056910848,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 15,
+          "feasible": true,
+          "total_per_parcel": 1.2682087279997394,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 18,
+          "feasible": true,
+          "total_per_parcel": 1.2795850879061028,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 22,
+          "feasible": true,
+          "total_per_parcel": 1.300302729494494,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 27,
+          "feasible": true,
+          "total_per_parcel": 1.3352285876257615,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 203.8853093816546,
+      "n_hubs_predicted": 20.006930161824084,
+      "n_hubs_optimised": 20,
+      "cost_ca": 1.1778989732170415,
+      "cost_optimised": 1.1824391297850112,
+      "cost_error_pct": -0.3839653520934453,
+      "hub_share_optimised": 0.3298352895584048,
+      "hub_share_ca": 0.33333333333333337,
+      "constrained_by": "cost-optimal",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.9997946409736643,
+      "reference_hub_workload_utilisation": [
+        0.9197831324630544,
+        0.9243341713043247,
+        0.7747807597923243,
+        0.8615596042064243,
+        0.9638723272525742,
+        0.9812803708808748,
+        0.9835182678824645,
+        0.9385227883886132,
+        0.9287073518983539,
+        0.9145346897220357,
+        0.8041484793710134,
+        0.6988443542230525,
+        0.8731294602128563,
+        0.8586936015108346,
+        0.966444039808794,
+        0.9652344893885952,
+        0.8584450723004455,
+        0.9136950614448596,
+        0.9997946409736643,
+        0.8723964187211117
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 1115,
+      "reference_site_capacity": 1138.098878321913,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 7,
+          "feasible": false,
+          "total_per_parcel": 1.3313203888334784,
+          "over_workload": 7,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 8,
+          "feasible": false,
+          "total_per_parcel": 1.2845432744860479,
+          "over_workload": 8,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 10,
+          "feasible": false,
+          "total_per_parcel": 1.264529366884645,
+          "over_workload": 10,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 12,
+          "feasible": false,
+          "total_per_parcel": 1.2236409952077012,
+          "over_workload": 12,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 14,
+          "feasible": false,
+          "total_per_parcel": 1.219325339734244,
+          "over_workload": 14,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 17,
+          "feasible": false,
+          "total_per_parcel": 1.2146683740787714,
+          "over_workload": 17,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 20,
+          "feasible": true,
+          "total_per_parcel": 1.1824391297850112,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 24,
+          "feasible": true,
+          "total_per_parcel": 1.1831736693440116,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 28,
+          "feasible": true,
+          "total_per_parcel": 1.1928354824641085,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 34,
+          "feasible": true,
+          "total_per_parcel": 1.2186099018403818,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 40,
+          "feasible": true,
+          "total_per_parcel": 1.2415859412503771,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 349.7587534701493,
+      "n_hubs_predicted": 29.141900553989373,
+      "n_hubs_optimised": 34,
+      "cost_ca": 1.105221185187959,
+      "cost_optimised": 1.109418332253297,
+      "cost_error_pct": -0.37831960616814847,
+      "hub_share_optimised": 0.39083256497099594,
+      "hub_share_ca": 0.3387911864635274,
+      "constrained_by": "site",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.999743527217931,
+      "reference_hub_workload_utilisation": [
+        0.6944910108606845,
+        0.817506757496949,
+        0.9327765830479368,
+        0.889356199239852,
+        0.9868373856740064,
+        0.8185810390825915,
+        0.8034819261524808,
+        0.935141485646013,
+        0.8159340081060579,
+        0.7840745785097096,
+        0.7454564553363566,
+        0.999743527217931,
+        0.838169237023902,
+        0.7289908289449694,
+        0.8223348204816113,
+        0.9026130742607018,
+        0.9037990822936295,
+        0.9874284124255801,
+        0.6680996600958756,
+        0.8321659562952144,
+        0.7935241218405857,
+        0.8940360840482812,
+        0.7175753964718108,
+        0.7585262928535234,
+        0.9391877909568326,
+        0.9595506713393659,
+        0.8928652827206343,
+        0.8654230047752259,
+        0.8412441788642776,
+        0.9443389194741274,
+        0.8168633129884804,
+        0.7168716137931792,
+        0.7808678602416359,
+        0.7872762440364902
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 1193,
+      "reference_site_capacity": 1224.3584583939885,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 10,
+          "feasible": false,
+          "total_per_parcel": 1.2171894857366339,
+          "over_workload": 10,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 12,
+          "feasible": false,
+          "total_per_parcel": 1.195409607210646,
+          "over_workload": 12,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 14,
+          "feasible": false,
+          "total_per_parcel": 1.1692864924670128,
+          "over_workload": 14,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 17,
+          "feasible": false,
+          "total_per_parcel": 1.1505831417765855,
+          "over_workload": 17,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 20,
+          "feasible": false,
+          "total_per_parcel": 1.1384201913229783,
+          "over_workload": 20,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 24,
+          "feasible": false,
+          "total_per_parcel": 1.1299667258613846,
+          "over_workload": 24,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 29,
+          "feasible": false,
+          "total_per_parcel": 1.1262516234235402,
+          "over_workload": 29,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 34,
+          "feasible": true,
+          "total_per_parcel": 1.109418332253297,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 41,
+          "feasible": true,
+          "total_per_parcel": 1.1212690824483924,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 49,
+          "feasible": true,
+          "total_per_parcel": 1.1363023653185915,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 58,
+          "feasible": true,
+          "total_per_parcel": 1.1610532300511525,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    },
+    {
+      "delta": 600.0,
+      "n_hubs_predicted": 47.16229280483159,
+      "n_hubs_optimised": 55,
+      "cost_ca": 1.0459652618672353,
+      "cost_optimised": 1.0530900011097384,
+      "cost_error_pct": -0.6765555873662387,
+      "hub_share_optimised": 0.4340707620724624,
+      "hub_share_ca": 0.3807784880615207,
+      "constrained_by": "site",
+      "reference_feasible": true,
+      "reference_over_workload": 0,
+      "reference_max_workload_utilisation": 0.9997727855774701,
+      "reference_hub_workload_utilisation": [
+        0.9773176170429907,
+        0.7568786637802137,
+        0.8262980596270912,
+        0.9919429100088345,
+        0.8942261340448149,
+        0.8208525725892898,
+        0.827695444165668,
+        0.795518329275375,
+        0.9693242969009147,
+        0.9995198711978344,
+        0.6644525571636394,
+        0.7469766057585471,
+        0.7005966731790015,
+        0.8568219783447887,
+        0.9844128384529296,
+        0.7744121667049587,
+        0.7818174885319902,
+        0.9251834788545317,
+        0.8580736243117223,
+        0.8372941700529938,
+        0.8608716904945876,
+        0.8572237383750151,
+        0.931363141717562,
+        0.8698255961363747,
+        0.9728510261628227,
+        0.8241572714152988,
+        0.8342588623083748,
+        0.8475632596337633,
+        0.8290008853838813,
+        0.8108683851561345,
+        0.8295003876554858,
+        0.8679608842554711,
+        0.7454772837475311,
+        0.922274055668376,
+        0.7986496176109985,
+        0.8250959135158897,
+        0.8735376359171142,
+        0.84231684067143,
+        0.9997727855774701,
+        0.6901535471245366,
+        0.8076310442206325,
+        0.8397659464338743,
+        0.5814937778745219,
+        0.7900298090529713,
+        0.8579982703341141,
+        0.812569320045752,
+        0.7933431340164472,
+        0.8517054945629016,
+        0.8683587963184538,
+        0.8593524452260471,
+        0.8246702652221526,
+        0.8490067623951331,
+        0.9920306985885199,
+        0.7893353848361662,
+        0.9464651037099292
+      ],
+      "reference_out_of_range": 0,
+      "reference_max_load": 1273,
+      "reference_site_capacity": 1293.390238644867,
+      "reference_over_ca_capacity": 0,
+      "reference_site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "reference_trials": [
+        {
+          "n_hubs": 16,
+          "feasible": false,
+          "total_per_parcel": 1.1144375247379912,
+          "over_workload": 16,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 19,
+          "feasible": false,
+          "total_per_parcel": 1.102014009028278,
+          "over_workload": 19,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 23,
+          "feasible": false,
+          "total_per_parcel": 1.0853186378341588,
+          "over_workload": 23,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 27,
+          "feasible": false,
+          "total_per_parcel": 1.076431407172469,
+          "over_workload": 27,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 32,
+          "feasible": false,
+          "total_per_parcel": 1.062467526054192,
+          "over_workload": 32,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 39,
+          "feasible": false,
+          "total_per_parcel": 1.0616660180138937,
+          "over_workload": 39,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 46,
+          "feasible": false,
+          "total_per_parcel": 1.062791515518023,
+          "over_workload": 46,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 55,
+          "feasible": true,
+          "total_per_parcel": 1.0530900011097384,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 66,
+          "feasible": true,
+          "total_per_parcel": 1.0652413609469098,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 79,
+          "feasible": true,
+          "total_per_parcel": 1.0842594860608126,
+          "over_workload": 0,
+          "out_of_range": 0
+        },
+        {
+          "n_hubs": 94,
+          "feasible": true,
+          "total_per_parcel": 1.108709820687694,
+          "over_workload": 0,
+          "out_of_range": 0
+        }
+      ]
+    }
+  ],
+  "heterogeneous": {
+    "uniform lattice": {
+      "n_hubs": 20.0,
+      "flight_cost": 9350.237639217716,
+      "hub_cost": 3000.0,
+      "fixed_cost": 14726.427450980393,
+      "total_per_parcel": 1.3538332545099054,
+      "variable_per_parcel": 0.6175118819608858,
+      "hub_cost_share": 0.2429103056668005,
+      "site_capacity": 1138.1140140646742,
+      "site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "mean_leg_km": 1.349181089254198,
+      "mean_flight_km": 3.103116505284655,
+      "max_load": 1458.0,
+      "over_capacity": 5.0,
+      "out_of_range": 0.0,
+      "site_budget_h": 122.39999999999999,
+      "hub_sortie_hours": [
+        122.37257084306822,
+        122.30930350302255,
+        122.35910943106954,
+        122.25860669123989,
+        124.66170291430439,
+        132.24956901606697,
+        122.32806221174008,
+        122.31604659055854,
+        122.33508952948799,
+        122.34801243407854,
+        122.32129243787799,
+        122.38859710568013,
+        122.29608570230342,
+        122.27100976950634,
+        122.2872223668109,
+        122.3213652219267,
+        122.2129393710703,
+        122.35056555055459,
+        122.36839610657228,
+        198.01662163127926
+      ],
+      "hub_workload_utilisation": [
+        0.9997759055806228,
+        0.9992590155475699,
+        0.9996659267244244,
+        0.9988448259088227,
+        1.018477964986147,
+        1.0804703350985865,
+        0.9994122729717327,
+        0.9993141061320143,
+        0.9994696856984313,
+        0.9995752649843018,
+        0.9993569643617484,
+        0.9999068390986939,
+        0.9991510269796031,
+        0.9989461582476008,
+        0.9990786141079322,
+        0.9993575590026692,
+        0.9984717268878294,
+        0.9995961237790408,
+        0.9997417982563095,
+        1.6177828564646999
+      ],
+      "max_workload_h": 198.01662163127926,
+      "max_workload_utilisation": 1.6177828564646999,
+      "over_workload": 3.0,
+      "feasible": 0.0
+    },
+    "pointwise + relax": {
+      "n_hubs": 19.0,
+      "flight_cost": 5447.837054053451,
+      "hub_cost": 2850.0,
+      "fixed_cost": 14726.427450980393,
+      "total_per_parcel": 1.1512132252516922,
+      "variable_per_parcel": 0.41489185270267254,
+      "hub_cost_share": 0.3434629990242806,
+      "site_capacity": 1129.2362629934496,
+      "site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "mean_leg_km": 0.7860889759463012,
+      "mean_flight_km": 1.8080046446764926,
+      "max_load": 1332.0,
+      "over_capacity": 10.0,
+      "out_of_range": 0.0,
+      "site_budget_h": 122.39999999999999,
+      "hub_sortie_hours": [
+        122.38240924763403,
+        106.41592052255417,
+        122.39858386989994,
+        122.33493288581751,
+        122.32668775416231,
+        96.46616127981731,
+        122.34671533517957,
+        113.97543752002098,
+        67.45809822076329,
+        80.46090587335779,
+        122.39566333378997,
+        81.05962727332339,
+        122.35330884670395,
+        122.33342912942153,
+        103.86093788723099,
+        111.20185576652466,
+        122.36265869954352,
+        118.14112846555848,
+        122.39375298086077
+      ],
+      "hub_workload_utilisation": [
+        0.9998562847028925,
+        0.8694111153803447,
+        0.9999884303096401,
+        0.9994684059298816,
+        0.9994010437431562,
+        0.7881222326782461,
+        0.999564667771075,
+        0.9311718751635701,
+        0.5511282534376086,
+        0.6573603421025963,
+        0.9999645697205064,
+        0.6622518568081976,
+        0.9996185363292808,
+        0.9994561203384112,
+        0.8485370742420834,
+        0.9085118935173584,
+        0.9996949240158784,
+        0.9652052979212294,
+        0.9999489622619344
+      ],
+      "max_workload_h": 122.39858386989994,
+      "max_workload_utilisation": 0.9999884303096401,
+      "over_workload": 0.0,
+      "feasible": 1.0
+    },
+    "full optimisation": {
+      "n_hubs": 22.0,
+      "flight_cost": 4892.200175044977,
+      "hub_cost": 3300.0,
+      "fixed_cost": 14726.427450980393,
+      "total_per_parcel": 1.1459313813012686,
+      "variable_per_parcel": 0.4096100087522489,
+      "hub_cost_share": 0.40282218811650095,
+      "site_capacity": 1154.3715369895972,
+      "site_capacity_basis": "CA mean-cycle parcel-count diagnostic",
+      "mean_leg_km": 0.7059140329580956,
+      "mean_flight_km": 1.6236022758036197,
+      "max_load": 1333.0,
+      "over_capacity": 3.0,
+      "out_of_range": 0.0,
+      "site_budget_h": 122.39999999999999,
+      "hub_sortie_hours": [
+        112.75221724075622,
+        104.6623526937322,
+        105.81508710180499,
+        116.94926574830122,
+        84.49333471165075,
+        106.85419139823692,
+        87.44530516957111,
+        93.57197732772775,
+        106.03241056927571,
+        83.85289472747772,
+        96.31663366454781,
+        77.48090924939386,
+        121.32520349485598,
+        77.940171017582,
+        97.29601453954834,
+        72.47705266162438,
+        111.56172132405297,
+        90.8474740479791,
+        66.15915187499789,
+        60.59017018919185,
+        95.95358213812304,
+        70.82363771077458
+      ],
+      "hub_workload_utilisation": [
+        0.921178245431015,
+        0.8550845808311455,
+        0.864502345602982,
+        0.9554678574207617,
+        0.6903050221540095,
+        0.8729917597895174,
+        0.7144224278559732,
+        0.7644769389520242,
+        0.8662778641280696,
+        0.6850726693421383,
+        0.786900601834541,
+        0.6330139644558322,
+        0.9912189828011111,
+        0.6367661030848203,
+        0.7949020795714734,
+        0.5921327831832058,
+        0.91145197160174,
+        0.7422179252285875,
+        0.5405159466911592,
+        0.49501773030385504,
+        0.7839344945925085,
+        0.5786244911010995
+      ],
+      "max_workload_h": 121.32520349485598,
+      "max_workload_utilisation": 0.9912189828011111,
+      "over_workload": 0.0,
+      "feasible": 1.0
+    }
+  },
+  "pointwise_gap_pct": 0.46092148592927185,
+  "n_hubs_pointwise_rule": 19,
+  "mean_abs_cost_error_pct": 1.051394374645286,
+  "reference_count_selection": "cached coarse-sweep counts; every selected network regenerated and workload-checked",
+  "feasibility_basis": "per-hub sum of actual sortie times <= eta P H_D omega; fluid workload and range only"
+}
