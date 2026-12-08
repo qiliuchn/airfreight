@@ -5,7 +5,7 @@
 </p>
 
 
-[Read the paper](https://arxiv.org/abs/0000.00000) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
+[Read the paper](https://arxiv.org/abs/2612.09382) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
 
 
 ![intro](assets/city_rule_hubs_gallery.png)
