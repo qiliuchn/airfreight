@@ -1,8 +1,6 @@
 <h1 align="center">Fly Parcels to Remove Truck Stops</h1>
 
-<p align="center">
-  $\LARGE{\textbf{The Economics of Selective Drone Delivery}}$
-</p>
+<h3 align="center">The Economics of Selective Drone Delivery</h3>
 
 
 [Read the paper](https://arxiv.org/abs/2612.09382) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
