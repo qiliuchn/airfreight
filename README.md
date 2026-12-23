@@ -12,7 +12,7 @@
 
 ![Drone hub network](assets/drone_hub_network_with_background.png)
 <p align="center">
-  Figure 1: Illustration of the drone hub network described in the paper.
+  <sub><strong>Figure 1: Illustration of the drone hub network described in the paper.</strong></sub>
 </p>
 
 Commercial drone delivery is expanding across urban markets, with Amazon Prime Air serving 10 U.S. metropolitan areas in 2026 and Meituan having launched 70 delivery routes in cities including Shenzhen, Shanghai, and Dubai.
@@ -21,9 +21,8 @@ This study develops a continuous-approximation model that uses this difference t
 
 ![intro](assets/city_rule_hubs_gallery.png)
 <p align="center">
-  Figure 2: Simulation tests on six cities.
+  <sub><strong>Figure 2: Simulation tests on six cities.</strong></sub>
 </p>
-
 
 ## Findings
 
@@ -43,7 +42,7 @@ This study develops a continuous-approximation model that uses this difference t
 
 ![inverse rule illustration](assets/austin_central_plan.png)
 <p align="center">
-  Figure 3: Inverse rule design for a single drone hub.
+  <sub><strong>Figure 3: Inverse rule design for a single drone hub</strong></sub>
 </p>
 
 
@@ -62,7 +61,7 @@ The baselines are truck-only delivery, a common drone radius for all address cla
 We test the proposed rules on Amazon delivery data by replaying Amazon delivery routes.
 ![Amazon replays](assets/lmrrc_route_map.png)
 <p align="center">
-  Figure 4: Test by replays of Amazon delivery routes.
+  <sub><strong>Figure 4: Test by replays of Amazon delivery routes.</strong></sub>
 </p>
 
 
@@ -71,6 +70,9 @@ We test the proposed rules on Amazon delivery data by replaying Amazon delivery 
 `airfreight` implements the paper’s coverage rules for planning a drone network and assigning daily deliveries. It takes historical delivery stops, parcel counts, drone eligibility, and local operating costs as inputs.
 
 ![architecture](assets/airfreight_architecture.png)
+<p align="center">
+  <sub><strong>Figure 5. Architecture of airfreight</strong></sub>
+</p>
 
 - **Plan a network.** Compare the inverse and two-radius rules with truck-only delivery and simpler drone policies. For each policy, the planner estimates total cost. If drones are economical, it recommends how many hubs to open and how far to fly each address class. With stop coordinates, it can also suggest hub locations.
 - **Dispatch a delivery day.** Apply the planned radii to the parcels at each address. The dispatcher reports which parcels fly, which stops trucks still need to visit, and how much of each hub’s available drone time the assignments use.
