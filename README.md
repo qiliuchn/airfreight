@@ -4,10 +4,12 @@
 
 
 <p align="center">
+<strong>
   <a href="https://arxiv.org/abs/2612.09382">Read the paper</a> ·
   <a href="supplement.pdf">Supplementary material</a> ·
   <a href="experiments_v1/README.md">Reproduce the experiments</a> ·
   <a href="airfreight/README.md">Use the airfreight package</a>
+</strong>
 </p>
 
 ![Drone hub network](assets/drone_hub_network_with_background.png)
