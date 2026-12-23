@@ -61,7 +61,9 @@ The baselines are truck-only delivery, a common drone radius for all address cla
 
 We test the proposed rules on Amazon delivery data by replaying Amazon delivery routes.
 ![Amazon replays](assets/lmrrc_route_map.png)
-Figure 4: Test by replays of Amazon delivery routes.
+<p align="center">
+  Figure 4: Test by replays of Amazon delivery routes.
+</p>
 
 
 ## The `airfreight` Python package
