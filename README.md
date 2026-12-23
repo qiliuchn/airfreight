@@ -36,9 +36,7 @@ Figure 2: Simulation tests on six cities.
 ![inverse rule illustration](assets/austin_central_plan.png)
 Figure 3: Inverse rule design for a single drone hub.
 
-We test the proposed rules on Amazon delivery data by replaying Amazon delivery routes.
-![Amazon replays](assets/lmrrc_route_map.png)
-Figure 4: Test by replays of Amazon delivery routes.
+
 
 
 ## Experiments
@@ -51,6 +49,11 @@ Figure 4: Test by replays of Amazon delivery routes.
 | 5.4 · Validation with Amazon delivery data | 9,164 recorded routes across five U.S. metropolitan areas | Replay plans on the 3,052 routes with historical travel times, preserving the driver’s recorded order among the remaining stops. |
 
 The baselines are truck-only delivery, a common drone radius for all address classes, and drone delivery of every eligible parcel. The Amazon replays use observed truck routes and travel times. Drone eligibility, flights, and costs are modeled. To assess how route consolidation affects savings, the study compares keeping depot travel unchanged with reducing it in proportion to the parcels transferred to drones.
+
+We test the proposed rules on Amazon delivery data by replaying Amazon delivery routes.
+![Amazon replays](assets/lmrrc_route_map.png)
+Figure 4: Test by replays of Amazon delivery routes.
+
 
 ## The `airfreight` Python package
 
