@@ -3,18 +3,26 @@
 <h3 align="center">The Economics of Selective Drone Delivery</h3>
 
 
-[Read the paper](https://arxiv.org/abs/2612.09382) · [Supplementary material](supplement.pdf) · [Reproduce the experiments](experiments_v1/README.md) · [Use the airfreight package](airfreight/README.md)
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.09382">Read the paper</a> ·
+  <a href="supplement.pdf">Supplementary material</a> ·
+  <a href="experiments_v1/README.md">Reproduce the experiments</a> ·
+  <a href="airfreight/README.md">Use the airfreight package</a>
+</p>
 
 ![Drone hub network](assets/drone_hub_network_with_background.png)
-Figure 1: Illustration of the drone hub network described in the paper.
+<p align="center">
+  Figure 1: Illustration of the drone hub network described in the paper.
+</p>
 
 Commercial drone delivery is expanding across urban markets, with Amazon Prime Air serving 10 U.S. metropolitan areas in 2026 and Meituan having launched 70 delivery routes in cities including Shenzhen, Shanghai, and Dubai.
 
 This study develops a continuous-approximation model that uses this difference to decide whether to introduce drones, how many fixed hubs to operate, and how far drones should serve each kind of address. Trucks make multi-stop tours and ground vehicles replenish the hubs. Each drone carries one parcel per round trip. The model compares the total cost of serving the same demand with trucks alone and with a combined truck–drone service.
 
 ![intro](assets/city_rule_hubs_gallery.png)
-Figure 2: Simulation tests on six cities.
-
+<p align="center">
+  Figure 2: Simulation tests on six cities.
+</p>
 
 
 ## Findings
@@ -34,8 +42,9 @@ Figure 2: Simulation tests on six cities.
 7. **The split between time per stop and time per parcel changes the network decision.** When parking and serving an address take substantial fixed time, eliminating the whole visit is especially valuable. When handling each parcel takes longer, transferring even one parcel saves driver time, so a common radius becomes more competitive. Higher truck wages raise the value of the work saved, while allowing one operator to supervise more drones lowers flight costs. Higher daily hub costs make it harder for a network to recover its fixed costs, particularly at low demand.
 
 ![inverse rule illustration](assets/austin_central_plan.png)
-Figure 3: Inverse rule design for a single drone hub.
-
+<p align="center">
+  Figure 3: Inverse rule design for a single drone hub.
+</p>
 
 
 
