@@ -38,7 +38,7 @@ Figure 3: Inverse rule design for a single drone hub.
 
 We test the proposed rules on Amazon delivery data by replaying Amazon delivery routes.
 ![Amazon replays](assets/lmrrc_route_map.png)
-Figure 4: Test by Replays of Amazon delivery routes.
+Figure 4: Test by replays of Amazon delivery routes.
 
 
 ## Experiments
